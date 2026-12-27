@@ -5,6 +5,8 @@ const fast = (n) => { let x = n * 9301 + 49297; return () => (x = (x * 9301 + 49
 const c = (x, y, r, k = 's') => `<circle class="${k}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}"/>`, p = (d, k = 's') => `<path class="${k}" d="${d}"/>`, el = (x, y, a, b, v, k = 'b') => `<ellipse class="${k}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${a}" ry="${b}" transform="rotate(${Math.round(v)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
 /* spredt i en klynge uden at ligge oven i hinanden */
 const klynge = (n, R, d, f) => { const s = fast(n + R), ud = []; let v = 0; while (ud.length < n && v++ < 600) { const a = s() * 6.283, q = Math.sqrt(s()) * R, x = Math.cos(a) * q, y = Math.sin(a) * q * .82; if (ud.every(([X, Y]) => Math.hypot(X - x, Y - y) > d)) ud.push([x, y]); } return ud.map(([x, y], i) => f(x, y, i)).join(''); };
+/* en åben taco set fra oven: bageste kant, fyld og forreste kant */
+const TACO = ([x, y, v, k = 1]) => `<g transform="translate(${x} ${y}) rotate(${v}) scale(${k})">${p('M-12 -34C-27 -18 -27 18 -12 34L6 30V-30Z', 'b')}${p('M-10 -29C-19 -30 -19 -21 -13 -20C-22 -18 -21 -9 -14 -9C-23 -6 -22 3 -14 3C-22 6 -21 14 -13 14C-20 18 -18 26 -9 27L8 24V-26Z', 'b')}${p('M-12 -24L-2 -20M-15 -13C-9 -16 -6 -10 0 -12M-16 -2L-3 -4M-15 8C-10 5 -6 11 -1 8M-13 20L-2 17', 't')}${p('M-4 -35C18 -30 28 -14 27 2C26 18 16 31 -4 35C-9 22 -10 -20 -4 -35Z', 'b')}${p('M8 -18L10 -16M16 -4L17 -1M9 6L11 8M15 16L13 18M2 22L4 21M3 -5L4 -3', 't')}</g>`;
 const FORM = {
   pure: () => { const d = 'M-25 28C-33 0 -17 -32 13 -46C27 -52 35 -44 25 -34C5 -16 1 6 9 30C13 46 -19 52 -25 28Z'; return p(d, 'f') + p('M-15 24C-19 2 -9 -20 11 -34M-5 30C-9 10 -5 -8 9 -24', 't'); },
   mos: () => p('M-38 6C-40 -18 -18 -34 6 -32C30 -30 42 -12 38 8C34 28 14 36 -8 34C-26 32 -37 24 -38 6Z', 'f') + p('M-22 4C-22 -12 -8 -20 6 -19C20 -18 27 -7 24 6C21 18 8 22 -4 20', 't'),
@@ -72,7 +74,9 @@ const FORM = {
   trekant: () => p('M-30 24L0 -36L30 24C12 32 -12 32 -30 24Z', 'b') + p('M-24 19C-8 25 8 25 24 19M-8 -8L8 -8M-14 6L14 6', 't'),
   kugle: () => c(0, 0, 17, 'b') + p('M-10 -5C-4 -13 6 -12 11 -5M-9 4C-2 -2 6 -1 10 5', 't'),
   dyppe: () => c(0, 0, 21, 'b') + c(0, 0, 17, 'v') + p('M-8 -2C-4 -8 4 -8 8 -2', 't'),
-  taco: () => [[-20, 4, -14], [16, -2, 8]].map(([x, y, v]) => `<g transform="translate(${x} ${y}) rotate(${v})">${p('M-15 -28C6 -32 18 -14 17 2C16 20 4 32 -13 28C-10 10 -10 -10 -15 -28Z', 'b')}${p('M-15 -28C-22 -10 -21 12 -13 28M-11 -18L-16 -12M-11 -4L-18 0M-11 10L-16 15', 't')}</g>`).join(''),
+  taco: () => [[-24, 2, -10], [20, 0, 10]].map(TACO).join(''),
+  ravioli: () => [0, 1, 2, 3, 4].map(i => { const v = i * 72 - 90, x = 34 * Math.cos(v * Math.PI / 180), y = 34 * Math.sin(v * Math.PI / 180); return `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${v + 90 + (i % 2 ? 12 : -9)})">${p('M-15 -15L-10 -14L-5 -15L0 -14L5 -15L10 -14L15 -15L14 -10L15 -5L14 0L15 5L14 10L15 15L10 14L5 15L0 14L-5 15L-10 14L-15 15L-14 10L-15 5L-14 0L-15 -5L-14 -10Z', 'b')}${c(0, 0, 8.5, 'b')}${p('M-4 -4C-1 -6 3 -5 5 -2', 't')}</g>`; }).join(''),
+  tacoer: () => [[-36, 4, -12, .8], [0, -2, 0, .8], [36, 4, 12, .8]].map(TACO).join(''),
   burger: () => c(0, 0, 33, 'b') + klynge(16, 24, 8, (x, y, i) => el(x, y, 2, 1.2, i * 40)) ,
   rulle: () => [[-14, 0, -20], [16, 4, -20]].map(([x, y, v]) => `<g transform="translate(${x} ${y}) rotate(${v})">${p('M-11 -30H11V26C6 32 -6 32 -11 26Z', 'b')}${el(0, -30, 11, 6, 0)}${el(0, -30, 6, 3, 0, 't')}${p('M-11 -12L11 -4M-11 6L11 14', 't')}</g>`).join(''),
   spyd: () => [[0, -10, -12], [0, 12, -12]].map(([x, y, v]) => `<g transform="translate(${x} ${y}) rotate(${v})">${p('M-50 0H50', 's')}${[-28, -10, 8, 26].map(q => `<rect class="b" x="${q - 8}" y="-8" width="16" height="16" rx="3"/>`).join('')}</g>`).join(''),

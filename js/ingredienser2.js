@@ -28,7 +28,7 @@ citrongræs|citrongræs|grønt|friskhed aroma||citrongræs|limeskal~0.15~Kom den
 limeblade|limeblade|grønt|aroma|||limeskal~0.25~Revet skal af en kvart lime pr. blad.~tsk;laurbær~0.5~Dybere og mindre frisk.;citrongræs~5~Samme retning.~g
 paneer|paneer|mejeri|protein||paneer|halloumi~1~Mere salt. Skru ned for saltet.;fast tofu~1~Pres den først.;kikærter~1~Klar med det samme.
 basmatiris|basmatiris|kolonial|fylde||basmatiris|ris~1~Mere klæbrige.;bulgur~1~Kortere tid.;quinoa~1~Skyl den godt.
-safran|safran|krydderi|aroma||safran|gurkemeje~1.5~Farven, men en mere jordet smag. Brug lidt.;paprika~2~Varm farve.;karry~1.5~En anden retning.
+safran|safran|krydderi|aroma||safran|gurkemeje~1.5~Farven, men en mere jordet smag. Brug lidt.;paprika~2~Varm farve.;karry~1.5~En anden retning.;kardemomme~0.5~Duft i stedet for farve.;stødt koriander~1~Mild, varm duft, men ingen farve.
 nakkefilet|nakkefilet af svin|kød|protein fedt umami||nakkefilet|svinebov~1~Klassikeren. Samme tid.;oksebryst~1~Tager 1-2 timer længere.;kyllingelår~0.8~Kun 2 timer.
 æblejuice|æblejuice|drikke|sødme syre||æblejuice|kyllingefond~1~Mindre sød.;appelsinjuice~1~Mere syre.;vand~1~Tilsæt en spsk honning.;druesaft~1~Lige så sød, men mørkere.
 ketchup|ketchup|kolonial|sødme umami||ketchup|hakkede tomater~1.5~Kog det tykt med lidt sukker og eddike.;tomatpuré~0.5~Rør op med vand, eddike og sukker.;passata~1.4~Kog den ind.
@@ -62,7 +62,7 @@ szechuanpeber|szechuanpeber|krydderi|stærk aroma|||peber~0.8~Uden den prikkende
 udonnudler|udonnudler|kolonial|fylde||udon|nudler~0.6~Tyndere. Vægten er tørre nudler.;spaghetti~0.5~Kog den helt mør.;risnudler~0.5~Glutenfri.
 stjerneanis|stjerneanis|krydderi|aroma|||fennikelfrø~0.7~Samme anis, mildere.~tsk;allehånde~0.3~Mere nellike.~tsk;kanelstang~0.5~Kun varmen.
 kanelstang|kanelstang|krydderi|aroma sødme|||kanel~0.5~Mindre klar væske.~tsk;stjerneanis~1~Mere lakrids.;allehånde~0.5~Mere krydret.~tsk
-korianderfrø|hele korianderfrø|krydderi|aroma|||stødt koriander~0.8~Rist den kortere.;fennikelfrø~0.8~Mere anis.;spidskommen~0.6~Mere jordet.
+korianderfrø|hele korianderfrø|krydderi|aroma|||stødt koriander~0.8~Rist den kortere.;fennikelfrø~0.8~Mere anis.;spidskommen~0.6~Mere jordet.;kommen~0.5~Mere kraftig og lidt anis.;garam masala~0.7~Varm blanding med koriander i.
 radise|radiser|grønt|sprød stærk|15|radiser|agurk~1~Mildere.;majroe~1~Næsten samme bid.;gulerod~1~Sødere.;hvidkål~1~Fint snittet, samme knas.
 baguette|baguette|brød|sprød fylde||baguette|surdejsbrød~1~Mere syrligt og sejt.;ciabatta~1~Blødere.;pitabrød~1~Fyld dem.
 røget pølse|røget pølse|kød|salt umami fedt||pølse|chorizo~0.9~Mere krydret. Skru ned for paprika.;bacon~0.7~Mere salt.;champignon~1~Tilsæt ekstra røget paprika.
