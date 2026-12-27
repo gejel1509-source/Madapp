@@ -22,7 +22,7 @@ for (const r of OPS.flatMap(r => r.niv ? [0, 1, 2].map(n => Object.assign(UDGAVE
   if (!r.ing.some(i => i[3] === '!')) obs.push(r.id + ': ingen hovedingrediens');
   const alle = [r.steps, ...['fast', 'slow'].map(k => Object.values((r[k] || {}).rep || {}))].flat();
   const brugt = new Set();
-  alle.forEach(s => (s[4].match(/\[([^\]]+)\]/g) || []).forEach(k => { const i = k.slice(1, -1), c = i.indexOf(':'); (c < 0 ? i : i.slice(0, c)).split('+').map(x => x.split('@')[0]).forEach(id => { brugt.add(id); if (!har.has(id)) E(r, 'trin bruger [' + id + '], som ikke er på listen'); }); }));
+  alle.forEach(s => (s[4].match(/\[([^\]]+)\]/g) || []).forEach(k => { const i = k.slice(1, -1); i.split('+').map(x => x.split(/[@:]/)[0]).forEach(id => { brugt.add(id); if (!har.has(id)) E(r, 'trin bruger [' + id + '], som ikke er på listen'); }); }));
   har.forEach(id => { if (!ING[id]) E(r, 'ukendt vare ' + id); if (!brugt.has(id)) E(r, 'varen ' + id + ' bruges ikke i nogen trin'); });
   /* tid: summen af trin skal kunne rummes nogenlunde */
   const sum = r.steps.reduce((a, s) => a + s[3], 0); if (!r.niv && Math.abs(sum - r.min) > Math.max(12, r.min * 0.3)) obs.push(r.id + ': trin ' + sum + ' min, angivet ' + r.min);

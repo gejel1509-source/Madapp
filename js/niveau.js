@@ -23,7 +23,7 @@ const RO = { ovn: 6, simre: 8, hvil: 5, køl: 5, marinér: 5, kog: 9 };
 const passer = (s) => !!s.pas || (RO[s[1]] !== undefined && s[3] >= RO[s[1]]);
 const KLAM = /\[([^\]]+)\]/g;
 /* varer i en tekst: [id, mængde, enhed] */
-const varerI = (t) => { const ud = []; for (const m of t.matchAll(KLAM)) { const k = m[1].indexOf(':'); (k < 0 ? m[1] : m[1].slice(0, k)).split('+').forEach(x => { const a = x.match(/^(.+?)@([\d.]+) ?(g|ml|spsk|tsk|stk|fed|blade|bundt)$/); if (a) ud.push([a[1], +a[2], a[3]]); }); } return ud; };
+const varerI = (t) => { const ud = []; for (const m of t.matchAll(KLAM)) { m[1].split('+').forEach(x => { const a = x.split(':')[0].match(/^(.+?)@([\d.]+) ?(g|ml|spsk|tsk|stk|fed|blade|bundt)$/); if (a) ud.push([a[1], +a[2], a[3]]); }); } return ud; };
 /* læg to mængder sammen */
 const plus = (id, a, b) => { if (!a) return b; if (a[1] === b[1]) return [a[0] + b[0], a[1]]; const x = SKE[a[1]], y = SKE[b[1]], t = TÆT[id];
   if (x && y) { const ml = a[0] * x + b[0] * y; return a[1] === 'ml' || b[1] === 'ml' ? [ml, 'ml'] : [ml / 15, 'spsk']; }

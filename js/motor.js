@@ -141,8 +141,8 @@ const lap = (s) => {
 const saetning = (r, s, vis, mrk) => {
   const brugt = [], navne = [], maal = [];
   const klammer = (t) => t.replace(/\[([^\]]+)\]/g, (_, inde) => {
-    const k = inde.indexOf(':'), ids = (k < 0 ? inde : inde.slice(0, k)).split('+');
-    const n = ids.map(x => { const [id, mm] = x.split('@'), v = vis[id]; if (!v) return null; brugt.push(id); const a = mm && v.dl(mm); if (a) maal.push([id, a]); const navn = k > 0 && !v.byttet ? inde.slice(k + 1) : v.navn; return mrk(a && k < 0 ? a.replace(/ stk$/, '') + ' ' + navn : navn, v); }).filter(Boolean);
+    /* hver vare kan have sit eget ord: [smør@20g+citron@0.25stk:citronsaft] */
+    const n = inde.split('+').map(del => { const k = del.indexOf(':'), [id, mm] = (k < 0 ? del : del.slice(0, k)).split('@'), v = vis[id]; if (!v) return null; brugt.push(id); const a = mm && v.dl(mm); if (a) maal.push([id, a]); const navn = k > 0 && !v.byttet ? del.slice(k + 1) : v.navn; return mrk(a && k < 0 ? a.replace(/ stk$/, '') + ' ' + navn : navn, v); }).filter(Boolean);
     if (!n.length) return '∅';
     navne.push(og(n)); return '§' + (navne.length - 1) + '§';
   });

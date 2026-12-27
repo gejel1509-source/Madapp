@@ -34,6 +34,8 @@ const FORM = {
   spejlaeg: () => p('M-24 2C-26 -14 -10 -24 6 -21C22 -19 28 -5 22 9C16 22 -2 24 -13 18C-20 14 -23 10 -24 2Z', 'b') + c(1, 0, 9, 'v'),
   blomme: () => c(0, 0, 10, 'b') + p('M-4 -5C-1 -8 4 -7 6 -4', 't'),
   aeg: () => [[-13, 0, -20], [14, 3, 25]].map(([x, y, v]) => el(x, y, 14, 10, v) + el(x, y, 6, 5.6, 0, 'v')).join(''),
+  /* tarteletter set ovenfra: bølget kant og en skål i midten */
+  tartelet: () => [[-17, 8], [17, 8], [0, -16]].map(([x, y]) => { let d = ''; for (let i = 0; i <= 14; i++) { const a = i / 14 * 6.2832, b = a - .2244; d += i ? `Q${(x + 19 * Math.cos(b)).toFixed(1)} ${(y + 19 * Math.sin(b)).toFixed(1)} ${(x + 15 * Math.cos(a)).toFixed(1)} ${(y + 15 * Math.sin(a)).toFixed(1)}` : `M${x + 15} ${y}`; } return p(d + 'Z', 'b') + c(x, y, 10.5, 's'); }).join(''),
   ringe: () => klynge(8, 21, 7, (x, y, i) => c(x, y, 5 + i % 3 * 1.6, 's')),
   skaale: () => [[-14, 2, -30], [2, -8, 20], [15, 4, 70], [0, 11, 160]].map(([x, y, v]) => `<g transform="translate(${x} ${y}) rotate(${v})">${p('M-9 4A9 8 0 0 1 9 4M-6 5A6 5 0 0 1 6 5')}</g>`).join(''),
   halvloeg: () => c(0, 0, 16, 'b') + c(0, 0, 11.5, 't') + c(0, 0, 7.2, 't') + c(0, 0, 3.2, 't'),
@@ -68,6 +70,7 @@ const FORM = {
   pandekager: () => c(4, 6, 38, 'b') + c(0, 0, 38, 'b') + p('M-24 -8C-10 -26 14 -24 24 -8M-20 14C-6 24 12 22 22 12', 't'),
   wok: () => klynge(15, 36, 14, (x, y, i) => i % 3 ? p(`M${(x - 7).toFixed(1)} ${y.toFixed(1)}c2 -6 11 -7 14 -1c1 5 -10 8 -14 1Z`, 'b') : p(`M${(x - 8).toFixed(1)} ${(y + 3).toFixed(1)}q8 -9 16 -2`, 's')),
   is: () => [[-12, -8, 12], [12, 6, 40], [-6, 14, 70]].map(([x, y, v]) => `<rect class="b" x="${x - 9}" y="${y - 9}" width="18" height="18" rx="3" transform="rotate(${v} ${x} ${y})"/>`).join(''),
+  baand: () => [[-14, 4, 20], [10, -6, -35], [2, 12, 70]].map(([x, y, v]) => `<g transform="translate(${x} ${y}) rotate(${v})">` + p('M-15 3Q-11 -8 -4 0T8 -1T16 -5L16 1Q12 0 8 5T-4 6T-15 9Z', 'b') + '</g>').join(''),
   svaer: () => [-10, 0, 10].map((x, i) => p('M-5 -15L5 -13L4 15L-5 13Z', 'b').replace('<path', `<path transform="translate(${x * 1.3} 0) rotate(${i * 11 - 12})"`)).join('')
 };
 const tegn = ([f, x, y, v = 0, k = 1]) => `<g transform="translate(${x} ${y}) rotate(${v}) scale(${k})">${FORM[f]()}</g>`;
