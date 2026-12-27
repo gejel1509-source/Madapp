@@ -36,7 +36,7 @@ const halve = (m) => broek(Math.max(0.5, Math.round(m * 2) / 2)) + ' stk';
 const stykTxt = (id, m) => {
   if (id === 'æg') return m < 0.17 ? '1 tsk pisket' : m < 0.42 ? '1 spsk pisket' : halve(m);
   if (id === 'laurbær' || id === 'nelliker') return Math.max(1, Math.round(m)) + ' stk';
-  if (['chili', 'avocado', 'kanelstang'].includes(id)) return halve(m);
+  if (['chili', 'avocado', 'kanelstang', 'stjerneanis'].includes(id)) return halve(m);
   if (['citron', 'lime', 'appelsin'].includes(id)) return m < 0.19 ? '1 lille båd' : m < 0.9 ? broek(Math.round(m * 4) / 4) + ' stk' : halve(m);
   return maengde(m, 'stk');
 };
@@ -223,6 +223,8 @@ const byg = (r0, st = {}, mrk = (n) => n) => {
 };
 /* bytter al alkohol ud med den første alkoholfri erstatning */
 const udenAlkohol = (r, byt = {}) => { const b = { ...byt }; r.ing.forEach(([id]) => { if (ingOf(id).r.includes('alkohol')) { const s = erstatninger(r, id)[0]; if (s) b[id] = s.i; } }); return b; };
+/* det, der skal siges højt: rettens egen advarsel, og at frosne bær skal koges */
+const advarsel = (r, b) => [r.niv && r.niv.warn || r.warn || '', b && b.ing.some(x => x.vareId === 'bær') ? 'Frosne bær skal koge i 1 minut, før du spiser dem, også hvis de skal bruges kolde. Friske bær skal bare skylles.' : ''].filter(Boolean).join(' ');
 const tidstekst = (m) => m < 60 ? m + ' min' : m >= 1440 ? Math.round(m / 1440) + ' døgn' : Math.floor(m / 60) + ' t' + (m % 60 ? ' ' + Math.round(m % 60) + ' min' : '');
 /* Årstider. Måneder 1-12 pr. dansk råvare (friland og godt lager). Kilde og metode står på siden Kilder. */
 const SAES = ['vinter', 'forår', 'sommer', 'efterår'];
@@ -243,5 +245,5 @@ const rettensSaeson = (r) => {
 };
 /* bedste sæsonbytte: den første erstatning, som selv er i sæson (eller ikke har nogen) */
 const saesonbytte = (r, id, sa) => { const e = erstatninger(r, id); return e.find(s => varesaeson(s.i, sa) >= 2) || null; };
-window.MOTOR = { udgave: UDGAVE, SAES, MND, saesonNu, varesaeson, rettensSaeson, saesonbytte, byg, erstatninger, maengde, omregn, og, udenAlkohol, tidstekst, KOMP };
+window.MOTOR = { udgave: UDGAVE, SAES, MND, saesonNu, varesaeson, rettensSaeson, saesonbytte, byg, erstatninger, maengde, omregn, og, udenAlkohol, advarsel, tidstekst, KOMP };
 })();

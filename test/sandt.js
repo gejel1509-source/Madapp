@@ -6,6 +6,8 @@ const REGLER = [
   [new RegExp('\\b' + TAL + ' gange (så|hurtigere|stærkere|mere (smag|saft|knas|olie))\\b', 'i'), 'opfundet tal: skriv "mere" eller giv en kilde', /1,3 gange så meget vand|fem gange kraftigere/],
   [/\b(dobbelt|halvt) så (mange?t? ?)?(smag|saft|saftig|hurtig|sprød|dyb|tung|nem|knas|olie|skorpe|let\b)/i, 'opfundet tal: skriv "mere" eller "mindre"'],
   [/\b(dobbelt|halvt) så meget (smag|saft|knas|olie|skorpe|smør|ud|vand|af)\b/i, 'opfundet tal: skriv "mere" eller "mindre"'],
+  [/\b(to|tre|fire|fem|ti|tyve|hundrede|mange|\d+) gange (?!mere( og|$)|tre)[a-zæøå]+(ere|re)\b/i, 'opfundet tal: skriv "meget" eller "langt"', /fem gange kraftigere|bruges to gange/],
+  [/på halv tid|halvdelen af (smagen|oplevelsen|glæden)|det halve af smagen|(smager|dufter) (af det )?dobbelt|det ældste (par|makkerpar)|den ældste dessert/i, 'opfundet mængde eller historie'],
   [/\b\d+ ?(%|procent) (mere|mindre|bedre|hurtigere)\b/i, 'opfundet procent'],
   [/kokkehemmelighed|hemmelig(t|e)? (trick|ingrediens)|kokke har altid|videnskaben (siger|viser)|undersøgelser viser|forskere (siger|har fundet)/i, 'påstand uden kilde', /Italienske fysikere/],
   [/Velouté.{0,30}(kinesisk|wok)|(kinesisk|wok).{0,30}velouté/i, 'det hedder velveting'],
@@ -22,5 +24,8 @@ for (const f of fs.readdirSync(J).filter(x => x.endsWith('.js'))) {
 global.window = global;
 for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(J).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5))]) { const k = fs.readFileSync(J + f + '.js', 'utf8'); (0, eval)(k); }
 const ORD = { en: 1, et: 1, to: 2, tre: 3, fire: 4, fem: 5, seks: 6 }, laes = t => { const m = String(t || '').toLowerCase().match(/\b(en|et|to|tre|fire|fem|seks|\d+) (dag|uge)[a-zæøå]*\b/); return m ? (ORD[m[1]] || +m[1]) * (m[2] === 'uge' ? 7 : 1) : 0; };
+/* rå bær skal være friske: frosne kan have virus med og skal koges i 1 minut */
+OPS.filter(r => r.niv).forEach(r => { const alle = r.niv.dele.flatMap(d => d[1].flatMap(u => u.t || [])).concat(r.niv.an || []); alle.forEach(t => { if (/\[(?:[^\]]*\+)?bær@/.test(t[4]) && !/\b[Kk]og\b|\b[Bb]ag\b/.test(t[4]) && t[1] !== 'ovn' && t[1] !== 'gryde' && !/frisk/.test(t[4])) F.push(r.id + ' "' + t[0] + '" bruger rå bær uden at sige friske'); }); });
+if (!/bær/.test(fs.readFileSync(J + 'motor.js', 'utf8').match(/const advarsel.*/)?.[0] || '')) F.push('advarslen om frosne bær mangler i motor.js');
 let par = 0; OPS.filter(r => r.niv && r.keep).forEach(r => { const a = laes(r.keep), b = laes(r.niv.foer); if (!a || !b) return; par++; if (a !== b) F.push(r.id + ' holdbarhed: "' + r.keep + '" mod "' + r.niv.foer + '"'); });
 console.log(antal + ' sætninger, ' + par + ' holdbarheder sammenlignet'); console.log(F.length ? 'FEJL ' + F.length + '\n' + F.slice(0, 60).join('\n') : 'Alt i orden'); process.exit(F.length ? 1 : 0);

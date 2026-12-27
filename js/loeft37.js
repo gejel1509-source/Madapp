@@ -54,7 +54,7 @@ loeft('sproedekik', {
 { const chips = P(['Bag tortillachips', 'ovn', 6, 15, 'Pensl [tortillas@3stk] med [rapsolie@1spsk], skær dem i trekanter, og bag dem ved 190 °C i 11 minutter. Drys med [salt@0.25tsk].', 'De er gyldne i kanten og stive.', 'De bliver først helt sprøde, når de er kolde. Tag dem ud, mens midten stadig er lys.', 'Er de bløde kolde, så giv dem 3 minutter mere.']);
 loeft('guacamole', {
   t: ['Guacamole', 'Guacamole med ristede græskarkerner og egne chips', 'Guacamole med brændt lime og salsa macha'],
-  s: ['Cremet avocado med lime og bid', 'Mere knas og mere majs og nød', 'Røget syre og en mørk, sprød chiliolie'],
+  s: ['Cremet avocado med lime og bid', 'Mere knas og en smag af ristede kerner', 'Røget syre og en mørk, sprød chiliolie'],
   faar: ['Den rigtige, uden cremefraiche og uden undskyldninger.', 'Chips, der smager af noget selv.', 'En grøn skål med en hel verden på toppen.'],
   oever: ['At mase smagen ud først.', 'At bage chips og riste kerner.', 'At brænde syre og lave en mexicansk chiliolie med nødder.'],
   koster: ['En gaffel og en skål.', 'En bageplade.', 'En pande og tålmodighed med hvidløget.'],
@@ -158,7 +158,7 @@ loeft('gambas', {
   st: [['Seje', 'De fik for lang tid.'], ['Flad', 'Salt på rejerne, før de steges.'], ['Skarp', 'Hvidløget blev brændt.']],
   dele: [
   ['Rejeolie', [
-    { h: 'Skaller stegt i olie', t: [GIV('olie', ['Steg skallerne i olie', 'pande', 4, 9, 'Pil [rejer@300g], og læg dem på køl. Steg skallerne i [olivenolie@100ml] i 6 minutter, pres dem, og si olien.', 'Olien er orange og dufter af hav.', 'Skallerne har mere smag end selve rejen. Farven er opløselig i fedt, så olien gør arbejdet.', 'Har du pillede rejer, så rør en halv teske paprika i olien.'])] },
+    { h: 'Skaller stegt i olie', t: [GIV('olie', ['Steg skallerne i olie', 'pande', 4, 9, 'Pil [rejer@300g], og læg dem på køl. Steg skallerne i [olivenolie@100ml] i 6 minutter, pres dem, og si olien.', 'Olien er orange og dufter af hav.', 'Skallerne er fulde af smag, som ellers ender i skraldespanden. Farven er opløselig i fedt, så olien gør arbejdet.', 'Har du pillede rejer, så rør en halv teske paprika i olien.'])] },
     { h: 'Skaller ristet med tomat og timian', t: [GIV('olie', ['Rist skaller og tomatpuré', 'pande', 5, 14, 'Pil [rejer@320g], og læg dem på køl. Steg skallerne i [olivenolie@110ml] i 7 minutter, rist [tomatpuré@1tsk+timian@2g] med i 2 minutter, pres dem hårdt, og si olien.', 'Olien er dybrød, og skallerne er tørre.', 'Tomatpuréen giver umami og farve. Presset giver de sidste dråber fra hovederne, og de er de bedste.', 'Er olien uklar, så lad den stå, og hæld det klare fra.'])] }, 1]],
   ['Rejer', [
     { h: 'Stegt i hvidløg og chili', t: [TAG('olie', ['Gyld hvidløget', 'pande', 3, 5, 'Varm [hvidløg@6fed], i tynde skiver, i olien i 3 minutter, og kom [chiliflager@0.5tsk] i.', 'Skiverne er lysegyldne i kanten.', 'Brunt hvidløg er bittert. De bliver mørkere, når rejerne kommer i, så stop før.', 'Er de brune, så løft dem op, og gem dem til pynt.']), GIV('reje', ['Steg rejerne', 'pande', 6, 4, 'Salt rejerne med [salt@0.5tsk+røget paprika@0.25tsk], og steg dem i olien i 1½ minut på hver side.', 'De former et C og er lige blevet hvide.', 'Et C er perfekt, og et O har fået for meget. Eftervarmen klarer den sidste grad.', 'Er de glasagtige i midten, så lad dem ligge i olien uden varme.'])] }, 0,

@@ -15,7 +15,7 @@ kalveskank|kalveskank i skiver|kød|protein|350|kalveskank|oksebov~0.8~I store s
 fennikel|fennikel|grønt|friskhed sprød|250|fennikel|selleri~1~Bladselleri i tynde skiver, uden anis.;spidskål~1~Fint snittet, mildere.;æble~0.8~Sødere og lige så sprød.
 medister|medisterpølse|kød|protein fedt||medister|røget pølse~0.8~Skal kun varmes og brunes.;frikadellefars~1~Form den til aflange boller.;vegetariske pølser~1~Skal kun steges igennem.
 hvidkål|hvidkål|grønt|sprød sødme|1200|hvidkål|spidskål~1~Bliver hurtigere mør.;savojkål~1~Mere smag.;grønkål~0.8~Mørkere og kraftigere.
-hindbær|friske hindbær|grønt|syre sødme||hindbær|bær~1~Fra frost. Lad dem tø i en si.;jordbær~1~Sødere. Skær dem i halve.;blåbær~1~Mindre syre. Tilsæt lidt citron.
+hindbær|friske hindbær|grønt|syre sødme||hindbær|bær~1~Fra frost: kog dem i 1 minut, og køl dem.;jordbær~1~Sødere. Skær dem i halve.;blåbær~1~Mindre syre. Tilsæt lidt citron.
 rosiner|rosiner|kolonial|sødme|||tørret frugt~1~Hak den fint.;tranebær, tørrede~1~Mere syre.;dadler~1~Hakkede. Sødere.
 nelliker|hele nelliker|krydderi|aroma|||allehånde~1~Hele korn. Mildere.;stjerneanis~0.3~Lakridsagtig. Én er nok.;kanelstang~0.3~Varm og sød. Brug en lille stang.;muskatnød~0.3~Varm og krydret. Riv lidt ad gangen.
 danskvand|danskvand|drikke|friskhed|||tonicvand~1~Bitter og sødere. Skru ned for sukkeret.;ginger ale~1~Sødere. Skru ned for sukkeret.
@@ -50,7 +50,7 @@ SR('alle', 'frikadeller tortilla ovnkartofler pommes hakkeboef roeraeg omelet pi
 window.AARSTID = {
   vinter: { navn: 'Vinter', mdr: 'december til februar', farve: '#2f5fd0', kort: 'Rodfrugter, kål og lange gryder',
     tekst: 'Kulden gør grønkål og rosenkål sødere, og rodfrugterne kommer fra lager. Nu er det tid til braisering, supper og citrus, der skærer igennem det tunge.',
-    smag: 'Tænk syre. Vintermad er fed og sød, og næsten altid er det et skvæt eddike, citron eller syltet grønt, der mangler.',
+    smag: 'Tænk syre. Vintermad er fed og sød, og næsten altid er det en skvæt eddike, citron eller syltet grønt, der mangler.',
     traen: ['Braisering og simren', 'Fond og kraft', 'Ristede rodfrugter ved høj varme'], mod: ['braisering', 'fond', 'stegetid'],
     gem: ['Kog fond af skrog og ben, og frys den i små portioner.', 'Salt citroner i glas. De er klar til foråret.', 'Bag rugbrød i dobbelt portion, og frys i skiver.'],
     drik: ['Alkoholfri gløgg', 'Varm æblemost med kanel', 'Kraftig sort te', 'Alkoholfri stout 0,0 %'], hoej: 'Jul, nytår og fastelavn: flæskesteg, risalamande og nytårstorsk.' },

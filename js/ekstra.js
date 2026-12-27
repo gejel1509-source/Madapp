@@ -85,6 +85,7 @@ window.KILDER = [
 ['Idaho State University (USDA-tal)', 'Hvor meget alkohol der er tilbage efter kogning', 'https://www.isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html'],
 ['Accademia Italiana della Cucina', 'Den opdaterede opskrift på ragù bolognese, 2023', 'https://www.accademiaitalianadellacucina.it'],
 ['America’s Test Kitchen', 'Forhold i carbonara', 'https://www.americastestkitchen.com/lessons/recipes/364-spaghetti-carbonara'],
+['Videnskab.dk', 'Hvorfor frosne bær skal koge i 1 minut', 'https://videnskab.dk/krop-sundhed/hvorfor-skal-man-koge-frosne-baer-man-koeber/'],
 ['Videnskab.dk', 'Hvordan svær bliver sprød', 'https://videnskab.dk/miljo-naturvidenskab/hvordan-far-jeg-sprode-svaer-pa-flaeskestegen'],
 ['Teknologisk Institut', 'Hvorfor hele stykker oksekød må være rosa, og hakket kød ikke må', 'https://www.teknologisk.dk/_/media/82225_15405_produktark-sikker-tilberedning_web.pdf'],
 ['Madens Verden', 'Kernetemperaturer til kød, fjerkræ og fisk', 'https://madensverden.dk/kernetemperatur-og-stegetid-paa-alt-koed/'],

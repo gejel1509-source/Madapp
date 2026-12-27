@@ -122,7 +122,7 @@ window.OPS.push(
  ['Kød','pande',9,9,'Skær [svinemørbrad] i tynde skiver, og vend dem med [fiskesauce+hvidløg] og resten af sukkeret.|Steg dem hårdt i [rapsolie], til de er mørke i kanten og mindst 65 °C.',''],
  ['Saml','anret',5,6,'Varm [baguette] sprød, og smør den med [mayonnaise].|Fyld med kød, syltet grønt, [agurk+chili+koriander].','']]},
 {id:'larb',t:'Larb, thailandsk salat med hakket kød',k:'Asiatisk',c:['hverdag'],l:1,p:2,min:25,act:20,tr:['syrlig','urter','stærk'],pic:'plate|ragu,salat,urter,chili',
- why:'Ristede, knuste ris giver knas og nøddesmag og suger dressingen. Det er rettens hemmelighed.',
+ why:'Ristede, knuste ris giver knas og nøddesmag og suger dressingen. Spring dem ikke over.',
  ing:[['ris',40,'g'],['hakket svinekød',300,'g','!'],['fiskesauce',2,'spsk'],['lime',1.5,'stk'],['sukker',1,'tsk'],['chiliflager',1,'tsk'],['skalotteløg',50,'g'],['mynte',15,'g'],['koriander',10,'g'],['salat',150,'g']],
  steps:[['Rist ris','pande',5,8,'Rist rå [ris] på en tør pande, til de er mørkegyldne. Stød dem til groft sand i en morter.',''],
  ['Kog kødet','pande',7,6,'Steg [hakket svinekød] med 3 spsk vand, til det er helt gennemstegt. Det skal ikke brune.','Lad saften blive.'],

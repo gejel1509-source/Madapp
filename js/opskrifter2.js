@@ -48,7 +48,7 @@ window.OPS.push(
 {id:'overnight',t:'Overnight oats med bær og ristede nødder',k:'Morgenmad',c:['morgenmad','madpakke'],l:1,p:2,min:485,act:5,tr:['sød','syrlig','cremet'],pic:'glass|#ead9b0,#b83a5a,#fffaf0',
  why:'Grynene suger væde i ro og bliver cremede uden varme. Yoghurt giver syre, så det ikke bliver tungt.',
  ing:[['havregryn',100,'g','!'],['mælk',200,'ml'],['græsk yoghurt',150,'g'],['honning',1,'spsk'],['salt',0.13,'tsk'],['bær',150,'g'],['hasselnødder',30,'g']],
- steps:[['Rør om aftenen','rør',0,5,'Rør [havregryn+mælk+græsk yoghurt+honning+salt] sammen i to glas.|Læg [bær] ovenpå.','Frosne bær tør op i løbet af natten og bliver selv til sauce.'],
+ steps:[['Rør om aftenen','rør',0,5,'Rør [havregryn+mælk+græsk yoghurt+honning+salt] sammen i to glas.|Læg [bær] ovenpå.','Er bærrene frosne, så kog dem i 1 minut, og køl dem først.'],
  ['Nat på køl','køl',0,480,'Stil glassene på køl natten over.','Holder i 3 dage.'],
  ['Top om morgenen','anret',0,1,'Drys med ristede [hasselnødder].','Nødder først til sidst, ellers bliver de bløde.']]},
 /* ---------- Snacks ---------- */
@@ -178,7 +178,7 @@ window.OPS.push(
  pack:'Pak salaten i en bøtte og rugbrødet for sig. Holder 2 dage på køl, og den skal holdes kold.',
  ing:[['kyllingebryst',300,'g','!'],['karry',2,'tsk'],['rapsolie',1,'spsk'],['mayonnaise',50,'g'],['cremefraiche',75,'g'],['æble',100,'g'],['selleri',60,'g'],['citron',0.33,'stk'],['salt',0.75,'tsk'],['rugbrød',300,'g'],['purløg',6,'g']],
  steps:[['Pocher kyllingen','simre',2,18,'Læg [kyllingebryst] i koldt, saltet vand, varm op til lige under kogepunktet, og sluk ved 75 °C i midten.|Køl den i vandet i 10 minutter.','Blid varme er grunden til, at den er saftig dagen efter.'],
- ['Vågn karryen','pande',4,1,'Varm [karry] i [rapsolie] i 40 sekunder, og køl den.',''],
+ ['Væk karryen','pande',4,1,'Varm [karry] i [rapsolie] i 40 sekunder, og køl den.',''],
  ['Rør','rør',0,5,'Rør karryolien med [mayonnaise+cremefraiche+citron+salt].|Vend kylling i tern, [æble+selleri] i.','Æble og selleri er der for knasets skyld. Skær dem ens og småt.'],
  ['Server','anret',0,2,'Læg salaten på [rugbrød], og drys med [purløg].','']],
  fast:{min:12,note:'Brug rester af stegt kylling fra i går.',skip:[0]}},

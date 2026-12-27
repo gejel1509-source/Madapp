@@ -61,7 +61,7 @@ dashi|dashi|kolonial|umami||dashi|kyllingefond~1~Rundere. Uden røget fiskesmag.
 szechuanpeber|szechuanpeber|krydderi|stærk aroma|||peber~0.8~Uden den prikkende følelse.;korianderfrø~1~Mere citrus.;citronpeber~0.8~Frisk, uden prikken.;chiliflager~0.5~Varme i stedet for prikken.
 udonnudler|udonnudler|kolonial|fylde||udon|nudler~0.6~Tyndere. Vægten er tørre nudler.;spaghetti~0.5~Kog den helt mør.;risnudler~0.5~Glutenfri.
 stjerneanis|stjerneanis|krydderi|aroma|||fennikelfrø~0.7~Samme anis, mildere.~tsk;allehånde~0.3~Mere nellike.~tsk;kanelstang~0.5~Kun varmen.
-kanelstang|kanelstang|krydderi|aroma sødme|||kanel~0.5~Mindre klar væske.~tsk;stjerneanis~1~Mere lakrids.;allehånde~0.5~Mere krydret.~tsk
+kanelstang|kanelstang|krydderi|aroma sødme|||kanel~0.5~Mindre klar væske.~tsk;stjerneanis~1~Mere lakrids.;allehånde~0.5~Mere krydret.~tsk;kardemomme~0.5~Friskere og mere blomstret.~tsk;muskatnød~0.25~Varm og let nøddeagtig. Brug lidt.~tsk
 korianderfrø|hele korianderfrø|krydderi|aroma|||stødt koriander~0.8~Rist den kortere.;fennikelfrø~0.8~Mere anis.;spidskommen~0.6~Mere jordet.;kommen~0.5~Mere kraftig og lidt anis.;garam masala~0.7~Varm blanding med koriander i.
 radise|radiser|grønt|sprød stærk|15|radiser|agurk~1~Mildere.;majroe~1~Næsten samme bid.;gulerod~1~Sødere.;hvidkål~1~Fint snittet, samme knas.
 baguette|baguette|brød|sprød fylde||baguette|surdejsbrød~1~Mere syrligt og sejt.;ciabatta~1~Blødere.;pitabrød~1~Fyld dem.
