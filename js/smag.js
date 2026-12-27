@@ -27,7 +27,7 @@ chili|Røget, mørk og langsomt varmende
 tacos|Krydret kylling mod kold salsa
 shakshuka|Varm tomat, flydende æg og salt feta
 shawarma|Krydret og sprødt, med cremet tahin
-and|Rosa kød, sprødt skind og frisk appelsin
+and|Sprødt skind, sød pastinak og frisk appelsin
 torsk|Blank smørsauce, syre og salte kapers
 groedbroed|Mørk skorpe og en sej, saftig krumme
 aeblekage|Syrlige æbler, knuste makroner og kold fløde
@@ -203,7 +203,7 @@ tomattaerte|Søde tomater, skarp sennep og gylden ost
 baercrumble|Varme, syrlige bær under sprød havre
 jordbaertaerte|Modne bær, kold vanilje og sprød bund
 jordbaerlemonade|Søde bær med et grønt strejf
-svampetoast|Smørstegte svampe, timian og blødt æg
+svampetoast|Smørdampede porrer, sennep og blødt æg
 aeblecrumble|Varmt, syrligt æble og smørsprød havre
 groenkaalssalat|Mørkt grønt, sprødt æble og ristet nød
 graeskarpasta|Sødt græskar, sprød salvie og nøddebrunt smør
@@ -212,7 +212,7 @@ kyllingaeblemost|Syrlig most, sennep og bløde porrer
 roedbedeboeffer|Jordet og sødt, med skarp peberrod
 blommekage|Syrlige blommer i fugtig mandel
 gullasch|Sød paprika, kommen og mørt oksekød
-skovsvamperisotto|Nøddeagtig byg, skovbund og æble
+skovsvamperisotto|Cremet byg, sød selleri, æble og bacon
 groenlangkaal|Cremet grønkål med muskat
 jordskokkesuppe|Nøddeagtig og blød, med sprøde chips
 guleaerter|Mild og tæt, med salt flæsk

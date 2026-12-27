@@ -98,7 +98,7 @@ loeft('aeggemuffins', {
 
 /* ---------- Pulled pork ---------- */
 { const gnid = (g, x) => ['Gnid kødet ind', 'marinér', 0, 4, `Bland [salt@4tsk+brun farin@2spsk+røget paprika@2spsk+spidskommen@2tsk+hvidløgspulver@2tsk+peber@2tsk${x}], og gnid blandingen ind i [nakkefilet@${g}g].`, 'Kødet er helt dækket og mørkerødt.', 'Salt trækker saft ud, og saften opløser krydderierne til en lak. Den bliver til skorpen.', 'Falder det af, så er kødet for tørt. Smør det med en teske sennep først.'];
-const steg = P(['Steg nakken langsomt', 'ovn', 2, 405, 'Læg kødet i et dybt fad med [æblejuice@250ml], og steg det ved 120 °C varmluft i 6-7 timer til 93-95 °C, hvor det er helt mørt.', 'Et termometer glider ind som i blødt smør.', 'Omkring 70 grader går temperaturen i stå længe, fordi kødet sveder. Det er normalt. Vent.', 'Har du travlt, så pak kødet i folie ved 70 grader, og skru op til 140 °C.']);
+const steg = P(['Steg nakken langsomt', 'ovn', 2, 405, 'Læg kødet i et dybt fad med [æblejuice@250ml], og steg det ved 140 °C i 6-7 timer til 93-95 °C, hvor det er helt mørt.', 'Et termometer glider ind som i blødt smør.', 'Omkring 70 grader går temperaturen i stå længe, fordi kødet sveder. Det er normalt. Vent.', 'Har du travlt, så pak kødet i folie ved 70 grader, og skru op til 160 °C.']);
 const hvil = P(['Lad kødet hvile', 'hvil', 0, 32, 'Læg folie løst over, og lad kødet hvile i 30 minutter. Skum fedtet af skyen, og gem begge dele.', 'Kødet er varmt, men til at røre ved.', 'Saften når at sætte sig. Riv det for tidligt, og den ender på brættet.', 'Er det blevet lunkent, så varm det i skyen.']);
 const nu = (t) => { const [a, ...r] = t; return F([a, ...r]); };
 loeft('pulledpork', {

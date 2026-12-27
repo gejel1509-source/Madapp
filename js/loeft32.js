@@ -106,7 +106,7 @@ loeft('kanelsnegle', {
 
 /* ---------- Cookies ---------- */
 { const brun = P(['Brun og køl smørret', 'køl', 5, 19, 'Brun [smør@170g], til det dufter af nødder og har mørke korn. Hæld det i en skål, og køl det i 12 minutter.', 'Det er lunkent og stadig flydende.', 'Kornene er karamelliseret mælk. De giver en småkage dybde på otte minutter.', 'Er det varmt, smelter chokoladen. Vent.']);
-const bag = (m) => TAG('dej', P(['Bag dem halvt rå', 'ovn', 6, 14, `Sæt 12 kugler med god afstand på to plader, og bag dem ved 180 °C i ${RUND(m)} minutter. Bank pladen i bordet, når de kommer ud.`, 'Kanten er gylden, og midten ser rå ud.', 'De bager færdig på pladen. Ser de færdige ud i ovnen, er de hårde på bordet.', 'Er de flade og løbet ud, så var dejen for varm.']));
+const bag = (m) => TAG('dej', P(['Bag dem halvt rå', 'ovn', 6, 2 * m + 4, `Sæt 12 kugler med god afstand på to plader, og bag én plade ad gangen ved 180 °C i ${RUND(m)} minutter. Bank pladen i bordet, når den kommer ud.`, 'Kanten er gylden, og midten ser rå ud.', 'De bager færdig på pladen. Ser de færdige ud i ovnen, er de hårde på bordet.', 'Er de flade og løbet ud, så var dejen for varm.']));
 loeft('cookies', {
   t: ['Chokoladecookies med brunet smør', 'Cookies med to slags chokolade, hasselnød og havsalt', 'Cookies hvilet i to døgn med karamelkerne og flagesalt'],
   s: ['Sprød kant, sej midte og mørk chokolade', 'Ristede nødder og store lommer af chokolade', 'Flydende karamel i midten og smag af malt'],

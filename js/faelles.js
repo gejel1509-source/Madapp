@@ -18,7 +18,12 @@ window.begge = (v) => { const t = TÆT[v.vareId]; let to = ''; if (v.u === 'g' &
 window.valgFor = (r, dag) => { if (dag !== undefined && dag !== '' && S.uge && S.uge.dage[dag] && S.uge.dage[dag].id === r.id) return S.uge.dage[dag]; const t = PLAN.tilpas(UDGAVE(r), S.prof) || { byt: {}, del: [] }; if (r.niv && S.valg[r.id] && S.valg[r.id].niv === undefined) Object.assign(S.valg[r.id], { niv: 1, loft: {}, tid: 'normal' }); return S.valg[r.id] || { p: Math.max(1, r.c.some(c => ['bagværk', 'grund', 'fond', 'sauce', 'dressing', 'olie', 'drik', 'dessert'].includes(c)) || r.p > 4 ? r.p : S.prof.p), tid: 'normal', byt: { ...t.byt }, del: [...t.del], ...(r.niv ? { niv: 1, loft: {} } : {}), ny: true }; };
 window.saetValg = (r, dag, o) => { const v = valgFor(r, dag); Object.assign(v, o); if (v.ny) { delete v.ny; S.valg[r.id] = v; } gem(); return v; };
 const b = (n) => `<b>${e(n)}</b>`;
-window.bygR = (r, v, ren) => MOTOR.byg(r, { p: v.p, tid: v.tid, niv: v.niv, loft: v.loft, byt: v.byt, del: v.del, styrke: v.styrke || S.prof.styrke }, ren ? undefined : b);
+/* ovnen: opskrifterne er skrevet til over- og undervarme. Med varmluft vises alle ovntemperaturer 20 °C lavere. Olie, karamel og kød i midten røres ikke */
+const LUFT = () => S.prof.ovn === 'luft'; window.OVNNAVN = () => LUFT() ? 'varmluft' : 'over- og undervarme';
+window.OVNT = (t, iOvn) => !t || !LUFT() ? t : String(t).split(/(?<=[.!?|])/).map(q => iOvn || /ovn|\bbag(e|er|es|t)?\b/i.test(q) || /minutter ved|\blun/i.test(q) && !/olie/i.test(q) ? q.replace(/(\d{3})(?:-(\d{3}))?(?= °C)/g, (m, a, b) => (a - 20) + (b ? '-' + (b - 20) : '')) : q).join('');
+const ovnTrin = (s) => { const o = s.tek === 'ovn', f = (t) => OVNT(t, o); return { ...s, s: s.s.map(f), se: f(s.se), hv: f(s.hv), galt: f(s.galt), tip: f(s.tip), noter: s.noter.map(f) }; };
+const medOvn = (r, b) => { if (LUFT() && !r.egen) { b.steps = b.steps.map(ovnTrin); if (b.foer) b.foer = b.foer.map(ovnTrin); } return b; };
+window.bygR = (r, v, ren) => medOvn(r, MOTOR.byg(r, { p: v.p, tid: v.tid, niv: v.niv, loft: v.loft, byt: v.byt, del: v.del, styrke: v.styrke || S.prof.styrke }, ren ? undefined : b));
 /* en ret som på et menukort: navn, én linje om smagen, tid */
 window.smagslinje = (r, v) => r.niv && v && v.niv !== undefined && v.niv !== null ? r.niv.s[+v.niv] : SMAG[r.id] || String(r.why || '').split(/(?<=[.!?]) /)[0].replace(/\.$/, '');
 const retInd = (r, x) => `<span class="n">${e(navnAf(r, x.v || PLAN.tilpas(r, S.prof)))}</span><span class="t">${r.niv && !x.v ? 'fra ' : ''}${MOTOR.tidstekst(x.v ? PLAN.tidAf(r, x.v) : r.min)}</span><span class="s">${e(smagslinje(r, x.v))}</span>${x.mk ? `<span class="s mk">${e(x.mk)}</span>` : ''}`;
@@ -34,7 +39,7 @@ window.ordvalg = (g, xs, valgt, navn) => `<div class="sa" role="group" aria-labe
 window.video = (q) => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
 window.varmeord = (n) => ['', 'Laveste varme', 'Lav varme', 'Lav til middel', 'Middel varme', 'Middel varme', 'God middel varme', 'Høj varme', 'Meget høj varme', 'Fuld varme'][n] || '';
 /* komfuret i trin 1-9, ovnen i grader */
-window.varmeH = (s) => { if (s.tek === 'ovn') { const g = s.s.join(' ').match(/(\d{2,3}) °C/); return g && +g[1] >= 80 ? `Ovn ${g[1]} °C` : ''; } return s.varme ? s.varme + ' af 9' : ''; };
+window.varmeH = (s) => { if (s.tek === 'ovn') { const g = PLAN.ovnGrad(s); return g ? `Ovn ${g} °C` : ''; } return s.varme ? s.varme + ' af 9' : ''; };
 /* ---------- tre niveauer ---------- */
 /* fagord i en tekst bliver til noget, man kan trykke på. Kun første gang hvert ord nævnes på siden */
 const FORMER = FAGORD.flatMap(([n, f], i) => f.split('|').map(x => [x, i])).sort((a, b) => b[0].length - a[0].length), FRE = new RegExp('(?<![\\p{L}])(' + FORMER.map(x => x[0]).join('|') + ')(?![\\p{L}])', 'giu'), FNR = Object.fromEntries(FORMER);

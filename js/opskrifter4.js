@@ -260,7 +260,7 @@ window.OPS.push(
  ing:[['kartoffel',700,'g','!'],['majsstivelse',1.5,'spsk'],['rapsolie',3,'spsk'],['salt',1,'tsk'],['røget paprika',0.5,'tsk']],
  steps:[['Skær og udblød','skær',0,32,'Skær [kartoffel] i 1 cm fritter, og læg dem i koldt vand i 30 minutter.|Tør dem helt.','Helt tørre. Brug et viskestykke mere.'],
  ['Vend','rør',0,3,'Vend dem i [majsstivelse], og derefter i [rapsolie].',''],
- ['Bag','ovn',8,36,'Bag på to forvarmede plader ved 220 °C varmluft i 32-36 minutter. Vend én gang.|Krydr med [salt+røget paprika], når de er færdige.','Salt før bagning trækker vand ud og gør dem bløde.']]},
+ ['Bag','ovn',8,36,'Bag på to forvarmede plader ved 240 °C i 32-36 minutter. Vend én gang.|Krydr med [salt+røget paprika], når de er færdige.','Salt før bagning trækker vand ud og gør dem bløde.']]},
 {id:'focaccia',t:'Focaccia med rosmarin',k:'Bagning',c:['bagværk','tilbehør','snack','billig'],l:2,p:8,min:840,act:20,tr:['salt','fed'],pic:'board|loaf:#e0b45a',
  why:'Meget våd dej og meget olie. Bunden steger nærmest i formen, mens toppen bliver blød.',
  ing:[['mel',500,'g','!'],['vand',400,'ml'],['salt',2,'tsk'],['tørgær',0.75,'tsk'],['olivenolie',90,'ml'],['rosmarin',6,'g']],

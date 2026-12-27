@@ -40,7 +40,7 @@ window.OPS = [
 {id:'flaesk',t:'Stegt flæsk i ovn med persillesauce',k:'Dansk',c:['klassiker'],l:2,p:2,min:50,act:25,tr:['fed','salt','cremet'],pic:'plate|flæsk,kartofler,sauce:#dfe6b8,urter',
  why:'I ovnen smelter fedtet jævnt af, og sværen puffer op. Persillen kommer i til sidst, så den forbliver grøn.',
  ing:[['flæsk',400,'g','!'],['salt',1,'tsk'],['kartoffel',600,'g'],['smør',30,'g'],['mel',3,'spsk'],['mælk',400,'ml'],['persille',30,'g'],['muskatnød',0.13,'tsk'],['peber',0.25,'tsk'],['æblecidereddike',1,'tsk']],
- steps:[['Flæsket i ovnen','ovn',7,35,'Læg [flæsk] på rist over en bradepande, og drys med [salt].|Steg ved 200 °C varmluft i 30-35 minutter, og vend undervejs.','Kom lidt vand i bradepanden, så oser fedtet ikke.'],
+ steps:[['Flæsket i ovnen','ovn',7,35,'Læg [flæsk] på rist over en bradepande, og drys med [salt].|Steg ved 220 °C i 30-35 minutter, og vend undervejs.','Kom lidt vand i bradepanden, så oser fedtet ikke.'],
  ['Kog kartofler','kog',7,20,'Kog [kartoffel] møre i saltet vand.','Start i koldt vand, så bliver de møre hele vejen igennem.'],
  ['Lav en opbagt sauce','pisk',4,10,'Smelt [smør], og rør [mel] i 1 minut uden at brune det.|Pisk [mælk] i lidt ad gangen, og kog sauce i 5 minutter.','De 5 minutter fjerner melsmagen.'],
  ['Persille til sidst','smag',2,2,'Rør finthakket [persille] i.|Smag til med [muskatnød+peber+æblecidereddike].','Saucen skal være salt nok til kartofler, som er neutrale.'],
