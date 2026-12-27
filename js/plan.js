@@ -90,7 +90,10 @@ const lavUge = ({ prof, start, seed = 0, laast = {}, hjemme = {}, sidst = [], fa
   }
   /* frisk først: byt hverdagsretter, så det mest sarte ligger tidligst */
   const sart = (v) => Math.min(...v.r.ing.map(([id]) => holdbar(id) * (['kød', 'fisk'].includes(ingOf(id).a) ? .7 : 1)));
-  const hv = [1, 2, 3, 4].filter(i => valgt[i] && !laast[i] && !valgt[i].fest); const sort = hv.map(i => valgt[i]).sort((a, b) => sart(a) - sart(b)); hv.forEach((i, n) => { valgt[i] = sort[n]; valgt[i].p = portioner(prof, valgt[i].r, i, start); valgt[i].niv = niveauFor(valgt[i].r, fraDato(plusDage(start, i)).getDay(), false, prof); });
+  const hv = [1, 2, 3, 4].filter(i => valgt[i] && !laast[i] && !valgt[i].fest); const alle = (a) => a.length < 2 ? [a] : a.flatMap((x, i) => alle([...a.slice(0, i), ...a.slice(i + 1)]).map(y => [x, ...y]));
+  /* rækkefølgen må ikke give det samme kød tre dage i træk, heller ikke sammen med søndag og fredag */
+  const pris = (s) => { const u = valgt.slice(); hv.forEach((d, n) => { u[d] = s[n]; }); const pr = u.map(v => v && protein(v.r)); let x = 0; for (let d = 2; d < 7; d++) if (pr[d] && pr[d] === pr[d - 1] && pr[d] === pr[d - 2]) x += 100; s.forEach((a, m) => s.slice(m + 1).forEach(b => { if (sart(a) > sart(b)) x += protein(b.r) === 'fisk' ? 5 : 1; })); return x; };
+  const sort = alle(hv.map(i => valgt[i])).map(s => [pris(s), s]).sort((a, b) => a[0] - b[0])[0][1]; hv.forEach((i, n) => { valgt[i] = sort[n]; valgt[i].p = portioner(prof, valgt[i].r, i, start); valgt[i].niv = niveauFor(valgt[i].r, fraDato(plusDage(start, i)).getDay(), false, prof); });
   return valgt.map((v, i) => v && { id: v.id, p: v.p, tid: v.tid || 'normal', byt: v.byt || {}, del: v.del || [], ...(find(v.id).niv ? { niv: v.niv ?? 1, loft: v.loft || {} } : {}), grunde: (v.grunde || []).filter(g => !(g.startsWith('Fisk først') && i > 2)), laast: !!v.laast, klar: !!v.klar });
 };
 /* Små bytter, der sparer en hel pakke: en vare, der kun bruges lidt af, erstattes af en, som alligevel er åbnet */

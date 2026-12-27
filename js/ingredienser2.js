@@ -30,7 +30,7 @@ paneer|paneer|mejeri|protein||paneer|halloumi~1~Mere salt. Skru ned for saltet.;
 basmatiris|basmatiris|kolonial|fylde||basmatiris|ris~1~Mere klæbrige.;bulgur~1~Kortere tid.;quinoa~1~Skyl den godt.
 safran|safran|krydderi|aroma||safran|gurkemeje~1.5~Farven, men en mere jordet smag. Brug lidt.;paprika~2~Varm farve.;karry~1.5~En anden retning.
 nakkefilet|nakkefilet af svin|kød|protein fedt umami||nakkefilet|svinebov~1~Klassikeren. Samme tid.;oksebryst~1~Tager 1-2 timer længere.;kyllingelår~0.8~Kun 2 timer.
-æblejuice|æblejuice|drikke|sødme syre||æblejuice|kyllingefond~1~Mindre sød.;appelsinjuice~1~Mere syre.;vand~1~Tilsæt en spsk honning.
+æblejuice|æblejuice|drikke|sødme syre||æblejuice|kyllingefond~1~Mindre sød.;appelsinjuice~1~Mere syre.;vand~1~Tilsæt en spsk honning.;druesaft~1~Lige så sød, men mørkere.
 ketchup|ketchup|kolonial|sødme umami||ketchup|hakkede tomater~1.5~Kog det tykt med lidt sukker og eddike.;tomatpuré~0.5~Rør op med vand, eddike og sukker.;passata~1.4~Kog den ind.
 romainesalat|romainesalat|grønt|sprød friskhed|300|romaine|salat~1~Mindre bitter.;spidskål~0.8~Snit den helt fint.;hjertesalat~1~Små, sprøde hoveder.
 cayennepeber|cayennepeber|krydderi|stærk|||chiliflager~2~Mindre jævn styrke.;chilipulver~1.5~Mildere.;peber~2~Anden slags varme.

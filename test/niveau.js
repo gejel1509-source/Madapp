@@ -1,6 +1,6 @@
 /* Kør: node test/niveau.js  - prøver de løftede retter: tre niveauer, alle blandinger af dele, rækkefølge, blus, ovn, tekster og tallerkener */
 const fs = require('fs'), path = require('path'); global.window = global;
-for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'loeft1', 'loeft2', 'laer', 'motor', 'ekstra', 'plan', 'tallerken']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
+for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(path.join(__dirname, '../js')).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5)), 'laer', 'motor', 'ekstra', 'plan', 'tallerken']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
 const F = new Set(), O = new Set(), nej = (b, t) => b || F.add(t), obs = (b, t) => b || O.add(t);
 const BLUS = new Set(['pande', 'gryde', 'simre', 'kog', 'rør', 'pisk', 'blend', 'skær']); let blandinger = 0; const retter = OPS.filter(r => r.niv);
 const FORBUDT = /—|–|\bchampignon|svampe|blåskimmel|gedeost|\bcirka cirka\b|\s{2}|\.\.|undefined/i;

@@ -1,7 +1,7 @@
 /* Kør: node test/tjek.js  - prøver alle erstatninger, sletninger, tider og portioner i alle opskrifter */
 const fs = require('fs'), path = require('path');
 global.window = global;
-for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'loeft1', 'loeft2', 'laer', 'motor']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
+for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(path.join(__dirname, '../js')).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5)), 'laer', 'motor']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
 const fejl = [], obs = [], tabt = [], hoved = [], sæsontal = [], tekster = new Set(); let g; let n = 0;
 const E = (r, t) => fejl.push(r.id + ': ' + t);
 const TEK_OK = ['skær', 'pande', 'gryde', 'ovn', 'simre', 'rør', 'pisk', 'hvil', 'smag', 'anret', 'kog', 'marinér', 'dej', 'blend', 'si', 'køl'];

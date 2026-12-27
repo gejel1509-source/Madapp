@@ -127,7 +127,7 @@ pinjekerner|pinjekerner|kolonial|fedt sprød|||mandler~1~Hak dem groft.;solsikke
 salt|fint salt|krydderi|salt|||sojasauce~3~Farver retten.;flagesalt~1.7~Fylder mere, derfor større mål.;miso~3~Umami oveni.;groft salt~1.2~Fylder lidt mere. Knus det let.
 peber|sort peber|krydderi|stærk aroma||peber|hvid peber~0.7~Skarpere og mere jordet.;chiliflager~0.4~Mere direkte styrke.;szechuanpeber~0.8~Prikker på tungen.
 chiliflager|chiliflager|krydderi|stærk|||chili~1~Friskere. Steg med fra start.~stk;cayennepeber~0.4~Meget stærkere.;røget paprika~1~Røg i stedet for styrke.
-paprika|sød paprika|krydderi|aroma sødme||paprika|røget paprika~0.7~Tydelig røgsmag.;ancho chili~1~Frugtig og mild.;tomatpuré~2~Farve og sødme.
+paprika|sød paprika|krydderi|aroma sødme||paprika|røget paprika~0.7~Tydelig røgsmag.;ancho chili~1~Frugtig og mild.;tomatpuré~2~Farve og sødme.;cayennepeber~0.1~Meget stærkere. Kun et nip, og det giver ingen farve.
 røget paprika|røget paprika|krydderi|aroma||paprika|paprika~1.2~Uden røgsmag.;chipotle~0.5~Røget og stærk.;spidskommen~0.7~Jordet i stedet for røget.
 spidskommen|stødt spidskommen|krydderi|aroma|||stødt koriander~1~Lettere og mere citrus.;garam masala~0.8~Varmere blanding.;røget paprika~0.8~Røget dybde.;karry~0.7~Mildere og mere sammensat.;kommen, hel~0.5~Skarpere og mere nordisk.
 stødt koriander|stødt koriander|krydderi|aroma|||spidskommen~0.7~Mere jordet.;garam masala~0.8~Varmere.;fennikelfrø~0.8~Sødere, let anis.;karry~0.5~Mere samlet smag.;kardemomme~0.3~Mere blomsteragtig.
