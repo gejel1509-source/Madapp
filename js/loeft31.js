@@ -8,8 +8,8 @@ const nodder = (vare, g) => ['Rist nødderne', 'pande', 5, 6, `Rist [${vare}@${g
 loeft('overnight', {
   nat: true,
   t: ['Overnight oats med bær og ristede nødder', 'Overnight oats på ristede gryn med bærkompot', 'Bircher med æble, skyrcreme og nøddekaramel'],
-  s: ['Kølig og cremet, med syrlige bær', 'Grynene smager af småkage', 'Sådan opfandt en schweizisk læge morgenmaden'],
-  faar: ['Morgenmad, der er klar, når du vågner.', 'Dobbelt så meget smag for en pande ekstra.', 'En hotelmorgenmad i dit eget køleskab.'],
+  s: ['Kølig og cremet, med syrlige bær', 'Grynene smager af småkage', 'Mest æble, som hos den schweiziske læge, der fandt på den'],
+  faar: ['Morgenmad, der er klar, når du vågner.', 'Mere smag for en pande ekstra.', 'En hotelmorgenmad i dit eget køleskab.'],
   oever: ['At lade tid gøre arbejdet.', 'At riste gryn og koge en kompot.', 'At bygge lag med noget friskt, noget cremet og noget sprødt.'],
   koster: ['To glas.', 'En pande og en lille gryde.', 'Karamel om aftenen og et rivejern om morgenen.'],
   foer: 'Holder sig tre dage på køl. Nødder kommer først på om morgenen.',
@@ -60,7 +60,7 @@ loeft('morgenboller', {
   ['Smør', [
     { h: 'Koldt smør', t: [] },
     { h: 'Koldt smør og salt', t: [] },
-    { h: 'Pisket, saltet smør', t: [['Pisk et smør', 'pisk', 0, 5, 'Pisk [smør@120g], blødt, med [kærnemælk@2spsk+flagesalt@0.5tsk] i 3 minutter, til det er næsten hvidt.', 'Det er luftigt som creme og holder toppe.', 'Kærnemælken giver syre, og luften gør det let. Derfor er smørret på restauranter altid bedre.', 'Skiller det, så varm skålen lidt med hænderne, og pisk igen.']] }]]],
+    { h: 'Pisket, saltet smør', t: [['Pisk et smør', 'pisk', 0, 5, 'Pisk [smør@120g], blødt, med [kærnemælk@2spsk+flagesalt@0.5tsk] i 3 minutter, til det er næsten hvidt.', 'Det er luftigt som creme og holder toppe.', 'Kærnemælken giver syre, og luften gør det let. Mange restauranter pisker deres smør af samme grund.', 'Skiller det, så varm skålen lidt med hænderne, og pisk igen.']] }]]],
   an: [P(['Lad dem køle, og server', 'anret', 0, 17, 'Lad bollerne køle på en rist i mindst et kvarter. Server med [smør@50g].', 'Skorpen knitrer, når de køler.', 'Skærer du for tidligt, bliver krummen til dej. Den bager færdig på risten.', 'Er de blevet bløde, så giv dem 4 minutter ved 200 °C.']),
     P(['Lad dem køle, og server', 'anret', 0, 17, 'Lad bollerne køle på en rist i mindst et kvarter. Server med [smør@60g] og [flagesalt@0.25tsk].', 'Skorpen knitrer, når de køler.', 'Skærer du for tidligt, bliver krummen til dej. Den bager færdig på risten.', 'Er de blevet bløde, så giv dem 4 minutter ved 200 °C.']),
     P(['Anret', 'anret', 0, 27, 'Følg tegningen. Lad bollerne køle på en rist i 25 minutter, og bræk dem over i stedet for at skære.|Smør et tykt lag pisket smør ud på en lille tallerken, og læg brødet ved.', 'Krummen har store, blanke huller.', 'Et brækket brød viser krummen. Det er den, du er stolt af.', 'Er smørret stivnet, så pisk det igen.'])],

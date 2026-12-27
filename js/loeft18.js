@@ -107,7 +107,7 @@ const damp = (x) => P(['Læg i lag, og damp', 'simre', 1, 30, `Læg risene over 
 loeft('biryani', {
   t: ['Kyllingebiryani', 'Kyllingebiryani med hele krydderier og granatæble', 'Biryani bagt under dejlåg med kylling marineret natten over'],
   s: ['Duftende ris i lag med krydret kylling', 'Flere dufte, mere knas og syrlige kerner', 'Låget knækkes ved bordet, og duften fylder stuen'],
-  faar: ['En festret, der passer sig selv til sidst.', 'Risene er kogt med hele krydderier og toppet med nødder og frugt.', 'Dum biryani, den oprindelige udgave, forseglet med dej.'],
+  faar: ['En festret, der passer sig selv til sidst.', 'Risene er kogt med hele krydderier og toppet med nødder og frugt.', 'Dum biryani, den traditionelle udgave, forseglet med dej.'],
   oever: ['At halvkoge ris og dampe i lag.', 'At arbejde med hele krydderier.', 'At forsegle en gryde og stole på uret.'],
   koster: ['En gryde, en pande og tålmodighed med løgene.', 'Flere små skåle med pynt.', 'Kødet marineres dagen før, og løgene steges i forvejen.'],
   foer: 'Løgene kan steges dagen før. Kødet kan marinere i op til et døgn.',

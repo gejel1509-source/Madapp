@@ -1,7 +1,7 @@
 /* Løftede retter, hold 3: fisk og danske klassikere. Formatet står i niveau.js, de fælles trin i byggesten.js */
 (() => {
 const B = BYGGESTEN;
-const FISK = 'Fisk ved 50-52 °C er saftig, men ikke gennemstegt. Steg den til 60 °C, hvor den falder helt i flager, når du laver mad til gravide, små børn, ældre og svækkede.';
+const FISK = 'Fisk ved 50-52 °C er saftig, men ikke gennemstegt. Steg den til 63 °C, hvor den falder helt i flager, når du laver mad til gravide, små børn, ældre og svækkede.';
 
 /* ---------- Laks med spidskål ---------- */
 { const skindside = (tid, x) => GIV('fisk', ['Steg laksen på skindet', 'pande', 6, tid, `Varm [rapsolie@1spsk] på en pande, til den løber som vand. Læg fisken i med skindet nedad, og pres den fladt i 20 sekunder.|${x}`, 'Den lyse farve er kravlet to tredjedele op ad siden, og skindet slipper af sig selv.', 'Skindet er det eneste, der tåler lang tid i varmen. Det beskytter kødet, mens det selv bliver sprødt. Kødsiden skal næsten kun kysse panden.', 'Sidder skindet fast, så vent et minut mere. Det slipper, når det er sprødt, og ikke før.']);

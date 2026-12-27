@@ -69,7 +69,7 @@ loeft('puttanesca', {
 loeft('norma', {
   t: ['Pasta alla norma', 'Norma med ovnristet aubergine og bagte tomater', 'Norma med røget auberginecreme, sprød skræl og tomatsky'],
   s: ['Sød tomat, stegt aubergine og salt ost', 'Mørkere, sødere og med luftig ricotta', 'Hele auberginen brugt, fra kød til skræl'],
-  faar: ['Siciliens mest kendte pasta.', 'Ovnen gør arbejdet og bruger halvt så meget olie.', 'Røg, sødme og sprødhed ud af én og samme grøntsag.'],
+  faar: ['En af Siciliens mest kendte pastaretter.', 'Ovnen gør arbejdet og bruger mindre olie.', 'Røg, sødme og sprødhed ud af én og samme grøntsag.'],
   oever: ['At stege aubergine helt færdig.', 'At riste grønt i ovnen ved høj varme.', 'At brænde aubergine og trække klar tomatsky.'],
   koster: ['En pande og en gryde.', 'To plader i ovnen.', 'Tomatskyen drypper natten over.'],
   foer: 'Aubergine og sauce kan laves dagen før. Kog pastaen, og saml det på fem minutter.',

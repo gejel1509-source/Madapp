@@ -70,7 +70,7 @@ loeft('pizza', {
 }); }
 
 /* ---------- Kanelsnegle ---------- */
-{ const groed = ['Kog en melgrød', 'gryde', 3, 6, 'Pisk [mel@20g+mælk@100ml], og varm det under piskning, til det er tykt som budding. Lad det køle.', 'Piskeriset efterlader spor.', 'Kogt mel binder dobbelt så meget vand. Derfor er sneglene bløde i tre dage.', 'Klumper det, så pres det gennem en si.'];
+{ const groed = ['Kog en melgrød', 'gryde', 3, 6, 'Pisk [mel@20g+mælk@100ml], og varm det under piskning, til det er tykt som budding. Lad det køle.', 'Piskeriset efterlader spor.', 'Kogt mel binder mere vand end råt. Derfor er sneglene bløde i tre dage.', 'Klumper det, så pres det gennem en si.'];
 const aelt = (s, x) => ['Ælt en smørdej', 'dej', 0, 17, `Rør melgrøden med [mel@500g+mælk@170ml+tørgær@2tsk+æg@1stk+sukker@70g+salt@1.25tsk+kardemomme@2tsk], og ælt i 6 minutter.|Ælt [smør@${s}g], blødt, i lidt ad gangen i 6 minutter.${x}`, 'Du kan strække en klat dej så tynd, at lyset kommer igennem.', 'Smørret kommer til sidst, for fedt bremser æltningen.', 'Skiller den, så ælt videre. Den samler sig.'];
 loeft('kanelsnegle', {
   t: ['Bløde kanelsnegle med kardemomme', 'Kanelsnegle med brunet smørfyld og ostecreme', 'Snoede knuder med kardemomme, smør og karamelsirup'],

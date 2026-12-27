@@ -11,7 +11,7 @@ loeft('roedspaette', {
   oever: ['At stege hel fisk eller filet sprødt i mel.', 'At styre smør fra gyldent til brunt.', 'At rulle, dampe og montere.'],
   koster: ['En pande og en gryde.', 'Samme pande, lidt flere varer.', 'Rullerne samles dagen før, og sauce og fisk skal være færdige samtidig.'],
   foer: 'Kartoflerne kan koges i forvejen og vendes i varmt smør. Fisken skal steges lige før, du spiser.',
-  warn: 'Fisk er helt gennemstegt ved 60 °C, hvor den falder i flager. Vælg det til gravide, små børn, ældre og svækkede.',
+  warn: 'Fisk er helt gennemstegt ved 63 °C, hvor den falder i flager. Vælg det til gravide, små børn, ældre og svækkede.',
   st: [['Flad', 'Salt i smørret, ikke på fisken.'], ['Fed', 'Mere citron. Den skal kunne smages.'], ['Bitter', 'Smørret har fået for meget. Tør panden af, og begynd med nyt smør.']],
   dele: [
   ['Rødspætte', [

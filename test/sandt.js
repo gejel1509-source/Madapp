@@ -1,0 +1,26 @@
+/* Kør: node test/sandt.js  - fanger påstande, der lyder rigtige, men er gæt: opfundne tal, usikker holdbarhed og kendte fejl. Gælder al tekst i appen */
+const fs = require('fs'), path = require('path'), J = path.join(__dirname, '../js/'), F = []; let antal = 0;
+const TAL = '(to|tre|fire|fem|seks|syv|otte|ti|tolv|\\d+)';
+/* [regel, hvad er galt, undtagelse] */
+const REGLER = [
+  [new RegExp('\\b' + TAL + ' gange (så|hurtigere|stærkere|mere (smag|saft|knas|olie))\\b', 'i'), 'opfundet tal: skriv "mere" eller giv en kilde', /1,3 gange så meget vand|fem gange kraftigere/],
+  [/\b(dobbelt|halvt) så (mange?t? ?)?(smag|saft|saftig|hurtig|sprød|dyb|tung|nem|knas|olie|skorpe|let\b)/i, 'opfundet tal: skriv "mere" eller "mindre"'],
+  [/\b(dobbelt|halvt) så meget (smag|saft|knas|olie|skorpe|smør|ud|vand|af)\b/i, 'opfundet tal: skriv "mere" eller "mindre"'],
+  [/\b\d+ ?(%|procent) (mere|mindre|bedre|hurtigere)\b/i, 'opfundet procent'],
+  [/kokkehemmelighed|hemmelig(t|e)? (trick|ingrediens)|kokke har altid|videnskaben (siger|viser)|undersøgelser viser|forskere (siger|har fundet)/i, 'påstand uden kilde', /Italienske fysikere/],
+  [/Velouté.{0,30}(kinesisk|wok)|(kinesisk|wok).{0,30}velouté/i, 'det hedder velveting'],
+  [/((hvidløgs|urte|chili|purløgs|dild|basilikum|persille|ramsløgs|krydder|rosmarin)olie\w*|pesto\w*)[^.]{0,60}\b(to|tre|fire|seks|\d+) uger|((hvidløgs|urte|chili|purløgs|dild|basilikum|persille|rosmarin)olie\w*|pesto\w*)[^.]{0,40}\ben uge på køl/i, 'olie med hvidløg, løg eller urter holder højst 4 dage på køl'],
+  [/(fjerkræ|kylling|hakket)[^.]{0,40}(sikker|færdig|gennemstegt)[^.]{0,20}\b(5\d|6\d|7[0-4]) ?°C/i, 'fjerkræ og hakket kød skal være 75 °C', /sous vide|overlår|minutter/i],
+  [/gennemstegt ved (5\d|6[0-2]) ?°C/i, 'fisk er gennemstegt ved 63 °C'],
+];
+for (const f of fs.readdirSync(J).filter(x => x.endsWith('.js'))) {
+  const s = fs.readFileSync(J + f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  for (const m of s.matchAll(/'((?:[^'\\\n]|\\.)*)'|`((?:[^`\\]|\\.)*)`/g)) { const t = m[1] ?? m[2]; if (!/ .* /.test(t)) continue;
+    for (const q of t.replace(/@[\d.]+(g|ml|spsk|tsk|stk|fed|blade|bundt)/g, '').split(/(?<=[.!?])\s+|\|/)) { antal++; for (const [r, hv, und] of REGLER) if (r.test(q) && !(und && und.test(q))) F.push(f + ' ' + hv + ': ' + q.slice(0, 140)); } }
+}
+/* holdbarheden i løftet skal være den samme som under Rester */
+global.window = global;
+for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(J).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5))]) { const k = fs.readFileSync(J + f + '.js', 'utf8'); (0, eval)(k); }
+const ORD = { en: 1, et: 1, to: 2, tre: 3, fire: 4, fem: 5, seks: 6 }, laes = t => { const m = String(t || '').toLowerCase().match(/\b(en|et|to|tre|fire|fem|seks|\d+) (dag|uge)[a-zæøå]*\b/); return m ? (ORD[m[1]] || +m[1]) * (m[2] === 'uge' ? 7 : 1) : 0; };
+let par = 0; OPS.filter(r => r.niv && r.keep).forEach(r => { const a = laes(r.keep), b = laes(r.niv.foer); if (!a || !b) return; par++; if (a !== b) F.push(r.id + ' holdbarhed: "' + r.keep + '" mod "' + r.niv.foer + '"'); });
+console.log(antal + ' sætninger, ' + par + ' holdbarheder sammenlignet'); console.log(F.length ? 'FEJL ' + F.length + '\n' + F.slice(0, 60).join('\n') : 'Alt i orden'); process.exit(F.length ? 1 : 0);

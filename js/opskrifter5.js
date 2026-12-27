@@ -92,7 +92,7 @@ window.OPS.push(
 {id:'caponata',sa:'sommer efterår',t:'Caponata, sursød aubergine',k:'Italiensk',c:['tilbehør','grøn','madpakke','frys'],l:2,p:4,min:50,act:30,tr:['syrlig','sød','umami'],pic:'bowl:#fffaf0|aubergine,tomat:#b8402a,oliven,urter',
  why:'Agrodolce: lige meget sukker og syre. Den skal hvile, før smagen falder på plads.',
  ing:[['aubergine',600,'g','!'],['selleri',120,'g'],['rødløg',120,'g'],['hakkede tomater',300,'g'],['grønne oliven',60,'g'],['kapers',1.5,'spsk'],['rosiner',25,'g'],['rødvinseddike',3,'spsk'],['sukker',15,'g'],['olivenolie',5,'spsk'],['pinjekerner',25,'g'],['salt',1,'tsk'],['basilikum',8,'g']],
- steps:[['Auberginen','ovn',8,25,'Vend [aubergine] i 2 cm tern med to tredjedele af [olivenolie:olien] og halvdelen af [salt:saltet].|Rist ved 220 °C, til de er mørkegyldne.','Ovnen bruger halvt så meget olie som panden.'],
+ steps:[['Auberginen','ovn',8,25,'Vend [aubergine] i 2 cm tern med to tredjedele af [olivenolie:olien] og halvdelen af [salt:saltet].|Rist ved 220 °C, til de er mørkegyldne.','Ovnen bruger mindre olie end panden.'],
  ['Bund','pande',5,10,'Svits [selleri+rødløg] i resten af olien, til kanterne er gyldne.',''],
  ['Sursødt','simre',4,12,'Tilsæt [hakkede tomater+grønne oliven+kapers+rosiner+rødvinseddike+sukker] og resten af saltet, og kog i 10 minutter.|Vend auberginen i.','Smag: den skal være både sød og sur på samme tid.'],
  ['Hvil','hvil',0,3,'Server lun eller kold med ristede [pinjekerner] og [basilikum].','Bedst næste dag.']]},

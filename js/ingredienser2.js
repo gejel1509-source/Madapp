@@ -44,7 +44,7 @@ græskar|hokkaidogræskar|grønt|sødme fylde|1200|hokkaido|sød kartoffel~0.9~T
 rispapir|rispapir|kolonial|fylde|||salat~40~Brug store blade som svøb.~g;små tortillas~1~Blødere og mere mættende.;nori~1~Som sushi.
 hoisinsauce|hoisinsauce|kolonial|sødme umami|||østerssauce~0.8~Mere salt. Tilsæt lidt honning.;sojasauce~0.5~Tilsæt honning.;bbq-sauce~1~Mere røget.
 kardemomme|stødt kardemomme|krydderi|aroma||kardemomme|kanel~0.7~Rundere.;allehånde~0.4~Mere nellike.;vaniljesukker~2~Blidere.;stødt koriander~1~Mild og citrusagtig.;muskatnød~0.25~Varmere og rundere.
-husblas|husblas|kolonial|jævner||husblas|agar-agar~0.33~Skal koge i 2 minutter. Fastere.~tsk;majsstivelse~8~Kog den op. Bliver mere som budding.~g
+husblas|husblas|kolonial|jævner||husblas|agar-agar~0.33~Skal koge i 2 minutter. Fastere.~tsk;majsstivelse~8~Kog den op. Bliver mere som budding.~g;gelatinepulver~0.5~Rør det i lidt koldt vand i 5 minutter først.~tsk
 kaffe, stærk og kold|stærk, kold kaffe|kolonial|bitter||kaffe|koffeinfri kaffe~1~Samme smag.;sort te, stærk~1~Lettere og mere garvet.;kakao, varm~1~Sødere og børnevenlig.
 mascarpone|mascarpone|mejeri|fedt fylde||mascarpone|flødeost~1~Syrligere. Pisk den blød.;ricotta~1~Lettere. Blend den glat.;græsk yoghurt~0.9~Lad den dryppe af natten over.
 ladyfingers|ladyfingers|kolonial|fylde sødme|||sukkerbrødsbund~1~Dyp den endnu kortere.;digestivekiks~0.9~Mere smuldret.;makroner~0.8~Mere mandel.

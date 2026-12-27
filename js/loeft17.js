@@ -75,7 +75,7 @@ loeft('ramen', {
   faar: ['En rigtig ramen på købt fond, bygget i tre lag umami.', 'Fire elementer, der hver har sin opgave i skålen.', 'Den ramen, folk står i kø til. Suppe, kød, æg og olie er dine egne.'],
   oever: ['At lægge umami i lag: fond, miso og soja.', 'At lave tare og smagsolie, som på en ramenbar.', 'At koge en cremet suppe og rulle chashu.'],
   koster: ['To gryder og en pande.', 'Flere små ting, men intet svært.', 'Suppe, kød og æg laves dagen før.'],
-  foer: 'Misoblanding og hvidløgsolie holder sig to uger på køl. Så er ramen hverdagsmad.',
+  foer: 'Misoblandingen holder sig en uge på køl og hvidløgsolien højst fire dage. Så er ramen hverdagsmad.',
   warn: 'Blommen er blød. Kog ægget i 10 minutter til gravide, små børn, ældre og svækkede.',
   st: [['Salt', 'Mere fond eller varmt vand.'], ['Flad', 'Miso, 1 tsk rørt ud i suppe, eller soja.'], ['Fed', 'Riseddike, få dråber.']],
   dele: [
@@ -108,7 +108,7 @@ loeft('ramen', {
 loeft('friedchicken', {
   t: ['Sprød kyllingesandwich med kærnemælk', 'Dobbelt paneret kyllingesandwich med syltet kål', 'Kyllingesandwich med chilihonning i hjemmebagt kartoffelbolle'],
   s: ['Bragende sprød og saftig hele vejen ind', 'Tykkere skorpe, røget mayo og syre', 'Stegt to gange, lakeret og lagt i en blød bolle'],
-  faar: ['En sandwich, der slår enhver kæde.', 'To omgange mel giver dobbelt så meget knas.', 'Alt i den er dit eget, også bollen.'],
+  faar: ['En sandwich, der slår enhver kæde.', 'To omgange mel giver mere knas.', 'Alt i den er dit eget, også bollen.'],
   oever: ['At friturestege trygt i en gryde.', 'At bygge en skorpe i to lag.', 'At bage en blød bolle og stege to gange.'],
   koster: ['7 dl olie og en gryde.', 'Lidt mere mel på bordet.', 'Kødet ligger i lage, og kålen syltes dagen før.'],
   foer: 'Lage og sauce kan laves i forvejen. Olien kan sies og bruges to gange mere.',
