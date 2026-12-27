@@ -28,7 +28,7 @@ champignon|champignon|grønt|umami fylde|18|champignon|østershatte~1~Riv dem i 
 tomat|tomater|grønt|syre umami friskhed|90|tomater|hakkede tomater~0.8~Mere koncentreret, mindre friskt.;rød peberfrugt~1~Sødere. Tilsæt lidt ekstra syre.;cherrytomat~1~Sødere og mindre saft.
 cherrytomat|cherrytomater|grønt|syre sødme friskhed|12|cherrytomater|tomat~1~Skær i både og fjern lidt af kernerne.;rød peberfrugt~1~Mere sødme, mindre syre.;agurk~1~Kun i kolde retter.
 agurk|agurk|grønt|friskhed sprød|350|agurk|squash~1~Høvl den rå i tynde skiver.;fennikel~0.7~Let anissmag, meget sprød.;radise~0.6~Mere bid og styrke.
-spinat|spinat|grønt|friskhed|||grønkål~0.8~Fjern stokken, og giv den 4 minutter mere.;rucola~0.8~Mere pebret. Rør den i til sidst.;ærter~1~Sødere og mere mættende.
+spinat|spinat|grønt|friskhed|||grønkål~0.8~Fjern stokken, og giv den 4 minutter mere.;rucola~0.8~Mere pebret. Rør den i til sidst.;ærter~1~Sødere og mere mættende.;spidskål~1~Snit den helt fint. Sprødere og mildere.;persille~0.4~Kraftigere. Brug mindre, og kom den i til sidst.
 grønkål|grønkål|grønt|bitter fylde|||spinat~1.2~Falder sammen på 1 minut.;spidskål~1~Sødere og mildere.;savojkål~1~Lidt længere tid.
 spidskål|spidskål|grønt|sprød sødme|700|spidskål|hvidkål~1~Skær den finere. Den er mere fast.;kinakål~1~Mere saftig og hurtigere færdig.;grønkål~0.8~Mere bitter og kraftig.
 broccoli|broccoli|grønt|friskhed fylde|400|broccoli|blomkål~1~Mildere. Giv 2 minutter mere.;grønne bønner~1~Mere bid.;spidskål~1~Sødere og hurtigere færdig.
