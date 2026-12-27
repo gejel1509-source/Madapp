@@ -8,7 +8,7 @@ Personlig madapp på dansk: ugens madplan, 226 opskrifter efter årstid, indkøb
 2. Tryk på Del, og vælg **Føj til hjemmeskærm**.
 3. Brug altid appen fra ikonet. Safari og ikonet gemmer hver for sig.
 
-Ny telefon: Køkken → Indstillinger → Backup og ny telefon.
+Ny telefon: Køkken → Backup og ny telefon.
 
 ## Ændre noget
 
@@ -18,9 +18,13 @@ Der er ingen byggeproces. Åbn `index.html` gennem en lokal server, fx `npx serv
 |---|---|
 | `js/ingredienser*.js`, `js/saeson.js` | Råvarer, erstatninger og sæson |
 | `js/opskrifter*.js` | Opskrifterne |
+| `js/smag.js` | Én linje om smagen til hver ret |
 | `js/laer.js`, `js/ekstra.js` | Træning, smagsformler, pakker og holdbarhed |
 | `js/motor.js`, `js/plan.js` | Portioner, bytte, slet, madplan, indkøb og arbejdsplan |
 | `js/side-*.js` | Skærmbillederne |
+| `js/tegn.js` | Stregtegningerne til knivteknik |
+| `css/app.css` | Farver efter årstid, skrift og opsætning |
+| `foto/` | Ét foto til hver årstid |
 
 Før en ny version:
 
@@ -35,4 +39,15 @@ Kør altid `udgiv.js` til sidst. Ellers bliver telefonen på den gamle version.
 
 ## Forbehold
 
-Opskrifterne er regnet igennem, men ikke prøvelavet. Pakkestørrelser og holdbarhed er skøn. Skriften Familjen Grotesk bruges under SIL Open Font License.
+Opskrifterne er regnet igennem, men ikke prøvelavet. Pakkestørrelser og holdbarhed er skøn.
+
+## Skrift og fotos
+
+Skriften Albert Sans bruges under SIL Open Font License 1.1 (`fonts/OFL.txt`).
+
+Fotos er CC BY 2.0, beskåret og tonet:
+
+- Vinter: [Richy](https://www.flickr.com/photos/61435711@N00/2044036838)
+- Forår: [Anathea Utley](https://www.flickr.com/photos/anathea/562889487)
+- Sommer: [woodleywonderworks](https://www.flickr.com/photos/wwworks/2878220728)
+- Efterår: [S B](https://www.flickr.com/photos/sarahbaker/272685229)

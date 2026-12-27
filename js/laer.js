@@ -296,7 +296,7 @@ window.SNIT = {
  'Løg':{f:'løg',c:'#e9dcc3',tip:'Behold roden. Den holder løget sammen, til du er færdig.',s:{
   'Tern':['Sauce, suppe, fars, soffritto',[['løg half','Halvér gennem roden, og pil skallen af.'],['løg v','Læg fladen ned, og skær lodrette snit mod roden uden at ramme den.'],['løg g','Skær på tværs, så falder ternene af. Løgets egne lag er de vandrette snit.'],['res tern','Tæt på hinanden giver fine tern, bredt giver grove.']]],
   'Skiver fra rod til top':['Karamellisering, løgsuppe, wok',[['løg half','Halvér gennem roden, og fjern roden i en lille kile.'],['løg r','Skær både i vifteform fra yderkanten mod midten.'],['res skiver','De holder formen, når de steger længe.']]],
-  'Ringe':['Burger, syltning, smashburger',[['løg ends','Skær toppen af, og pil. Skær en tynd skive af siden, så det ligger stabilt.'],['løg v','Skær på tværs i ens skiver.'],['res ringe','Skil ringene ad med fingrene.']]]}},
+  'Ringe':['Burger, syltning, smashburger',[['løg ends','Skær toppen af, og pil. Skær en tynd skive af siden, så det ligger stabilt.'],['løg t','Skær på tværs i ens skiver.'],['res ringe','Skil ringene ad med fingrene.']]]}},
  'Hvidløg':{f:'hvidløg',c:'#f1ebdc',tip:'Jo finere du skærer, jo skarpere bliver smagen.',s:{
   'Skiver':['Olie og blid stegning',[['hvidløg ends','Skær roden af. Tryk let med knivsiden, så skallen slipper.'],['hvidløg v','Skær papirtynde skiver på langs.'],['res skiver','Skiver bruner jævnt og brænder langsommere.']]],
   'Pasta':['Dressing, marinade, smør',[['hvidløg g','Hak groft.'],['res hak','Drys med groft salt, og træk knivens flade side hen over igen og igen.'],['res hak','Når det er en glat creme, er der ingen skarpe stykker.']]]}},
