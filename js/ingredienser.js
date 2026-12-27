@@ -26,7 +26,7 @@ squash|squash|grønt|fylde|250|squash|aubergine~1~Suger mere olie og skal have 5
 aubergine|aubergine|grønt|umami fylde|300|aubergine|squash~1~Mildere og hurtigere mør.;champignon~1~Mere umami og kødfuld.;kartoffel~1~Mere mættende. Forkog i tern i 6 minutter.
 champignon|champignon|grønt|umami fylde|18|champignon|østershatte~1~Riv dem i strimler. Bliver sprøde i kanten.;aubergine~1~Skær små tern og steg i lidt mere olie.;shiitake~0.7~Kraftigere. Fjern stokken.
 tomat|tomater|grønt|syre umami friskhed|90|tomater|hakkede tomater~0.8~Mere koncentreret, mindre friskt.;rød peberfrugt~1~Sødere. Tilsæt lidt ekstra syre.;cherrytomat~1~Sødere og mindre saft.
-cherrytomat|cherrytomater|grønt|syre sødme friskhed|12|cherrytomater|tomat~1~Skær i både og fjern lidt af kernerne.;rød peberfrugt~1~Mere sødme, mindre syre.;agurk~1~Kun i kolde retter.
+cherrytomat|cherrytomater|grønt|syre sødme friskhed|12|cherrytomater|tomat~1~Skær i både og fjern lidt af kernerne.;rød peberfrugt~1~Mere sødme, mindre syre.;agurk~1~Kun i kolde retter.;soltørrede tomater~0.3~Meget kraftigere. Brug få.
 agurk|agurk|grønt|friskhed sprød|350|agurk|squash~1~Høvl den rå i tynde skiver.;fennikel~0.7~Let anissmag, meget sprød.;radise~0.6~Mere bid og styrke.
 spinat|spinat|grønt|friskhed|||grønkål~0.8~Fjern stokken, og giv den 4 minutter mere.;rucola~0.8~Mere pebret. Rør den i til sidst.;ærter~1~Sødere og mere mættende.;spidskål~1~Snit den helt fint. Sprødere og mildere.;persille~0.4~Kraftigere. Brug mindre, og kom den i til sidst.
 grønkål|grønkål|grønt|bitter fylde|||spinat~1.2~Falder sammen på 1 minut.;spidskål~1~Sødere og mildere.;savojkål~1~Lidt længere tid.
@@ -34,7 +34,7 @@ spidskål|spidskål|grønt|sprød sødme|700|spidskål|hvidkål~1~Skær den fine
 broccoli|broccoli|grønt|friskhed fylde|400|broccoli|blomkål~1~Mildere. Giv 2 minutter mere.;grønne bønner~1~Mere bid.;spidskål~1~Sødere og hurtigere færdig.
 grønne bønner|grønne bønner|grønt|sprød friskhed|||sukkerærter~1~Sødere. Halvér tiden.;broccoli~1~Skær små buketter.;asparges~1~Knæk den træede ende af.
 ærter|ærter (frost)|frost|sødme friskhed||ærter|edamamebønner~1~Fastere og mere mættende.;majs~1~Sødere.;grønne bønner~1~Skær dem småt.
-chili|frisk chili|grønt|stærk|15|chili|chiliflager~0.5~Tilsæt lidt ad gangen.~tsk;sriracha~1~Giver også sødme og syre.~tsk;rød peberfrugt~40~Uden styrke, men med sødme og farve.~g
+chili|frisk chili|grønt|stærk|15|chili|chiliflager~0.5~Tilsæt lidt ad gangen.~tsk;sriracha~1~Giver også sødme og syre.~tsk;rød peberfrugt~40~Uden styrke, men med sødme og farve.~g;cayennepeber~0.2~Kun styrken. Brug en knivspids ad gangen.;tørrede chilier~1~Røget og dybere. Udblød dem først.
 ingefær|frisk ingefær|grønt|aroma stærk||ingefær|stødt ingefær~0.1~Varmere og mindre frisk. Rist den kort.~tsk;citrongræs~1~Mere citrus end styrke.;galangal~1~Skarpere og mere pinjeagtig.
 citron|citron|grønt|syre friskhed|100|citroner|lime~1.3~Mere markant og lidt bitter.;æblecidereddike~1.5~Rundere syre. Uden citronskal mister du aroma.~spsk;hvidvinseddike~1.5~Skarpere. Smag til lidt ad gangen.~spsk
 lime|lime|grønt|syre friskhed|65|lime|citron~0.7~Blødere og sødere syre.;riseddike~1.5~Mild syre. Uden limens duft.~spsk;tamarindpasta~1~Mørk og frugtig syre.~spsk

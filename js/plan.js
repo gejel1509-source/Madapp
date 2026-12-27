@@ -118,7 +118,7 @@ const indkoeb = (poster, prof, hjemme = {}, ekstra = []) => {
     s.m = s.dele[u] || 0; s.u = u; const h = har && har.u === u ? har.m : 0; s.hjemme = h; s.mangler = Math.max(0, s.m - h);
     const andre = Object.entries(s.dele).filter(([x]) => x !== u).map(([x, m]) => MOTOR.maengde(m, x)); s.txt = [s.m ? MOTOR.maengde(s.egen && !s.til.length ? s.m : s.mangler, u) : ''].concat(andre).filter(Boolean).join(' + ');
     if (P && P[1] === u && s.m) { s.pk = Math.ceil(s.mangler / P[0] - 0.08); s.pakke = MOTOR.maengde(P[0], P[1]); s.rest = Math.max(0, h + s.pk * P[0] - s.m); s.restTxt = s.rest > P[0] * .12 && holdbar(s.id) < 60 ? MOTOR.maengde(s.rest, u) : ''; }
-    if (bas.has(s.id) && !s.egen) tjek.push(s); else if (h && s.mangler <= s.m * 0.05 && !s.egen) { s.har = true; tjek.push(s); } else koeb.push(s);
+    if (bas.has(s.id) && !s.egen) tjek.push(s); else if (h && (s.mangler <= s.m * 0.05 || s.pk < 1) && !s.egen) { s.har = true; tjek.push(s); } else koeb.push(s);
   });
   const ord = AFD.map(x => x[0]), nr = (a) => (ord.indexOf(a) + 1 || 50);
   koeb.sort((a, b) => nr(a.a) - nr(b.a) || a.navn.localeCompare(b.navn, 'da')); tjek.sort((a, b) => a.navn.localeCompare(b.navn, 'da'));

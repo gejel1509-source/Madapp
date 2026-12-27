@@ -83,7 +83,7 @@ flormelis|flormelis|kolonial|sødme||flormelis|sukker~0.9~Blend det til støv f�
 kirsebær|kirsebær (frost eller glas)|frost|syre sødme||kirsebær|bær~1~Hindbær eller solbær passer bedst.;blommer~1~I både. Kortere tid.;appelsin~0.8~I fileter.
 kondenseret mælk|kondenseret, sødet mælk|kolonial|sødme fylde|||kokoskondenseret mælk~1~Uden mælk.;dulce de leche~1~Karamelis.
 havregryn, grove|grove havregryn|kolonial|fylde|||havregryn~1~Blødere.;rugflager~1~Mere bid.
-rødbede|rødbeder|grønt|sødme|120|rødbeder|gulerod~1~Mindre jordet.;pastinak~1~Lysere og nøddeagtig.
+rødbede|rødbeder|grønt|sødme|120|rødbeder|gulerod~1~Mindre jordet.;pastinak~1~Lysere og nøddeagtig.;knoldselleri~1~Jordet og sød, men uden farven.;sød kartoffel~1~Sødere og blødere.
 jordbær|jordbær|grønt|syre sødme friskhed||jordbær|bær~1~Hindbær eller blåbær.;æble~1~I små tern.
 rabarber|rabarber|grønt|syre||rabarber|æble~1~Sødere. Skru ned for sukkeret.;bær~1~Solbær har samme syre.
 skyr|skyr|mejeri|syre protein||skyr|græsk yoghurt~1~Federe.;hytteost~1~Blend den.
