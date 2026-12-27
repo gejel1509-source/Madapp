@@ -14,7 +14,9 @@ const lydefri = (r, b, hvad) => { n++;
   b.ing.forEach(v => { if (/undefined|NaN|Infinity/.test(v.txt + v.navn) || !(v.m > 0)) E(r, hvad + ' mængde ' + v.id + ' ' + v.txt); });
   if (!b.steps.length && b.ing.some(v => v.hoved)) E(r, hvad + ' ingen trin tilbage'); };
 /* en løftet ret prøves på alle tre niveauer */
-for (const r of OPS.flatMap(r => r.niv ? [0, 1, 2].map(n => Object.assign(UDGAVE(r, { niv: n }), { id: r.id })) : [r])) {
+/* DEL=0/3 kører den første tredjedel af retterne, så delene kan køre samtidig. Uden DEL køres alt */
+const [DEL, AF] = (process.env.DEL || '0/1').split('/').map(Number), MINE = OPS.filter((_, i) => i % AF === DEL);
+for (const r of MINE.flatMap(r => r.niv ? [0, 1, 2].map(n => Object.assign(UDGAVE(r, { niv: n }), { id: r.id })) : [r])) {
   const har = new Set(r.ing.map(i => i[0]));
   if (har.size !== r.ing.length) E(r, 'samme ingrediens to gange');
   if (!r.steps.every(s => s.length === (r.niv ? 8 : 6) && TEK_OK.includes(s[1]) && s[2] >= 0 && s[2] <= 9 && s[3] > 0)) E(r, 'forkert trin ' + JSON.stringify(r.steps.find(s => s.length !== (r.niv ? 8 : 6) || !TEK_OK.includes(s[1]) || !(s[3] > 0))));
@@ -62,7 +64,7 @@ MOTOR.SAES.forEach(sa => { const d = OPS.filter(r => MOTOR.rettensSaeson(r).list
 [[2026, 11, 27, 'vinter'], [2027, 1, 28, 'vinter'], [2027, 2, 1, 'forår'], [2027, 5, 1, 'sommer'], [2027, 8, 1, 'efterår'], [2027, 10, 30, 'efterår']].forEach(([a, b, c, d]) => MOTOR.saesonNu(new Date(a, b, c)) === d || fejl.push('årstid forkert ' + d));
 OPS.forEach(r => MOTOR.SAES.forEach(sa => r.ing.forEach(([id]) => { if (MOTOR.varesaeson(id, sa) === 0) { const s = MOTOR.saesonbytte(r, id, sa); if (s && MOTOR.varesaeson(s.i, sa) === 0) E(r, 'sæsonbytte ude af sæson ' + id); } })));
 console.log('Sæsonretter + hele året: ' + sæsontal.join(', '));
-console.log(OPS.length + ' opskrifter, ' + Object.keys(ING).length + ' varer, ' + n + ' varianter prøvet');
+console.log((AF > 1 ? MINE.length + ' af ' : '') + OPS.length + ' opskrifter, ' + Object.keys(ING).length + ' varer, ' + n + ' varianter prøvet');
 if (process.argv[2] === '-v') { console.log('--- obs'); console.log(obs.join('\n')); console.log('uden afdeling:', [...(global.UK || [])].join(' | ')); }
 if (process.argv[2] === '-t') { console.log('hoved ' + hoved.length); console.log('TABT ' + tabt.length + '\n' + tabt.join('\n')); fs.writeFileSync(process.argv[3], [...tekster].join('\n')); }
 console.log(fejl.length ? 'FEJL ' + fejl.length + '\n' + [...new Set(fejl)].slice(0, 80).join('\n') : 'Alt i orden');

@@ -2,8 +2,8 @@
 const fs = require('fs'), path = require('path'); global.window = global;
 for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(path.join(__dirname, '../js')).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5)), 'laer', 'motor', 'ekstra', 'plan', 'tallerken']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
 const F = new Set(), O = new Set(), nej = (b, t) => b || F.add(t), obs = (b, t) => b || O.add(t);
-const BLUS = new Set(['pande', 'gryde', 'simre', 'kog', 'rør', 'pisk', 'blend', 'skær']); let blandinger = 0; const retter = OPS.filter(r => r.niv);
-const FORBUDT = /—|–|\bchampignon|svampe|blåskimmel|gedeost|\bcirka cirka\b|\s{2}|\.\.|undefined/i;
+const BLUS = new Set(['pande', 'gryde', 'simre', 'kog', 'rør', 'pisk', 'blend', 'skær']); let blandinger = 0; const [DEL, AF] = (process.env.DEL || '0/1').split('/').map(Number), retter = OPS.filter(r => r.niv).filter((_, i) => i % AF === DEL); /* DEL=0/2 kører halvdelen, så delene kan køre samtidig */
+const KLAMME = /\[[^\]]*\]/g; const FORBUDT = /—|–|\bchampignon|svampe|blåskimmel|gedeost|\bcirka cirka\b|\s{2}|\.\.|undefined/i;
 const tekst = (id, t, hvad) => { nej(typeof t === 'string' && t.trim().length > 1, id + ' tom ' + hvad); nej(!FORBUDT.test(t || ''), id + ' ' + hvad + ': ' + (t || '').slice(0, 90)); };
 for (const r of retter) {
   const N = r.niv, id = r.id;
@@ -34,7 +34,9 @@ for (const r of retter) {
     st.forEach(s => { if (s.tag) st.forEach(z => { if (z.giv && s.tag.split(' ').includes(z.giv) && z.del !== s.del) nej(z.slut >= s.fra, navn + ' "' + s[0] + '" før "' + z[0] + '"'); }); });
     nej(u.act <= u.min && u.min % 5 === 0, navn + ' tid ' + u.min + '/' + u.act);
     const max = Math.max(...st.map(s => s.fra)); for (let t = 0; t < max; t++) { const pl = st.filter(s => BLUS.has(s[1]) && s[2] > 0 && s.slut <= t && s.fra > t).length; (ren ? nej : obs)(pl <= 4, navn + ' ' + pl + ' blus på én gang'); const ovn = new Set(st.filter(s => s[1] === 'ovn' && s.slut <= t && s.fra > t).map(s => s[4].match(/(\d{2,3}) °C/)[1])); (ren ? nej : obs)(ovn.size <= 1, navn + ' ovnen skal have to temperaturer: ' + [...ovn]); }
-    if (ren) { /* noget varmt må ikke stå og vente længe */
+    if (ren) { /* tiden i teksten skal passe med trinnets tid. Undtaget: lange ventetider aftenen før, alternativer med sous vide og "ti minutter før" */
+      u.steps.forEach(s => { const t = s[4].replace(KLAMME, '').split(/(?<=[.!?|])/).filter(x => !/sous vide|minutter før\b|time før\b/.test(x)).join(' '); let m = 0; for (const q of t.matchAll(/(\d+)(?:-\d+)?½? (minutter|minut|timer|time)\b/g)) m = Math.max(m, +q[1] * (/^t/.test(q[2]) ? 60 : 1)); if (/\ben time\b/.test(t)) m = Math.max(m, 60); if (/\ben halv time\b/.test(t)) m = Math.max(m, 30); if (/\bet kvarter\b/.test(t)) m = Math.max(m, 15); nej(m <= s[3] + 1 || s.foer && m > 120, navn + ' "' + s[0] + '" har ' + s[3] + ' min, men teksten siger ' + m); });
+      /* noget varmt må ikke stå og vente længe */
       N.dele.forEach((_, i) => { const d = st.filter(s => s.del === i); d.forEach((s, j) => { const g = s.slut - (d[j + 1] ? d[j + 1].fra : N.an[niv][3]); if (g > 7 && s[2] > 3) O.add(navn + ' venter ' + g + ' min efter "' + s[0] + '"'); }); });
       const b = MOTOR.byg(r, { niv, loft }), a = PLAN.arbejdsplan(r, b); nej(a.miseMin === u.frem, navn + ' frem'); b.steps.concat(b.foer).forEach(s => s.s.forEach(t => nej(!/[@\[\]{}|]|undefined|NaN/.test(t), navn + ' -> ' + t)));
       const t = PLAN.tidsplan([{ r, b }], 1080); nej(1080 - t.start === u.min, navn + ' tidsplan ' + (1080 - t.start) + ' mod ' + u.min); if (niv) nej(st.concat(u.steps).some(s => s.ny), navn + ' intet nyt'); if (!niv) nej(!u.steps.some(s => s.ny || s.foer && !r.niv.nat), navn + ' God har nyt eller dagen før'); if (niv === 1) nej(r.niv.nat || !u.steps.some(s => s.foer), navn + ' Bedre har dagen før'); } }

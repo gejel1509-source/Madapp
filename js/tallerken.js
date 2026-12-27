@@ -44,6 +44,12 @@ const FORM = {
   krans: () => c(0, 0, 46, 'b') + c(0, 0, 27, 'b') + Array.from({ length: 34 }, (_, i) => { const a = i * .97, r = 31 + i % 4 * 3.6; return c(r * Math.cos(a), r * Math.sin(a), 1.1, 'k'); }).join(''),
   ringe: () => klynge(8, 21, 7, (x, y, i) => c(x, y, 5 + i % 3 * 1.6, 's')),
   skaale: () => [[-14, 2, -30], [2, -8, 20], [15, 4, 70], [0, 11, 160]].map(([x, y, v]) => `<g transform="translate(${x} ${y}) rotate(${v})">${p('M-9 4A9 8 0 0 1 9 4M-6 5A6 5 0 0 1 6 5')}</g>`).join(''),
+  /* dessert sat i glas eller lav form, set ovenfra */
+  form: () => c(0, 0, 32, 'b') + c(0, 0, 28, 'f') + p('M-18 -8C-12 -19 4 -22 14 -15', 't'),
+  /* bundet knude af snoet dej */
+  knude: () => [[-22, 9], [22, 9], [0, -21]].map(([x, y]) => c(x, y, 18, 'b') + p(`M${x - 16} ${y + 4}C${x - 6} ${y - 13} ${x + 7} ${y - 13} ${x + 15} ${y - 6}M${x - 13} ${y + 11}C${x - 5} ${y - 5} ${x + 8} ${y - 4} ${x + 16} ${y + 3}M${x - 5} ${y + 16}C${x - 1} ${y + 4} ${x + 8} ${y + 4} ${x + 12} ${y + 12}M${x - 15} ${y - 6}C${x - 8} ${y - 2} ${x - 5} ${y + 5} ${x - 6} ${y + 15}`, 't')).join(''),
+  /* halvt æble eller halv blomme med snitfladen opad */
+  halvfrugt: () => p('M0 -15C9 -20 19 -13 18 0C17 12 9 19 0 16C-9 19 -17 12 -18 0C-19 -13 -9 -20 0 -15Z', 'b') + p('M0 -7C5 -7 6 3 0 8C-6 3 -5 -7 0 -7Z', 'f') + p('M0 -15C1 -19 3 -21 6 -22', 't'),
   halvloeg: () => c(0, 0, 16, 'b') + c(0, 0, 11.5, 't') + c(0, 0, 7.2, 't') + c(0, 0, 3.2, 't'),
   blade: () => [[-13, 4, -50], [3, -7, -15], [12, 8, 35], [-3, 12, 80]].map(([x, y, v]) => p('M0 0C4 -5 10 -5 14 0C10 5 4 5 0 0M0 0H11', 's').replace('<path', `<path transform="translate(${x} ${y}) rotate(${v})"`)).join(''),
   kvist: () => p('M-18 10C-8 2 6 -4 20 -8') + [[-10, 5, 60], [-4, 1, -70], [2, -2, 60], [8, -5, -70], [14, -6, 55]].map(([x, y, v]) => p('M0 0C2 -4 6 -4 9 0C6 3 2 3 0 0').replace('<path', `<path transform="translate(${x} ${y}) rotate(${v})"`)).join(''),
