@@ -190,7 +190,7 @@ loeft('shepherds', {
     ['Anret', 'anret', 0, 3, 'Følg tegningen. Stil det lille fad på en tallerken med et klæde under.|Læg syltede løg på toppen, og server myntesaucen i en lille skål. Slut med [mynte@3g].', 'Mosen har mørke toppe, og løgene skinner.', 'Et lille fad til hver er mere værd end et stort i midten.', 'Er fadet for varmt, så sig det. Det holder på varmen længe.']],
   pl: [[['firkant', 96, 100, -6, 1.1, 'Shepherd’s pie', 'Stor ske', 'I midten.'], ['aerter', 138, 122, 0, .7, 'Ærter i sauce', 'Ske', 'Følger med.']],
     [['firkant', 88, 98, -6, 1.1, 'Shepherd’s pie', 'Stor ske', 'Til venstre.'], ['baand', 138, 108, 0, 1, 'Spidskål', 'Tang', 'Til højre.']],
-    [['gryde', 98, 98, 0, 1, 'Shepherd’s pie i lille fad', 'Klæde', 'I midten.'], ['kartofler', 98, 98, 0, 1.2, 'Toppe af mos', 'Sprøjtepose', 'Tæt.'], ['halvloeg', 110, 84, 0, .6, 'Syltede løg', 'Pincet', 'På toppen.'], ['dyppe', 150, 132, 0, .45, 'Myntesauce', 'Skål', 'Ved siden af.']]]
+    [['suppe', 98, 98, 0, .68, 'Shepherd’s pie i lille fad', 'Klæde', 'I midten.'], ['kartofler', 98, 98, 0, 1.05, 'Toppe af mos', 'Sprøjtepose', 'Tæt.'], ['halvloeg', 110, 84, 0, .6, 'Syltede løg', 'Pincet', 'På toppen.'], ['dyppe', 150, 132, 0, .45, 'Myntesauce', 'Skål', 'Ved siden af.']]]
 }); }
 
 /* ---------- Poke ---------- */

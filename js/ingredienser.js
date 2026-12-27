@@ -143,11 +143,11 @@ chokolade|mørk chokolade 70 %|kolonial|bitter fedt|||mælkechokolade~1.1~Søder
 vaniljesukker|vaniljesukker|kolonial|aroma sødme|||tonkabønne~0.1~Meget kraftig. Riv en anelse.;kardemomme~0.3~Ny, varm retning.;citronskal~1~Frisk i stedet.
 makroner|makroner|kolonial|sprød sødme|||havregryn~1~Rist dem med smør og sukker.;mandler~0.7~Rist og hak dem.;knuste digestivekiks~1~Mere smuldret og sød.
 havregryn|havregryn|kolonial|fylde||havregryn|speltflager~1~Lidt mere bid.;rugflager~1~Kraftigere smag. Giv dem 3 minutter mere.;boghvedeflager~1~Glutenfri og nøddeagtig.
-hasselnødder|hasselnødder|kolonial|fedt sprød|||mandler~1~Mildere.;valnødder~1~Lidt bitre.;græskarkerner~1~Uden nødder.
-mandler|mandler|kolonial|fedt sprød||mandler|hasselnødder~1~Mere aroma.;cashewnødder~1~Blødere og sødere.;græskarkerner~1~Uden nødder.
+hasselnødder|hasselnødder|kolonial|fedt sprød|||mandler~1~Mildere.;valnødder~1~Lidt bitre.;græskarkerner~1~Uden nødder.;pekannødder~1~Federe og mere karamel.;cashewnødder~1~Mildere og blødere.
+mandler|mandler|kolonial|fedt sprød||mandler|hasselnødder~1~Mere aroma.;cashewnødder~1~Blødere og sødere.;græskarkerner~1~Uden nødder.;pekannødder~1~Federe og mere karamel.;solsikkekerner~1~Uden nødder. Rist dem godt.
 valnødder|valnødder|kolonial|fedt sprød bitter||valnødder|pekannødder~1~Sødere.;hasselnødder~1~Mere rund smag.;mørk chokolade, hakket~1~Uden nødder.
 jordnødder|jordnødder|kolonial|fedt sprød salt||peanuts|cashewnødder~1~Sødere.;ristede sesamfrø~0.5~Uden nødder.;sprøde løg~0.6~Salt og sprødt.
-solsikkekerner|solsikkekerner|kolonial|fedt sprød|||græskarkerner~1~Større bid.;sesamfrø~0.7~Finere.;hørfrø~0.7~Mere jordet.
+solsikkekerner|solsikkekerner|kolonial|fedt sprød|||græskarkerner~1~Større bid.;sesamfrø~0.7~Finere.;hørfrø~0.7~Mere jordet.;valnødder~1~Groft hakkede.
 tørret frugt|tørret frugt|kolonial|sødme|||rosiner~1~Sødere.;tranebær, tørrede~1~Mere syre.;abrikoser, tørrede~1~Hak dem småt.
 bær|bær (friske eller frost)|frost|syre sødme friskhed||jordbær|æble~1~Skær det småt.;banan~1~Sødere, uden syre.;appelsin~1~Skåret i fileter.
 banan|modne bananer|grønt|sødme fylde|120|bananer|æblemos~0.7~Mere syrlig og lettere.;græskarpuré~0.8~Tilsæt lidt mere sukker.;dadelpuré~0.6~Meget sød. Halvér sukkeret.

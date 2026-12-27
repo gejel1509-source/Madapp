@@ -5,7 +5,7 @@ syltede rødbeder|syltede rødbeder|kolonial|syre sødme||rødbeder|syltede agur
 rødspætte|rødspættefilet|fisk|protein||rødspætte|ising~1~Næsten samme fisk.;torsk~1~Tykkere. Giv den 2 minutter mere.;fast tofu~1~Pres, og vend i melet.
 rugmel|rugmel|kolonial|fylde|||mel~1~Mildere og lysere.;grahamsmel~1~Mere nøddeagtig.;havremel~1~Blødere skorpe.
 asparges|asparges|grønt|friskhed sprød|20|asparges|grønne bønner~1~Giv dem 2 minutter mere.;broccoli~1~Små buketter.;porre~1~Tynde ringe, sødere.
-kørvel|kørvel|grønt|friskhed aroma|||persille~1~Uden anis.;dild~0.7~Kraftigere.;purløg~0.7~Mild løgsmag.
+kørvel|kørvel|grønt|friskhed aroma|||persille~1~Uden anis.;dild~0.7~Kraftigere.;purløg~0.7~Mild løgsmag.;karse~1~Lidt skarpere.
 tarteletter|tarteletter|brød|sprød|||butterdej~30~Bag den i firkanter.~g;brød~40~Rist det i smør.~g;ris~35~Klassisk alternativ som bund.~g
 svinemørbrad|svinemørbrad|kød|protein||svinemørbrad|kyllingebryst~1~Varm til 75 °C.;nakkefilet~1~Federe. Giv den længere tid.;champignon~1.2~Vegetarisk. Brun dem hårdt.
 pecorino|pecorino romano|mejeri|salt umami|||parmesan~1.1~Mildere. Tilsæt lidt mere salt.;grana padano~1.1~Rundere.;manchego, lagret~1.1~Sødere.
@@ -82,11 +82,11 @@ sirup, mørk|mørk sirup|kolonial|sødme||sirup|honning~1~Lysere.;brun farin~0.9
 flormelis|flormelis|kolonial|sødme||flormelis|sukker~0.9~Blend det til støv først.;lys glasurmelis~1~Samme brug.;hvid chokolade~0.7~Som glasur. Sødere og federe.
 kirsebær|kirsebær (frost eller glas)|frost|syre sødme||kirsebær|bær~1~Hindbær eller solbær passer bedst.;blommer~1~I både. Kortere tid.;appelsin~0.8~I fileter.
 kondenseret mælk|kondenseret, sødet mælk|kolonial|sødme fylde|||kokoskondenseret mælk~1~Uden mælk.;dulce de leche~1~Karamelis.
-havregryn, grove|grove havregryn|kolonial|fylde|||havregryn~1~Blødere.;rugflager~1~Mere bid.
+havregryn, grove|grove havregryn|kolonial|fylde|||havregryn~1~Blødere.;rugflager~1~Mere bid.;speltflager~1~Samme bid og lidt mere sødme.;byggryn, valsede~1~Lidt kortere tid.
 rødbede|rødbeder|grønt|sødme|120|rødbeder|gulerod~1~Mindre jordet.;pastinak~1~Lysere og nøddeagtig.;knoldselleri~1~Jordet og sød, men uden farven.;sød kartoffel~1~Sødere og blødere.
 jordbær|jordbær|grønt|syre sødme friskhed||jordbær|bær~1~Hindbær eller blåbær.;æble~1~I små tern.
 rabarber|rabarber|grønt|syre||rabarber|æble~1~Sødere. Skru ned for sukkeret.;bær~1~Solbær har samme syre.
-skyr|skyr|mejeri|syre protein||skyr|græsk yoghurt~1~Federe.;hytteost~1~Blend den.
+skyr|skyr|mejeri|syre protein||skyr|græsk yoghurt~1~Federe.;hytteost~1~Blend den.;cremefraiche~0.8~Federe og mildere.;tykmælk~1~Tyndere. Lad den dryppe af først.
 `);
 /* Den enhed, som mængdeforholdet i en erstatning regnes ud fra, når enheden skifter */
 window.BASIS = { hvidløg: 'fed', hvidløgspulver: 'tsk', chili: 'stk', citron: 'stk', lime: 'stk', appelsin: 'stk', avocado: 'stk', æg: 'stk', hvidvinseddike: 'spsk', æblecidereddike: 'spsk', riseddike: 'spsk',

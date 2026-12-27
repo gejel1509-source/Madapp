@@ -17,7 +17,10 @@ for (let u = 0; u < 52; u++) {
   const alt = PLAN.alternativer({ prof, start, uge, seed: u }, 2, 3); nej(alt.length === 3 && new Set(alt.map(a => a.id)).size === 3 && !alt.some(a => uge.some(v => v.id === a.id)), 'alternativer'); sidst = uge.map(v => v.id).concat(sidst).slice(0, 35);
 }
 /* alle retter: arbejdsplan og tidsplan */
-OPS.forEach(r => { const b = MOTOR.byg(r), a = PLAN.arbejdsplan(r, b); nej(a.miseMin >= 2 && a.miseMin <= 18 && a.sum > 0, 'arbejdsplan ' + r.id); nej(a.vask.concat(a.tørt, a.kød).every(m => m.trin >= 0), 'vare uden trin ' + r.id); a.vask.concat(a.kød).forEach(m => nej(!/[\[\]{}|]/.test(m.snit), 'snit ' + r.id + ' ' + m.snit)); const t = PLAN.tidsplan([{ r, b }], 1080); nej(t.start < 1080 && Math.abs(1080 - t.start - a.i_alt) < 1.01, 'tidsplan ' + r.id); });
+/* samme deling som i appen: varer og trin for i dag og for aftenen før, på alle niveauer */
+(0, eval)(fs.readFileSync(path.join(__dirname, '../js/faelles.js'), 'utf8').split('\n').filter(l => /^(const kunTrin|window\.iDag|window\.iGaar) = /.test(l)).join('\n').replace('const kunTrin', 'var kunTrin'));
+const proevDag = (r, b, navn) => { const a = PLAN.arbejdsplan(r, b); nej(a.miseMin >= 2 && a.miseMin <= 18 && a.sum > 0, 'arbejdsplan ' + navn); nej(a.vask.concat(a.tørt, a.kød).every(m => m.trin >= 0), 'vare uden trin ' + navn); a.vask.concat(a.kød).forEach(m => nej(!/[\[\]{}|]/.test(m.snit), 'snit ' + navn + ' ' + m.snit)); const t = PLAN.tidsplan([{ r, b }], 1080); nej(t.start < 1080 && Math.abs(1080 - t.start - a.i_alt) < 1.01, 'tidsplan ' + navn); };
+OPS.forEach(r => (r.niv ? [0, 1, 2] : [undefined]).forEach(n => { const b = MOTOR.byg(r, n === undefined ? {} : { niv: n }), navn = r.id + (n === undefined ? '' : ' ' + n), alle = (b.foer || []).concat(b.steps); b.ing.forEach(v => nej(alle.some(s => s.brugt.includes(v.id)), 'vare helt uden trin ' + navn + ' ' + v.id)); proevDag(r, iDag(b), navn); if (b.foer && b.foer.length) proevDag(r, iGaar(b), navn + ' aftenen før'); }));
 const to = PLAN.tidsplan([PLAN.find('boef'), PLAN.find('mos')].map(r => ({ r, b: MOTOR.byg(r) })), 1080); nej(to.ev.every(e => e.t < 1080) && to.ev.length > 6, 'to retter');
 /* hjemme */
 const k = PLAN.kanLaves(['kyllingeoverlår', 'porre', 'æble', 'cremefraiche'], prof); nej(k.length > 5 && k[0].pct > .5, 'kan laves'); 
