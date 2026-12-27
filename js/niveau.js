@@ -75,5 +75,8 @@ const byg = (r, nv) => {
 /* retten på et valgt niveau, som en helt almindelig opskrift */
 window.UDGAVE = (r, v = {}) => { if (!r || !r.niv || r.valgt) return r; const d = niveauer(r, v), n = v.niv === undefined || v.niv === null ? 1 : +v.niv, k = n + ':' + d.join(''); r._u = r._u || {}; return r._u[k] = r._u[k] || byg(r, { n, dele: d }); };
 window.loeft = (id, o) => { const r = OPS.find(x => x.id === id); if (!r) throw new Error('loeft: ukendt ret ' + id); o.hoved = o.hoved || r.ing.filter(x => x[3] === '!').map(x => x[0]); r.niv = o; const g = UDGAVE(r, { niv: 0 }); Object.assign(r, { t: o.t[0], ing: g.ing, steps: g.steps, min: g.min, act: g.act }); delete r.fast; delete r.slow; if (o.c) r.c = o.c; if (o.sub) r.sub = { ...r.sub, ...o.sub }; };
+/* en helt ny ret: grunddata og de tre niveauer på én gang. b: { id, k, c, sa?, l, p, tr, why, keep, use, smag, til?, hoved, taaler? } */
+window.nyret = (b, o) => { if (OPS.some(x => x.id === b.id)) throw new Error('nyret: findes allerede ' + b.id); const { smag, til, hoved, ...r } = b;
+  OPS.push({ l: 2, p: 2, tr: [], ing: [], steps: [], ...r, ny: true }); if (b.sa) RETSAESON[b.id] = b.sa; (window.SMAG = window.SMAG || {})[b.id] = smag; LOFT[b.id] = ['', '', til || '']; loeft(b.id, { hoved, ...o }); };
 window.NIVPLAN = { varerI, passer, delAf };
 })();
