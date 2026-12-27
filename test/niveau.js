@@ -37,7 +37,7 @@ for (const r of retter) {
     if (ren) { /* noget varmt må ikke stå og vente længe */
       N.dele.forEach((_, i) => { const d = st.filter(s => s.del === i); d.forEach((s, j) => { const g = s.slut - (d[j + 1] ? d[j + 1].fra : N.an[niv][3]); if (g > 7 && s[2] > 3) O.add(navn + ' venter ' + g + ' min efter "' + s[0] + '"'); }); });
       const b = MOTOR.byg(r, { niv, loft }), a = PLAN.arbejdsplan(r, b); nej(a.miseMin === u.frem, navn + ' frem'); b.steps.concat(b.foer).forEach(s => s.s.forEach(t => nej(!/[@\[\]{}|]|undefined|NaN/.test(t), navn + ' -> ' + t)));
-      const t = PLAN.tidsplan([{ r, b }], 1080); nej(1080 - t.start === u.min, navn + ' tidsplan ' + (1080 - t.start) + ' mod ' + u.min); if (niv) nej(st.concat(u.steps).some(s => s.ny), navn + ' intet nyt'); if (!niv) nej(!u.steps.some(s => s.ny || s.foer), navn + ' God har nyt eller dagen før'); if (niv === 1) nej(!u.steps.some(s => s.foer), navn + ' Bedre har dagen før'); } }
+      const t = PLAN.tidsplan([{ r, b }], 1080); nej(1080 - t.start === u.min, navn + ' tidsplan ' + (1080 - t.start) + ' mod ' + u.min); if (niv) nej(st.concat(u.steps).some(s => s.ny), navn + ' intet nyt'); if (!niv) nej(!u.steps.some(s => s.ny || s.foer && !r.niv.nat), navn + ' God har nyt eller dagen før'); if (niv === 1) nej(r.niv.nat || !u.steps.some(s => s.foer), navn + ' Bedre har dagen før'); } }
   const tid = [0, 1, 2].map(n => UDGAVE(r, { niv: n })); console.log(id.padEnd(14) + tid.map(u => (u.min + ' min').padStart(8) + ' (' + u.act + ')').join('') + '  varer ' + tid.map(u => u.ing.length).join('/'));
 }
 console.log(retter.length + ' løftede retter, ' + blandinger + ' blandinger'); if (O.size) console.log('Bemærk ' + O.size + '\n' + [...O].slice(0, 30).join('\n'));

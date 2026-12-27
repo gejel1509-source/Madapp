@@ -33,7 +33,7 @@ nakkefilet|nakkefilet af svin|kød|protein fedt umami||nakkefilet|svinebov~1~Kla
 æblejuice|æblejuice|drikke|sødme syre||æblejuice|kyllingefond~1~Mindre sød.;appelsinjuice~1~Mere syre.;vand~1~Tilsæt en spsk honning.;druesaft~1~Lige så sød, men mørkere.
 ketchup|ketchup|kolonial|sødme umami||ketchup|hakkede tomater~1.5~Kog det tykt med lidt sukker og eddike.;tomatpuré~0.5~Rør op med vand, eddike og sukker.;passata~1.4~Kog den ind.
 romainesalat|romainesalat|grønt|sprød friskhed|300|romaine|salat~1~Mindre bitter.;spidskål~0.8~Snit den helt fint.;hjertesalat~1~Små, sprøde hoveder.
-cayennepeber|cayennepeber|krydderi|stærk|||chiliflager~2~Mindre jævn styrke.;chilipulver~1.5~Mildere.;peber~2~Anden slags varme.
+cayennepeber|cayennepeber|krydderi|stærk|||chiliflager~2~Mindre jævn styrke.;chilipulver~1.5~Mildere.;peber~2~Anden slags varme.;røget paprika~2~Røg uden styrke.;sriracha~4~Styrke med lidt sødme og syre. Kun i saucer.
 tørrede kikærter|tørrede kikærter|kolonial|protein fylde||kikærter|tørrede hestebønner, flækkede~1~Den egyptiske udgave. Udblød på samme måde.;gule flækærter~1~Udblød på samme måde, og steg dem helt møre.
 pitabrød|pitabrød|brød|fylde||pitabrød|fladbrød~1~Rul det i stedet.;små tortillas~2~Varm dem.;salat~60~Brug bladene som skaller.~g
 bulgur|bulgur|kolonial|fylde||bulgur|couscous~1~Færdig på 5 minutter.;quinoa~1~Kog i 15 minutter.;ris~1~Kog dem for sig.
@@ -99,5 +99,14 @@ karse|karse|grønt|friskhed||karse|purløg~1~Mild løgsmag i stedet for peber.;r
 `);
 laesIng(`
 sushiris|sushiris|kolonial|fylde||sushiris|grødris~1~Samme korte, klistrede korn og meget billigere.;ris~1~Mere løse. Giv dem 2 minutter mindre.;risottoris~1~Lidt mere bid. Giv dem 3 minutter mere.
+`);
+laesIng(`
+lammeskank|lammeskank|kød|umami gelé||lammeskank|kalveskank~1~Mildere smag. Samme tid.;oksebov~0.8~I store stykker. Samme tid.;svinekæber~0.7~Færdige en halv time før.
+leverpostej|leverpostej|kød|umami fedt salt||leverpostej|kyllingeleverpostej~1~Mildere.;hummus~1~Uden kød. Kom lidt soja i.;smør~0.5~Fedt uden dybden. Kom et drys salt på.
+tørret skinke|lufttørret skinke|kød|umami salt||lufttørret skinke|kogt skinke~1.3~Mildere og blødere.;bacon~1~Steg den sprød først.;hamburgerryg~1.3~Mere saft, mindre salt.
+worcestersauce|worcestersauce|kolonial|umami syre salt||worcestersauce|sojasauce~0.7~Uden syren. Kom en teske eddike i.;fiskesauce~0.4~Meget kraftigere. Smag dig frem.;østerssauce~0.7~Sødere og tykkere.
+burrata|burrata|mejeri|fylde||burrata|mozzarella~1~Riv den, og vend den i 2 spsk fløde.;mascarpone~0.7~Blødere og sødere. Kom salt i.;feta~0.7~Mere salt og mindre fløde.
+røget makrel|røget makrel|fisk|røg umami fedt||røget makrel|makrel på dåse~1~Uden røg. Kom lidt røget paprika i.;røget laks~1~Mildere og mere salt.;tun på dåse~1~Magrere. Kom en skefuld olie i.
+naanbrød|naanbrød|brød|fylde||naanbrød|pitabrød~1~Tyndere. Varm det i halv tid.;store tortillas~1~Tynde og bløde.
 `);
 Object.assign(AFD_EKSTRA, { 'groft salt': 'krydderi', urtesalt: 'krydderi', plantemargarine: 'mejeri', solsikkeolie: 'kolonial' });

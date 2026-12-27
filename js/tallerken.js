@@ -38,6 +38,8 @@ const FORM = {
   aeg: () => [[-13, 0, -20], [14, 3, 25]].map(([x, y, v]) => el(x, y, 14, 10, v) + el(x, y, 6, 5.6, 0, 'v')).join(''),
   /* tarteletter set ovenfra: bølget kant og en skål i midten */
   tartelet: () => [[-17, 8], [17, 8], [0, -16]].map(([x, y]) => { let d = ''; for (let i = 0; i <= 14; i++) { const a = i / 14 * 6.2832, b = a - .2244; d += i ? `Q${(x + 19 * Math.cos(b)).toFixed(1)} ${(y + 19 * Math.sin(b)).toFixed(1)} ${(x + 15 * Math.cos(a)).toFixed(1)} ${(y + 15 * Math.sin(a)).toFixed(1)}` : `M${x + 15} ${y}`; } return p(d + 'Z', 'b') + c(x, y, 10.5, 's'); }).join(''),
+  /* krans af korn med plads i midten */
+  krans: () => c(0, 0, 46, 'b') + c(0, 0, 27, 'b') + Array.from({ length: 34 }, (_, i) => { const a = i * .97, r = 31 + i % 4 * 3.6; return c(r * Math.cos(a), r * Math.sin(a), 1.1, 'k'); }).join(''),
   ringe: () => klynge(8, 21, 7, (x, y, i) => c(x, y, 5 + i % 3 * 1.6, 's')),
   skaale: () => [[-14, 2, -30], [2, -8, 20], [15, 4, 70], [0, 11, 160]].map(([x, y, v]) => `<g transform="translate(${x} ${y}) rotate(${v})">${p('M-9 4A9 8 0 0 1 9 4M-6 5A6 5 0 0 1 6 5')}</g>`).join(''),
   halvloeg: () => c(0, 0, 16, 'b') + c(0, 0, 11.5, 't') + c(0, 0, 7.2, 't') + c(0, 0, 3.2, 't'),

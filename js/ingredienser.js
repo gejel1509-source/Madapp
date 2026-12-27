@@ -21,11 +21,11 @@ knoldselleri|knoldselleri|grønt|umami fylde|700|knoldselleri|pastinak~1~Sødere
 selleri|bladselleri|grønt|aroma friskhed|50|bladselleri|knoldselleri~0.7~Kraftigere. Skær det i små tern.;fennikel~0.8~Giver en let anissmag.;porre~1~Rundere og sødere.
 kartoffel|kartofler|grønt|fylde|90|kartofler|knoldselleri~1~Lettere og mere smagfuldt. Bliver mindre cremet.;sød kartoffel~1~Sødere og hurtigere mør. Tjek 5 minutter før.;jordskok~1~Nøddeagtig. Skrub dem grundigt.
 sød kartoffel|søde kartofler|grønt|sødme fylde|250|søde kartofler|kartoffel~1~Mindre sød. Giv 5 minutter mere.;græskar~1~Mere saftigt.;gulerod~1~Fastere og mindre stivelse.
-rød peberfrugt|rød peberfrugt|grønt|sødme sprød|180|peberfrugt|squash~1~Mildere. Steg den hårdt, så den ikke koger.;gulerod~0.8~Fastere. Skær den tyndt.;tomat~1~Mere saft. Lad den koge lidt ind.
+rød peberfrugt|rød peberfrugt|grønt|sødme sprød|180|peberfrugt|squash~1~Mildere. Steg den hårdt, så den ikke koger.;gulerod~0.8~Fastere. Skær den tyndt.;tomat~1~Mere saft. Lad den koge lidt ind.;grillet peberfrugt~0.8~Fra glas. Allerede flået og klar til brug.;gul peberfrugt~1~Samme smag, anden farve.
 squash|squash|grønt|fylde|250|squash|aubergine~1~Suger mere olie og skal have 5 minutter mere.;rød peberfrugt~1~Sødere og mere sprød.;champignon~1~Mere umami.;broccoli~1~I små stykker. Mere bid.;grønne bønner~1~Skær dem småt.
 aubergine|aubergine|grønt|umami fylde|300|aubergine|squash~1~Mildere og hurtigere mør.;champignon~1~Mere umami og kødfuld.;kartoffel~1~Mere mættende. Forkog i tern i 6 minutter.
 champignon|champignon|grønt|umami fylde|18|champignon|østershatte~1~Riv dem i strimler. Bliver sprøde i kanten.;aubergine~1~Skær små tern og steg i lidt mere olie.;shiitake~0.7~Kraftigere. Fjern stokken.
-tomat|tomater|grønt|syre umami friskhed|90|tomater|hakkede tomater~0.8~Mere koncentreret, mindre friskt.;rød peberfrugt~1~Sødere. Tilsæt lidt ekstra syre.;cherrytomat~1~Sødere og mindre saft.
+tomat|tomater|grønt|syre umami friskhed|90|tomater|hakkede tomater~0.8~Mere koncentreret, mindre friskt.;rød peberfrugt~1~Sødere. Tilsæt lidt ekstra syre.;cherrytomat~1~Sødere og mindre saft.;flåede tomater~1~Blødere og sødere. Dryp dem godt af.
 cherrytomat|cherrytomater|grønt|syre sødme friskhed|12|cherrytomater|tomat~1~Skær i både og fjern lidt af kernerne.;rød peberfrugt~1~Mere sødme, mindre syre.;agurk~1~Kun i kolde retter.;soltørrede tomater~0.3~Meget kraftigere. Brug få.
 agurk|agurk|grønt|friskhed sprød|350|agurk|squash~1~Høvl den rå i tynde skiver.;fennikel~0.7~Let anissmag, meget sprød.;radise~0.6~Mere bid og styrke.
 spinat|spinat|grønt|friskhed|||grønkål~0.8~Fjern stokken, og giv den 4 minutter mere.;rucola~0.8~Mere pebret. Rør den i til sidst.;ærter~1~Sødere og mere mættende.;spidskål~1~Snit den helt fint. Sprødere og mildere.;persille~0.4~Kraftigere. Brug mindre, og kom den i til sidst.
@@ -153,7 +153,7 @@ bær|bær (friske eller frost)|frost|syre sødme friskhed||jordbær|æble~1~Skæ
 banan|modne bananer|grønt|sødme fylde|120|bananer|æblemos~0.7~Mere syrlig og lettere.;græskarpuré~0.8~Tilsæt lidt mere sukker.;dadelpuré~0.6~Meget sød. Halvér sukkeret.
 ahornsirup|ahornsirup|kolonial|sødme||sirup|honning~1~Mere blomsteragtig.;lys sirup~1~Mere neutral.;æblesirup~1~Syrligere.
 kærnemælk|kærnemælk|mejeri|syre||kærnemælk|tykmælk~1~Spæd med lidt mælk.;mælk~0.95~Tilsæt 1 spsk citronsaft pr. 2,5 dl, og vent 5 minutter.;skyr~0.6~Spæd med mælk, til det er flydende.
-bagepulver|bagepulver|kolonial|jævner|||natron~0.33~Kræver syre i dejen.;tørgær~1~Skal hæve i en time.;hjortetaksalt~0.7~Kun til flade ting.
+bagepulver|bagepulver|kolonial|jævner|||natron~0.33~Kræver syre i dejen.;tørgær~1~Skal hæve i en time.;hjortetaksalt~0.7~Kun til flade ting.;selvhævende mel~10~Erstat en del af melet.
 brun farin|brun farin|kolonial|sødme|||sukker~1~Mindre karamelsmag.;muscovadosukker~1~Mørkere og dybere.;honning~0.8~Skru lidt ned for andet væske.;ahornsirup~1~Rundere, let røget.;sirup, mørk~1~Mørk og maltet.
 mayonnaise|mayonnaise|kolonial|fedt||mayonnaise|græsk yoghurt~1~Lettere og syrligere.;cremefraiche~1~Rør med lidt sennep.;hummus~1~Tungere og nøddeagtig.
 kakao|kakao|kolonial|bitter|||carobpulver~1~Sødere og uden bitterhed.;mørk chokolade, revet~2~Mere fedt og sødme.;kanel~0.3~En anden, varm retning.
