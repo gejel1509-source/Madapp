@@ -14,7 +14,7 @@ skalotteløg|skalotteløg|grønt|aroma sødme|30|skalotteløg|løg~1~Hak det eks
 forårsløg|forårsløg|grønt|friskhed aroma|15|forårsløg|purløg~0.5~Mere delikat. Kom det på til allersidst.;rødløg~0.5~Skarpere. Skær meget tyndt.;porre~0.7~Skær den fint og steg den kort.
 porre|porre|grønt|aroma sødme|200|porre|løg~0.8~Sødere og kraftigere. Giv det 3 minutter mere.;forårsløg~1~Mildere og hurtigere mørt.;skalotteløg~0.8~Rund og sød smag.
 hvidløg|hvidløg|grønt|aroma umami|5|hvidløg|hvidløgspulver~0.25~Kom pulveret i sammen med de andre krydderier, det brænder let.~tsk;skalotteløg~10~Mildere. Hak det fint og steg det blødt.~g;ramsløg~5~Kun i sæson. Kom det i til sidst.~g
-hvidløgspulver|hvidløgspulver|krydderi|aroma|||hvidløg~3~Steg det blødt først.~fed;løgpulver~1~Rundere og sødere.
+hvidløgspulver|hvidløgspulver|krydderi|aroma|||hvidløg~3~Steg det blødt først.~fed;løgpulver~1~Rundere og sødere.;stødt ingefær~0.5~Varm og krydret i stedet for løgagtig.
 gulerod|gulerødder|grønt|sødme fylde|75|gulerødder|pastinak~1~Mere nøddeagtig og krydret. Samme tid.;græskar~1~Sødere og blødere. Kom det i 5 minutter senere.;knoldselleri~1~Mindre sød, mere jordet. Skær lidt mindre stykker.;rød peberfrugt~1~Friskere og mere saftig. Halvér tiden.
 pastinak|pastinak|grønt|sødme fylde|120|pastinak|gulerod~1~Mildere og sødere.;persillerod~1~Mere urteagtig.;knoldselleri~1~Mere jordet smag.
 knoldselleri|knoldselleri|grønt|umami fylde|700|knoldselleri|pastinak~1~Sødere.;persillerod~1~Mildere og mere urteagtig.;gulerod~1~Sødere, uden den jordede dybde.
@@ -45,8 +45,8 @@ persille|persille|grønt|friskhed aroma||persille|kørvel~1~Finere med let anis.
 dild|dild|grønt|friskhed aroma||dild|kørvel~1~Mildere anis.;purløg~0.8~Løg i stedet for anis.;fennikeltop~1~Tæt på i smag.
 purløg|purløg|grønt|friskhed aroma||purløg|forårsløg~1.3~Brug det grønne, skåret fint.;persille~1~Mere grøn end løg.;ramsløg~0.7~Kraftig hvidløgssmag.
 basilikum|basilikum|grønt|friskhed aroma||basilikum|persille~1~Friskere og mindre sød.;mynte~0.6~Mere kølig. Brug mindre.;oregano~0.1~Tørret, kom den i tidligere.~tsk
-koriander|frisk koriander|grønt|friskhed aroma||koriander|persille~1~Tilsæt lidt limesaft for friskheden.;mynte~0.6~Kølig og sød.;basilikum~0.8~Sødere og rundere.
-mynte|mynte|grønt|friskhed aroma||mynte|basilikum~1~Sødere.;persille~1~Mere neutral.;koriander~1~Mere citrus.
+koriander|frisk koriander|grønt|friskhed aroma||koriander|persille~1~Tilsæt lidt limesaft for friskheden.;mynte~0.6~Kølig og sød.;basilikum~0.8~Sødere og rundere.;purløg~0.6~Mild løgsmag. Klip det fint.;dild~0.6~Frisk og anisagtig. Brug lidt ad gangen.
+mynte|mynte|grønt|friskhed aroma||mynte|basilikum~1~Sødere.;persille~1~Mere neutral.;koriander~1~Mere citrus.;dild~0.6~Frisk og anisagtig. Brug lidt ad gangen.;purløg~0.5~Mild løgsmag i stedet for kulde.
 timian|frisk timian|grønt|aroma||timian|tørret timian~0.35~Kom den i tidligt.~tsk;rosmarin~0.5~Kraftigere. Brug mindre.;salvie~0.5~Jordet og varm.
 rosmarin|rosmarin|grønt|aroma||rosmarin|timian~1.2~Blødere smag.;salvie~0.8~Mere jordet.;tørret timian~0.35~Kom den i tidligt.~tsk
 laurbær|laurbærblade|krydderi|aroma||laurbær|timian~2~Et par kviste giver samme rolige dybde.~g;enebær~3~Mere skovagtig.;salvie~2~Et par blade.~g
@@ -120,13 +120,13 @@ rød karrypasta|rød karrypasta|kolonial|stærk aroma||karrypasta|gul karrypasta
 tahin|tahin|kolonial|fedt bitter|||peanutbutter~0.9~Sødere og tydelig smag. Allergen.;græsk yoghurt~1~Lettere og mere syrlig.;cashewsmør~1~Mildere og sødere.
 sennep|dijonsennep|kolonial|stærk syre|||grov sennep~1.2~Mildere med mere bid.;wasabi~0.3~Skarp på en anden måde.;peberrod~0.7~Renere styrke. Emulgerer ikke.
 honning|honning|kolonial|sødme|||ahornsirup~1~Mindre blomsteragtig.;sukker~0.8~Rør, til det er opløst.;lys sirup~1~Neutral sødme.
-sukker|sukker|kolonial|sødme|||honning~1.2~Mere aroma.;brun farin~1~Karamelsmag.;ahornsirup~1.2~Rundere.
+sukker|sukker|kolonial|sødme|||honning~1.2~Mere aroma.;brun farin~1~Karamelsmag.;ahornsirup~1.2~Rundere.;sirup, mørk~1.2~Mørkere og maltet.
 kapers|kapers|kolonial|salt syre|||grønne oliven~15~Hak dem fint.~g;cornichoner~15~Mere syre og bid.~g;ansjos~2~Mere umami.~stk
 ansjos|ansjoser|kolonial|salt umami|||fiskesauce~0.5~Samme dybde i flydende form.~tsk;kapers~1~Salt og syre uden fisk.~tsk;miso~0.5~Vegetarisk umami.~tsk
 pinjekerner|pinjekerner|kolonial|fedt sprød|||mandler~1~Hak dem groft.;solsikkekerner~1~Billigt og godt. Rist dem.;cashewnødder~1~Mere cremet.
 salt|fint salt|krydderi|salt|||sojasauce~3~Farver retten.;flagesalt~1.7~Fylder mere, derfor større mål.;miso~3~Umami oveni.;groft salt~1.2~Fylder lidt mere. Knus det let.
 peber|sort peber|krydderi|stærk aroma||peber|hvid peber~0.7~Skarpere og mere jordet.;chiliflager~0.4~Mere direkte styrke.;szechuanpeber~0.8~Prikker på tungen.
-chiliflager|chiliflager|krydderi|stærk|||chili~1~Friskere. Steg med fra start.~stk;cayennepeber~0.4~Meget stærkere.;røget paprika~1~Røg i stedet for styrke.
+chiliflager|chiliflager|krydderi|stærk|||chili~1~Friskere. Steg med fra start.~stk;cayennepeber~0.4~Meget stærkere.;røget paprika~1~Røg i stedet for styrke.;paprika~1~Mild og sød, næsten uden styrke.;sriracha~2~Flydende og let sød. Smag til undervejs.
 paprika|sød paprika|krydderi|aroma sødme||paprika|røget paprika~0.7~Tydelig røgsmag.;ancho chili~1~Frugtig og mild.;tomatpuré~2~Farve og sødme.;cayennepeber~0.1~Meget stærkere. Kun et nip, og det giver ingen farve.
 røget paprika|røget paprika|krydderi|aroma||paprika|paprika~1.2~Uden røgsmag.;chipotle~0.5~Røget og stærk.;spidskommen~0.7~Jordet i stedet for røget.
 spidskommen|stødt spidskommen|krydderi|aroma|||stødt koriander~1~Lettere og mere citrus.;garam masala~0.8~Varmere blanding.;røget paprika~0.8~Røget dybde.;karry~0.7~Mildere og mere sammensat.;kommen, hel~0.5~Skarpere og mere nordisk.
@@ -154,7 +154,7 @@ banan|modne bananer|grønt|sødme fylde|120|bananer|æblemos~0.7~Mere syrlig og 
 ahornsirup|ahornsirup|kolonial|sødme||sirup|honning~1~Mere blomsteragtig.;lys sirup~1~Mere neutral.;æblesirup~1~Syrligere.
 kærnemælk|kærnemælk|mejeri|syre||kærnemælk|tykmælk~1~Spæd med lidt mælk.;mælk~0.95~Tilsæt 1 spsk citronsaft pr. 2,5 dl, og vent 5 minutter.;skyr~0.6~Spæd med mælk, til det er flydende.
 bagepulver|bagepulver|kolonial|jævner|||natron~0.33~Kræver syre i dejen.;tørgær~1~Skal hæve i en time.;hjortetaksalt~0.7~Kun til flade ting.
-brun farin|brun farin|kolonial|sødme|||sukker~1~Mindre karamelsmag.;muscovadosukker~1~Mørkere og dybere.;honning~0.8~Skru lidt ned for andet væske.
+brun farin|brun farin|kolonial|sødme|||sukker~1~Mindre karamelsmag.;muscovadosukker~1~Mørkere og dybere.;honning~0.8~Skru lidt ned for andet væske.;ahornsirup~1~Rundere, let røget.;sirup, mørk~1~Mørk og maltet.
 mayonnaise|mayonnaise|kolonial|fedt||mayonnaise|græsk yoghurt~1~Lettere og syrligere.;cremefraiche~1~Rør med lidt sennep.;hummus~1~Tungere og nøddeagtig.
 kakao|kakao|kolonial|bitter|||carobpulver~1~Sødere og uden bitterhed.;mørk chokolade, revet~2~Mere fedt og sødme.;kanel~0.3~En anden, varm retning.
 dadler|bløde dadler|kolonial|sødme fylde||dadler|figner, tørrede~1~Mere kerner og bid.;abrikoser, tørrede~1~Syrligere.;rosiner~1~Udblød dem i 10 minutter.

@@ -17,7 +17,7 @@ medister|medisterpølse|kød|protein fedt||medister|røget pølse~0.8~Skal kun v
 hvidkål|hvidkål|grønt|sprød sødme|1200|hvidkål|spidskål~1~Bliver hurtigere mør.;savojkål~1~Mere smag.;grønkål~0.8~Mørkere og kraftigere.
 hindbær|friske hindbær|grønt|syre sødme||hindbær|bær~1~Fra frost. Lad dem tø i en si.;jordbær~1~Sødere. Skær dem i halve.;blåbær~1~Mindre syre. Tilsæt lidt citron.
 rosiner|rosiner|kolonial|sødme|||tørret frugt~1~Hak den fint.;tranebær, tørrede~1~Mere syre.;dadler~1~Hakkede. Sødere.
-nelliker|hele nelliker|krydderi|aroma|||allehånde~1~Hele korn. Mildere.;stjerneanis~0.3~Lakridsagtig. Én er nok.;kanelstang~0.3~Varm og sød. Brug en lille stang.
+nelliker|hele nelliker|krydderi|aroma|||allehånde~1~Hele korn. Mildere.;stjerneanis~0.3~Lakridsagtig. Én er nok.;kanelstang~0.3~Varm og sød. Brug en lille stang.;muskatnød~0.3~Varm og krydret. Riv lidt ad gangen.
 danskvand|danskvand|drikke|friskhed|||tonicvand~1~Bitter og sødere. Skru ned for sukkeret.;ginger ale~1~Sødere. Skru ned for sukkeret.
 druesaft|mørk druesaft|drikke|sødme syre||druesaft|æblejuice~1~Lysere og friskere.;solbærsaft~0.6~Færdigblandet, kraftigere syre.;alkoholfri rødvin~1~Vælg en på 0,0 %. Mere bitterhed.
 stødt ingefær|stødt ingefær|krydderi|stærk aroma|||ingefær~3~Frisk og fintrevet.;kardemomme~0.7~Mere blomsteragtig.;allehånde~0.7~Varm og nellikeagtig.
