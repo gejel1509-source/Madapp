@@ -93,7 +93,7 @@ loeft('lammefrikadeller', {
 }); }
 
 /* ---------- Paella ---------- */
-{ const ro = (fond, x, m) => TAG('koed', P(['Kog risene i ro', 'simre', 5, m, `Fordel [paellaris@320g] jævnt, og hæld [${fond}ml], varm, på med [safran@0.25tsk+salt@1tsk]${x}.|Kog 8 minutter kraftigt og ${m - 10} minutter roligt. Rør ikke.`, 'Væden er væk, og det begynder at knitre.', 'Den sprøde bund hedder socarrat og er hele pointen. Den kommer kun, hvis du lader risene være.', 'Lugter det brændt, så tag panden af med det samme. Er risene hårde, så dryp 5 spsk vand på, og læg låg på.']));
+{ const ro = (fond, x, m) => TAG('koed', P(['Kog risene i ro', 'simre', 5, m, `Fordel [paellaris@320g] jævnt, og hæld [${fond}ml], varm, på med [safran@0.25tsk+salt@1tsk]${x}.|Kog 8 minutter kraftigt og ${RUND(m - 10)} minutter roligt. Rør ikke.`, 'Væden er væk, og det begynder at knitre.', 'Den sprøde bund hedder socarrat og er hele pointen. Den kommer kun, hvis du lader risene være.', 'Lugter det brændt, så tag panden af med det samme. Er risene hårde, så dryp 5 spsk vand på, og læg låg på.']));
 const hvil = P(['Lad paellaen hvile', 'hvil', 0, 9, 'Tag panden af varmen, og dæk den med et rent klæde i 8 minutter.', 'Risene er blanke, og dampen er lagt sig.', 'Risene suger det sidste, og bunden slipper panden.', 'Er den våd, så giv den 3 minutter mere på varmen uden klæde.']);
 loeft('paella', {
   t: ['Paella med kylling og bønner', 'Paella valenciana med langsomt sofrito og rosmarin', 'Paella på ristet fond med rejer, citronmayo og ekstra sprød bund'],

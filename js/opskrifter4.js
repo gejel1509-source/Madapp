@@ -300,7 +300,7 @@ window.OPS.push(
 {id:'risalamande',t:'Risalamande med kirsebærsauce',k:'Dessert',c:['dessert','klassiker','gæster'],l:1,p:5,min:200,act:25,tr:['sød','cremet'],pic:'glass|#fffaf0,#fffaf0,#8a1a2a',
  why:'Grøden skal være helt kold, før fløden vendes i. Lun grød smelter skummet.',
  ing:[['grødris',120,'g','!'],['vand',150,'ml'],['mælk',600,'ml'],['vaniljesukker',1,'spsk'],['sukker',50,'g'],['mandler',80,'g'],['fløde',350,'ml'],['salt',0.13,'tsk'],['kirsebær',400,'g'],['majsstivelse',1,'spsk']],
- steps:[['Grød','simre',2,42,'Kog [grødris] i [vand] i 2 minutter, tilsæt [mælk], og lad det simre under låg i 38 minutter.|Rør [vaniljesukker] og halvdelen af [sukker:sukkeret] i.',''],
+ steps:[['Grød','simre',2,42,'Kog [grødris] i [vand] i 2 minutter, tilsæt [mælk], og lad det simre under låg i 40 minutter.|Rør [vaniljesukker] og halvdelen af [sukker:sukkeret] i.',''],
  ['Køl hurtigt','køl',0,135,'Bred grøden ud i et fladt fad, og køl den helt på køl.','Ris skal hurtigt ned i temperatur. Fladt fad, ikke hele gryden.'],
  ['Vend','rør',0,8,'Vend hakkede [mandler+salt] i, og fold blødt pisket [fløde] i ad to gange.',''],
  ['Sauce','gryde',4,7,'Kog [kirsebær] med resten af sukkeret.|Jævn med [majsstivelse] rørt ud i koldt vand, og server lun.','']]},

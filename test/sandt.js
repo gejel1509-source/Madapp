@@ -25,6 +25,8 @@ for (const f of fs.readdirSync(J).filter(x => x.endsWith('.js'))) {
   for (const m of s.matchAll(/'((?:[^'\\\n]|\\.)*)'|`((?:[^`\\]|\\.)*)`/g)) { const t = m[1] ?? m[2]; if (!/ .* /.test(t)) continue;
     for (const q of t.replace(/@[\d.]+(g|ml|spsk|tsk|stk|fed|blade|bundt)/g, '').split(/(?<=[.!?])\s+|\|/)) { antal++; for (const [r, hv, und] of REGLER) if (r.test(q) && !(und && und.test(q))) F.push(f + ' ' + hv + ': ' + q.slice(0, 140)); } }
 }
+/* falsk præcision: lange tider skrives i hele fem minutter (18 er en almindelig tid for ris og pasta) */
+const skaev = t => [...String(t).matchAll(/(?<![\d½\-–,])(\d+) minutter/g)].map(m => +m[1]).filter(n => n >= 16 && n % 5 && n !== 18);
 /* holdbarheden i løftet skal være den samme som under Rester */
 global.window = global;
 for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(J).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5))]) { const k = fs.readFileSync(J + f + '.js', 'utf8'); (0, eval)(k); }
@@ -34,5 +36,6 @@ OPS.filter(r => r.niv).forEach(r => { const alle = r.niv.dele.flatMap(d => d[1].
 if (!/bær/.test(fs.readFileSync(J + 'motor.js', 'utf8').match(/const advarsel.*/)?.[0] || '')) F.push('advarslen om frosne bær mangler i motor.js');
 /* vild fisk under 60 °C skal advare om parasitter, og kogte ris holder et døgn */
 OPS.filter(r => r.niv).forEach(r => { const alle = r.niv.dele.flatMap(d => d[1].flatMap(u => u.t || [])).concat(r.niv.an || []), tekst = alle.map(t => t.slice(4).join(' ')).join(' '); if (/\[(?:[^\]]*\+)?(torsk|rødspætte|makrel)@/.test(tekst) && /\b(4[5-9]|5\d)(-\d\d)? ?°C i midten|til den er (4[5-9]|5\d) ?°C|ved (4[5-9]|5[0-4]) ?°C, og lad/.test(tekst) && !/parasit/.test(r.niv.warn || '')) F.push(r.id + ' vild fisk under 60 °C mangler advarsel om parasitter'); if (/\brå\b/.test(r.niv.warn || '') && /\[(?:[^\]]*\+)?(laks|torsk)@/.test(tekst) && !/frosset/.test(r.niv.warn)) F.push(r.id + ' rå fisk mangler besked om frost'); if (/\[(?:[^\]]*\+)?(ris|sushiris|basmatiris)@/.test(tekst) && /\bris\w*[^.]{0,40}(to|tre|2|3) (dage|døgn)/i.test(r.niv.foer || '')) F.push(r.id + ' kogte ris holder højst et døgn'); });
+OPS.filter(r => r.niv).forEach(r => { r.niv.dele.flatMap(d => d[1].flatMap(u => u.t || [])).concat(r.niv.an || []).forEach(t => { const n = skaev(t.slice(4).join(' ')); if (n.length) F.push(r.id + ' falsk præcis tid ' + n + ' i "' + t[0] + '"'); }); });
 let par = 0; OPS.filter(r => r.niv && r.keep).forEach(r => { const a = laes(r.keep), b = laes(r.niv.foer); if (!a || !b) return; par++; if (a !== b) F.push(r.id + ' holdbarhed: "' + r.keep + '" mod "' + r.niv.foer + '"'); });
 console.log(antal + ' sætninger, ' + par + ' holdbarheder sammenlignet'); console.log(F.length ? 'FEJL ' + F.length + '\n' + F.slice(0, 60).join('\n') : 'Alt i orden'); process.exit(F.length ? 1 : 0);

@@ -2,7 +2,7 @@
 (() => {
 
 /* ---------- Muhammara ---------- */
-const braend = (g, x = '') => GIV('peber', P(['Brænd peberfrugterne sorte', 'ovn', 9, 38, `Halvér [rød peberfrugt@${g}g], og læg dem med skindsiden op. Grill dem øverst i ovnen ved 250 °C i 24 minutter. Lad dem dampe i en lukket skål i 10 minutter, og pil skindet af.${x}`, 'Skindet er sort og løsner sig i store flager.', 'Under det sorte skind er frugten blevet sød og røget. Dampen løsner skindet for dig. Skyl dem ikke, for så ryger smagen med.', 'Sidder skindet fast, så grill dem 5 minutter mere.']));
+const braend = (g, x = '') => GIV('peber', P(['Brænd peberfrugterne sorte', 'ovn', 9, 38, `Halvér [rød peberfrugt@${g}g], og læg dem med skindsiden op. Grill dem øverst i ovnen ved 250 °C i 25 minutter. Lad dem dampe i en lukket skål i 10 minutter, og pil skindet af.${x}`, 'Skindet er sort og løsner sig i store flager.', 'Under det sorte skind er frugten blevet sød og røget. Dampen løsner skindet for dig. Skyl dem ikke, for så ryger smagen med.', 'Sidder skindet fast, så grill dem 5 minutter mere.']));
 loeft('muhammara', {
   t: ['Muhammara med ristet peberfrugt og valnød', 'Grov muhammara med granatæble og mynte', 'Glat peberfrugtcreme med karamelliserede valnødder'],
   s: ['Sød, røget og let stærk', 'Mere bid og små, syrlige kerner', 'Fløjlsblød med salte, sprøde nødder'],
@@ -103,7 +103,7 @@ loeft('paereblaa', {
   st: [['For sød', 'Citron og et nip salt.'], ['Tør', 'Saften fra fadet over.'], ['Flad', 'Flagesalt og peber.']],
   dele: [
   ['Pærer', [
-    { h: 'Halve pærer bagt med honning', t: [P(['Bag pærerne', 'ovn', 7, 22, 'Halvér [pære@300g], og skrab kernehuset ud med en teske. Læg dem i et fad med [smør@10g+honning@1spsk+timian@2g+salt@0.13tsk], og bag dem ved 200 °C i 17 minutter.', 'En kniv glider i med lidt modstand.', 'Smør og honning bliver til sauce i fadet. Øs den over pærerne en gang undervejs.', 'Er de hårde, så giv dem 5 minutter mere under folie.'])] },
+    { h: 'Halve pærer bagt med honning', t: [P(['Bag pærerne', 'ovn', 7, 22, 'Halvér [pære@300g], og skrab kernehuset ud med en teske. Læg dem i et fad med [smør@10g+honning@1spsk+timian@2g+salt@0.13tsk], og bag dem ved 200 °C i 15 minutter.', 'En kniv glider i med lidt modstand.', 'Smør og honning bliver til sauce i fadet. Øs den over pærerne en gang undervejs.', 'Er de hårde, så giv dem 5 minutter mere under folie.'])] },
     { h: 'Både stegt i smør med timian', t: [['Steg pærerne i smør', 'pande', 6, 10, 'Skær [pære@300g] i tykke både. Steg dem i [smør@20g] i 3 minutter på hver side. Rør [honning@1spsk+timian@2g+salt@0.13tsk+citron@0.25stk:citronsaft] i til sidst.', 'Snitfladen er brun, og panden er blank.', 'Høj varme og kort tid giver farve og bid. Citronen holder det fra at blive slik.', 'Bliver honningen mørk, så tag panden af og rør 1 spsk vand i.']] },
     { h: 'Glaseret i æblejuice og eddike', t: [['Glasér pærerne', 'pande', 6, 17, 'Steg [pære@300g], halveret og uden kernehus, i [smør@15g] med snitfladen ned i 4 minutter. Kom [æblejuice@150ml+æblecidereddike@1tsk+timian@2g+salt@0.13tsk] ved, og kog i 9 minutter, til det er sirup. Øs hele tiden.', 'Pærerne er blanke, og siruppen dækker bagsiden af skeen.', 'Væsken gør pæren mør og bliver til glasur, når vandet er væk. Én pande gør begge dele.', 'Er glasuren for tyk, så rør 1 spsk vand i.']] }]],
   ['Ost og nødder', [
@@ -123,7 +123,7 @@ loeft('paereblaa', {
 
 /* ---------- Pebernødder ---------- */
 const trilPN = (x = '') => TAG('dej', ['Tril små kugler', 'dej', 0, 22, `Skær stængerne i stykker på størrelse med en hasselnød, tril dem runde, og læg dem på to plader med bagepapir.${x}`, 'De er lige store og ligger med en fingerbredde imellem.', 'Lige store kugler er færdige på samme tid. Kold dej holder formen.', 'Bliver dejen blød, så stil den på køl i 10 minutter.']);
-const bagPN = (g, m) => TAG('plade', P(['Bag dem, og køl dem', 'ovn', 6, m + 17, `Bag pladerne én ad gangen ved ${g} °C i ${m} minutter i alt. Køl dem på en rist.`, 'De er gyldne i bunden og stadig lidt bløde, når du trykker.', 'De bliver først sprøde, når de er kolde. Venter du på det i ovnen, bliver de for hårde.', 'Er de bløde som kolde, så giv dem 3 minutter mere i ovnen.']));
+const bagPN = (g, m) => TAG('plade', P(['Bag dem, og køl dem', 'ovn', 6, m + 17, `Bag pladerne én ad gangen ved ${g} °C i ${RUND(m)} minutter i alt. Køl dem på en rist.`, 'De er gyldne i bunden og stadig lidt bløde, når du trykker.', 'De bliver først sprøde, når de er kolde. Venter du på det i ovnen, bliver de for hårde.', 'Er de bløde som kolde, så giv dem 3 minutter mere i ovnen.']));
 loeft('pebernoedder', {
   t: ['Sprøde pebernødder', 'Pebernødder med brunet smør og appelsinskal', 'Pebernødder på rug, dyppet i mørk chokolade'],
   s: ['Smørrige med et strejf af peber', 'Karamel, appelsin og varme krydderier', 'Mørke, sprøde og let bitre'],

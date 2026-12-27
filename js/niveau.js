@@ -15,6 +15,8 @@ const SKE = { ml: 1, tsk: 5, spsk: 15 };
 const NAVNE = window.NIVEAU = ['God', 'Bedre', 'Restaurant'];
 const med = (s, o) => Object.assign(s.slice(), { foer: s.foer, pas: s.pas, giv: s.giv, tag: s.tag, straks: s.straks }, o);
 window.F = (s) => med(s, { foer: true });
+/* lange tider i teksten i hele fem minutter: ingen måler 138 minutter */
+window.RUND = (n) => (typeof n !== 'number' || n < 16 || n === 18 ? n : Math.round(n / 5) * 5);
 window.P = (s) => med(s, { pas: true });
 window.STRAKS = (s) => med(s, { straks: true });
 window.GIV = (n, s) => med(s, { giv: n });
