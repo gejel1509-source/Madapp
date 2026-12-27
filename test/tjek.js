@@ -42,7 +42,7 @@ for (const r of OPS.flatMap(r => r.niv ? [0, 1, 2].map(n => Object.assign(UDGAVE
       r.ing.forEach(([id2]) => { if (id2 !== id && r.ing.length > 3) lydefri(r, MOTOR.byg(r, { tid, del: [id, id2] }), 'uden ' + id + '+' + id2); });
     }); });
   /* alkohol: altid en fri udgave, og kun i retter der simrer længe */
-  if (MOTOR.byg(r).alkohol) { const b = MOTOR.byg(r, { byt: MOTOR.udenAlkohol(r) }); if (b.alkohol) E(r, 'alkohol kan ikke fjernes'); if (r.min < 120 && !r.steps.some(s => s[1] === 'simre' && s[3] >= 100)) E(r, 'alkohol i kort ret'); }
+  if (MOTOR.byg(r).alkohol) { const b = MOTOR.byg(r, { byt: MOTOR.udenAlkohol(r) }); if (b.alkohol) E(r, 'alkohol kan ikke fjernes'); if (r.min < 120 && !r.steps.some(s => (s[1] === 'simre' || s[1] === 'ovn') && s[3] >= 100)) E(r, 'alkohol i kort ret'); }
   /* varer nævnt i ren tekst uden klammer */
   alle.forEach(s => { const ren = s[4].replace(/\[[^\]]*\]/g, '').toLowerCase(); har.forEach(id => { const o = ingOf(id).n.split(/[ ,(]/)[0].toLowerCase(); if (o.length > 4 && !['frisk', 'stødt', 'mørk', 'grønne', 'sorte', 'hvide', 'store', 'røget', 'tørret', 'hakket', 'hakkede', 'neutral', 'tørrede', 'stærk,', 'lagret', 'sprød', 'små', 'syltede', 'kogt', 'røde'].includes(o) && ren.includes(o)) obs.push(r.id + ': "' + o + '" i ren tekst: ' + s[0]); }); });
 }

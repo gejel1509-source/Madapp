@@ -18,7 +18,7 @@ Der er ingen byggeproces. Åbn `index.html` gennem en lokal server, fx `npx serv
 |---|---|
 | `js/ingredienser*.js`, `js/saeson.js` | Råvarer, erstatninger og sæson |
 | `js/opskrifter*.js` | Opskrifterne |
-| `js/niveau.js`, `js/loeft*.js` | De tre niveauer: God, Bedre og Restaurant, del for del |
+| `js/niveau.js`, `js/byggesten.js`, `js/loeft*.js` | De tre niveauer: God, Bedre og Restaurant, del for del. Byggesten er trin, som flere retter deler (ris, pasta, mos, krummer) |
 | `js/tallerken.js` | Tallerkenskitserne, der viser rækkefølgen |
 | `js/fagord.js` | Fagord, der kan trykkes på |
 | `js/smag.js` | Én linje om smagen til hver ret |

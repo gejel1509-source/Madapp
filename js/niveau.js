@@ -30,6 +30,8 @@ const plus = (id, a, b) => { if (!a) return b; if (a[1] === b[1]) return [a[0] +
   if (t && (a[1] === 'g' || b[1] === 'g')) { const g = (v) => v[1] === 'g' ? v[0] : SKE[v[1]] ? v[0] * SKE[v[1]] * t / 100 : NaN; return [g(a) + g(b), 'g']; }
   return [NaN, a[1]]; };
 const delAf = (d, n) => { let x = d[1][n]; while (typeof x === 'number') x = d[1][x]; return x; };
+/* et trin kan bruge flere ting: TAG('fedt creme', …) */
+const bruger = (tag, g) => !!tag && tag.split(' ').includes(g);
 /* Plan baglæns fra anretningen. Ting, der passer sig selv, må overlappe. Hænderne kan kun én ting ad gangen. */
 const planlaeg = (dele, an, igaar = false) => {
   const ovn = [], grader = (s) => s[1] === 'ovn' ? +(s[4].match(/(\d{2,3}) °C/) || [0, 0])[1] : 0;
@@ -38,12 +40,12 @@ const planlaeg = (dele, an, igaar = false) => {
   spor.forEach(x => x.n = x.t.length);
   while (spor.some(x => x.n)) {
     /* et trin, der giver noget til en anden del, må vente, til det, der bruger det, er lagt ind */
-    const mangler = (y) => { for (let k = y.n - 1; k >= 0 && (k === y.n - 1 || y.t[k].straks); k--) { const g = y.t[k].giv; if (g && spor.some(z => z !== y && z.t.slice(0, z.n).some(q => q.tag === g))) return true; } return false; };
+    const mangler = (y) => { for (let k = y.n - 1; k >= 0 && (k === y.n - 1 || y.t[k].straks); k--) { const g = y.t[k].giv; if (g && spor.some(z => z !== y && z.t.slice(0, z.n).some(q => bruger(q.tag, g)))) return true; } return false; };
     const kand = spor.filter(y => y.n), fri = kand.filter(y => !mangler(y));
     const x = (fri.length ? fri : kand).sort((a, b) => a.frist - b.frist || a.i - b.i)[0], kaede = [x.t[--x.n]]; while (x.n && x.t[x.n - 1].straks) kaede.push(x.t[--x.n]);
     /* hele kæden skubbes sammen, til hænder, ovn og afhængigheder passer for hvert led. Ovnen har kun én temperatur ad gangen */
     let slut = x.frist, flyt = true; while (flyt) { flyt = false; let a0 = slut; for (const s of kaede) { let m = a0; const b0 = a0 + s[3], g = grader(s);
-      if (s.giv) ud.forEach(u => { if (u.s.tag === s.giv && u.del !== x.i) m = Math.max(m, u.fra); });
+      if (s.giv) ud.forEach(u => { if (bruger(u.s.tag, s.giv) && u.del !== x.i) m = Math.max(m, u.fra); });
       if (!passer(s)) for (const [a, b] of optaget) if (a0 < b && b0 > a) m = Math.max(m, b);
       if (g) for (const [a, b, h] of ovn) if (h !== g && a0 < b && b0 > a) m = Math.max(m, b);
       if (m > a0) { slut += m - a0; flyt = true; break; } a0 = b0; } }
@@ -70,6 +72,6 @@ const byg = (r, nv) => {
 };
 /* retten på et valgt niveau, som en helt almindelig opskrift */
 window.UDGAVE = (r, v = {}) => { if (!r || !r.niv || r.valgt) return r; const d = niveauer(r, v), n = v.niv === undefined || v.niv === null ? 1 : +v.niv, k = n + ':' + d.join(''); r._u = r._u || {}; return r._u[k] = r._u[k] || byg(r, { n, dele: d }); };
-window.loeft = (id, o) => { const r = OPS.find(x => x.id === id); if (!r) throw new Error('loeft: ukendt ret ' + id); o.hoved = o.hoved || r.ing.filter(x => x[3] === '!').map(x => x[0]); r.niv = o; const g = UDGAVE(r, { niv: 0 }); Object.assign(r, { t: o.t[0], ing: g.ing, steps: g.steps, min: g.min, act: g.act }); delete r.fast; delete r.slow; if (o.sub) r.sub = { ...r.sub, ...o.sub }; };
+window.loeft = (id, o) => { const r = OPS.find(x => x.id === id); if (!r) throw new Error('loeft: ukendt ret ' + id); o.hoved = o.hoved || r.ing.filter(x => x[3] === '!').map(x => x[0]); r.niv = o; const g = UDGAVE(r, { niv: 0 }); Object.assign(r, { t: o.t[0], ing: g.ing, steps: g.steps, min: g.min, act: g.act }); delete r.fast; delete r.slow; if (o.c) r.c = o.c; if (o.sub) r.sub = { ...r.sub, ...o.sub }; };
 window.NIVPLAN = { varerI, passer, delAf };
 })();

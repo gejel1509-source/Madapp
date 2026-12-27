@@ -58,7 +58,7 @@ paellaris|paellaris (bomba)|kolonial|fylde||paellaris|risottoris~1~Rør ikke, s�
 kogt skinke|kogt skinke|kød|salt protein||skinke|kalkunpålæg~1~Mildere.;champignon~1.2~Steg dem tørre først.;bacon~0.6~Meget mere salt.
 hakket lammekød|hakket lammekød|kød|protein umami fedt||hakket lam|hakket oksekød~1~Mildere.;hakket svinekød~1~Mildere og federe.;grønne linser~0.5~Tørre, og kog dem først.
 dashi|dashi|kolonial|umami||dashi|kyllingefond~1~Rundere. Uden røget fiskesmag.;svampebouillon~1~Vegetarisk og dyb.;grøntsagsfond~1~Tilsæt lidt ekstra soja.
-szechuanpeber|szechuanpeber|krydderi|stærk aroma|||peber~0.8~Uden den prikkende følelse.;korianderfrø~1~Mere citrus.;citronpeber~0.8~Frisk, uden prikken.
+szechuanpeber|szechuanpeber|krydderi|stærk aroma|||peber~0.8~Uden den prikkende følelse.;korianderfrø~1~Mere citrus.;citronpeber~0.8~Frisk, uden prikken.;chiliflager~0.5~Varme i stedet for prikken.
 udonnudler|udonnudler|kolonial|fylde||udon|nudler~0.6~Tyndere. Vægten er tørre nudler.;spaghetti~0.5~Kog den helt mør.;risnudler~0.5~Glutenfri.
 stjerneanis|stjerneanis|krydderi|aroma|||fennikelfrø~0.7~Samme anis, mildere.~tsk;allehånde~0.3~Mere nellike.~tsk;kanelstang~0.5~Kun varmen.
 kanelstang|kanelstang|krydderi|aroma sødme|||kanel~0.5~Mindre klar væske.~tsk;stjerneanis~1~Mere lakrids.;allehånde~0.5~Mere krydret.~tsk
