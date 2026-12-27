@@ -42,7 +42,7 @@ loeft('tunsalat', {
   faar: ['Smager af tun og ikke af mayonnaise.', 'Mere mæthed og et blødt æg øverst.', 'En dåse tun, som ingen vil tro er en dåse tun.'],
   oever: ['At skære fint og smage til med syre.', 'At koge et æg på minuttet.', 'At piske en rillette og sylte hurtigt.'],
   koster: ['En skål og en kniv.', 'En gryde og en pande.', 'Tre små ting i stedet for én.'],
-  foer: 'Holder sig tre dage på køl. Hold brødet for sig.',
+  foer: 'Holder sig to dage på køl. Hold brødet for sig.',
   warn: 'Et æg med blød blomme frarådes gravide, små børn, ældre og svækkede. Kog deres i 9 minutter.',
   st: [['Tør', 'En skefuld god olivenolie.'], ['Flad', 'Citron og kapers før salt.'], ['For salt', 'Mere selleri eller bønner.']],
   dele: [

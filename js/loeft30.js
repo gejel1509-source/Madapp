@@ -11,7 +11,7 @@ loeft('shakshuka', {
   faar: ['Morgenmad, der også er aftensmad.', 'Røg fra peberfrugten og noget koldt på toppen.', 'Tre saucer i én pande, som på en café i Tel Aviv.'],
   oever: ['At koge en sauce tyk nok til at bære et æg.', 'At brænde og flå peberfrugt.', 'At dræne yoghurt og blende en frisk chilisauce.'],
   koster: ['En pande med låg.', 'Ovnen mere.', 'Yoghurten drypper af natten over.'],
-  foer: 'Saucen holder sig fire dage på køl. Kom æggene i, når du skal spise.',
+  foer: 'Saucen holder sig tre dage på køl. Kom æggene i, når du skal spise.',
   warn: 'Et æg med blød blomme frarådes gravide, små børn, ældre og svækkede. Giv deres 4 minutter mere under låg.',
   st: [['For sur', 'En knivspids sukker.'], ['Flad', 'Salt og et stænk citron.'], ['Tynd', 'Kog saucen videre, før æggene kommer i.']],
   dele: [

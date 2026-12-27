@@ -9,7 +9,7 @@ loeft('muhammara', {
   faar: ['En dip fra Syrien, der smager af mere, end der er i.', 'Samme dip, men med liv i overfladen.', 'En forret af peberfrugter.'],
   oever: ['At brænde og pille peberfrugt.', 'At blende groft og bygge bid.', 'At koge saft ind og karamellisere nødder.'],
   koster: ['Ovnen og en stavblender.', 'En morter og en håndfuld friske ting.', 'En lille gryde og en pande mere.'],
-  foer: 'Bedst dagen efter. Holder sig fire dage på køl.',
+  foer: 'Bedst dagen efter. Holder sig tre dage på køl.',
   st: [['Flad', 'Salt og et par dråber balsamico.'], ['For løs', 'En skefuld rasp mere.'], ['For sød', 'Citron og chili.']],
   dele: [
   ['Peberfrugt', [

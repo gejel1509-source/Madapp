@@ -192,7 +192,7 @@ window.OPS.push(
  ['Server','anret',0,2,'Læg salaten på [rugbrød].','']]},
 {id:'burritobowl',t:'Burritobowl med bønner og limeris',k:'Mexicansk',c:['madpakke','hverdag','grøn'],l:1,p:3,min:35,act:25,tr:['stærk','syrlig','umami'],pic:'bowl:#fffaf0|ris,kikærter:#3d2420,majs,avocado',
  why:'Hver del krydres for sig. En skål med fem ens smage er kedelig, og fem forskellige er et måltid.',
- pack:'Skær avocado samme dag, og dryp den med lime. Køl risene hurtigt. Holder 2 dage på køl.',
+ pack:'Skær avocado samme dag, og dryp den med lime. Køl risene hurtigt. Holder til dagen efter på køl.',
  ing:[['ris',200,'g'],['lime',1.5,'stk'],['koriander',12,'g'],['sorte bønner',480,'g','!'],['løg',100,'g'],['hvidløg',2,'fed'],['spidskommen',1.5,'tsk'],['røget paprika',1,'tsk'],['rapsolie',2,'spsk'],['majs',150,'g'],['tomat',150,'g'],['avocado',1,'stk'],['salt',1.25,'tsk']],
  steps:[['Limeris','kog',4,22,'Kog [ris] under låg i 12 minutter, og lad dem hvile i 10.|Vend dem med halvdelen af [lime:limen] og [koriander].',''],
  ['Krydrede bønner','pande',5,10,'Svits [løg+hvidløg] i det meste af [rapsolie:olien].|Rist [spidskommen+røget paprika] i 30 sekunder.|Tilsæt [sorte bønner] med lidt af lagen og det meste af [salt:saltet], og kog dem cremede.',''],

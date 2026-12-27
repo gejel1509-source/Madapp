@@ -129,7 +129,7 @@ loeft('jordbaertaerte', {
 loeft('aeblecrumble', {
   t: ['Æblecrumble med kardemomme', 'Æblecrumble med karamelæbler og brunet smør', 'Karamelbagt æble med havreknas og kold vaniljecreme'],
   s: ['Varmt, syrligt æble og smørsprød havre', 'Æblerne er stegt i karamel, og låget smager af nødder', 'Et halvt æble, brunt som læder og blødt som smør'],
-  faar: ['Den hurtigste gode dessert, der findes.', 'Smag af tarte tatin med mindre arbejde.', 'Æblet er blevet hovedpersonen.'],
+  faar: ['En god dessert, der er hurtig at lave.', 'Smag af tarte tatin med mindre arbejde.', 'Æblet er blevet hovedpersonen.'],
   oever: ['At stege æbler møre først.', 'At lave karamel af frugtens egen saft.', 'At bage et æble i lang tid og dryppe det.'],
   koster: ['En pande og et fad.', 'En mørkere karamel.', 'Lang tid i ovnen, men uden arbejde.'],
   foer: 'Rå crumble kan ligge i fryseren i tre måneder og bages direkte.',

@@ -113,7 +113,7 @@ loeft('tagine', {
   faar: ['En gryde fuld af varme uden en eneste chili.', 'Friskmalede krydderier og en couscous som i Fez.', 'Gryderetten, der er blevet til en tallerken.'],
   oever: ['At balancere sødt, surt og krydret.', 'At riste hele krydderier og dampe couscous.', 'At glasere grøntsager og bruge citron som krydderi.'],
   koster: ['En gryde og en skål.', 'En pande mere.', 'Citronen saltes dagen før, og couscousen dampes flere gange.'],
-  foer: 'Bedre dagen efter. Fire dage på køl og tre måneder i fryseren.',
+  foer: 'Bedre dagen efter. Tre dage på køl og tre måneder i fryseren.',
   st: [['For sød', 'Citron, både saft og skal.'], ['Flad', 'Salt og et drys ristet spidskommen.'], ['Tung', 'Yoghurt og koriander.']],
   dele: [
   ['Tagine', [

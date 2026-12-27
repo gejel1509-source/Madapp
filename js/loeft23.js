@@ -78,7 +78,7 @@ loeft('roedspaetteasparges', {
   oever: ['At bage tynd fisk uden at tørre den ud.', 'At stege en fladfisk i smør.', 'At rulle og dampe fisk og lave beurre blanc.'],
   koster: ['Et fad.', 'To pander.', 'Præcision. Alt skal være klart på samme tid.'],
   foer: 'Urtesmørret kan ligge i fryseren i tre måneder.',
-  warn: 'Fisk er helt gennemstegt ved 63 °C. Restauranter stopper ved 50-52 °C. Vælg 63 °C til gravide, små børn, ældre og svækkede.',
+  warn: 'Restauranter stopper ved 50-52 °C, og så er fisken ikke gennemstegt. Vild rødspætte kan have parasitter. Brug derfor fisk, der har været frosset i et døgn ved -20 °C eller fire døgn ved -18 °C, eller steg den til 63 °C. Vælg altid 63 °C til gravide, små børn, ældre og svækkede.',
   st: [['Flad', 'Flagesalt på fisken.'], ['Fed', 'Citron.'], ['Tør', 'Mere sauce. Tynd fisk tilgiver ingen.']],
   dele: [
   ['Fisk', [

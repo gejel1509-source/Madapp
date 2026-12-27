@@ -47,7 +47,7 @@ window.OPS.push(
 {id:'cacio',t:'Cacio e pepe',k:'Italiensk',c:['hverdag','billig','grøn'],l:3,p:2,min:15,act:15,tr:['cremet','salt'],pic:'plate|pasta:#f0dc94,ost',
  why:'Tre ingredienser og ingen steder at gemme sig. Osten røres til creme med lunkent vand først, så den ikke klumper.',
  ing:[['spaghetti',200,'g','!'],['pecorino',100,'g','!'],['peber',2,'tsk'],['salt',1,'tsk']],
- steps:[['Rist peber','pande',5,2,'Knus [peber] groft, og rist det på en tør pande, til det dufter.',''],
+ steps:[['Rist peber','pande',5,2,'Knus [peber] groft, og rist den på en tør pande, til det dufter.',''],
  ['Kog i lidt vand','kog',8,9,'Kog [spaghetti] i 1 liter vand med [salt], 2 minutter mindre end pakken siger.','Du vil have mælkehvidt vand.'],
  ['Ostecreme','rør',0,2,'Rør fintrevet [pecorino] med 4-5 spsk lunkent pastavand til en tyk creme.','Vandet må højst være 60 °C. Kogende vand laver tråde og klumper.'],
  ['Saml','rør',1,2,'Kog pastaen færdig på peberpanden med 1 dl pastavand.|Tag panden af varmen, vent 1 minut, og rør cremen i.','Klumper det alligevel, så blend saucen med en skefuld vand.']]},
@@ -336,7 +336,7 @@ window.OPS.push(
  ['Køl','køl',0,240,'Køl i mindst 4 timer.',''],
  ['Brænd','ovn',9,3,'Drys et tyndt, jævnt lag af resten af sukkeret på, og brænd med gasbrænder.|Vent 2 minutter.','To tynde lag er bedre end ét tykt. Ovngrill kan bruges, men stil formene på is.']]},
 /* ---------- Grundopskrifter ---------- */
-{id:'remoulade',t:'Hjemmerørt remoulade',k:'Grund',c:['grund','dressing','tilbehør'],l:1,p:6,min:15,act:15,tr:['syrlig','cremet'],pic:'jar|#ead35a',why:'Grønt i små tern, som stadig knaser, gør den til noget helt andet end den på flaske.',keep:'4 dage på køl',use:'Fiskefrikadeller, roastbeef, hotdog, stegt fisk',
+{id:'remoulade',t:'Hjemmerørt remoulade',k:'Grund',c:['grund','dressing','tilbehør'],l:1,p:6,min:15,act:15,tr:['syrlig','cremet'],pic:'jar|#ead35a',why:'Grønt i små tern, som stadig knaser, gør den til noget helt andet end den på flaske.',keep:'3 dage på køl',use:'Fiskefrikadeller, roastbeef, hotdog, stegt fisk',
  ing:[['mayonnaise',100,'g','!'],['cremefraiche',75,'g'],['gulerod',40,'g'],['blomkål',50,'g'],['cornichoner',50,'g'],['kapers',1,'spsk'],['karry',1,'tsk'],['sennep',1,'tsk'],['sukker',1,'tsk'],['hvidvinseddike',2,'tsk'],['salt',0.25,'tsk']],
  steps:[['Småt grønt','skær',0,8,'Skær [gulerod+blomkål+cornichoner+kapers] i meget små, ens tern.','Godt sted at øve brunoise.'],['Rør','rør',0,5,'Rist [karry] i 20 sekunder på en tør pande.|Rør alt sammen med [mayonnaise+cremefraiche+sennep+sukker+hvidvinseddike+salt].','Bedst efter en time på køl.']]},
 {id:'hollandaise',t:'Hollandaise',k:'Grund',c:['grund','sauce'],l:4,p:4,min:15,act:15,tr:['cremet','syrlig','fed'],pic:'jar|#f5d95a',why:'Blommerne piskes tykke med vand først. Så er der plads til smørret, og saucen bliver luftig.',keep:'Serveres med det samme',use:'Asparges, pocherede æg, fisk, bøf (med estragon som bearnaise)',

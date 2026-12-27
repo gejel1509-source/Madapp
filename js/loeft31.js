@@ -136,7 +136,7 @@ loeft('chia', {
   faar: ['En morgenmad, der er færdig aftenen før.', 'Mango på to måder og en skarpere top.', 'Smager som en dessert fra Bangkok og kan spises klokken syv.'],
   oever: ['At røre på det rigtige tidspunkt.', 'At blende og sigte en puré.', 'At arbejde med husblas og lag.'],
   koster: ['En skål og et piskeris.', 'En blender og en pande.', 'To ting mere om aftenen.'],
-  foer: 'Holder sig fire dage på køl.',
+  foer: 'Holder sig tre dage på køl.',
   st: [['Flad', 'Lime og et nip salt.'], ['Klumpet', 'Den blev ikke rørt anden gang.'], ['For fast', 'En skefuld mælk.']],
   dele: [
   ['Chia', [

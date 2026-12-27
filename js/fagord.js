@@ -1,6 +1,6 @@
 /* Fagord: [ordet, former i teksten (adskilt af |), forklaring]. Man kan trykke på dem overalt i opskrifterne */
 window.FAGORD = [
-['Afglasering', 'afglaser|afglasere|afglasering|afglaseringen|kog panden af|kog gryden af', 'Du hælder lidt væske i den varme pande, når kødet er taget op, og skraber det brune i bunden løst. Det brune er sukker og protein, der har fået farve. Det er ren smag, og i vasken er den tabt. Er bunden sort i stedet for brun, så skyl den ud. Sort smager bittert.'],
+['Deglacering', 'deglacér|deglacere|deglaceret|deglacering|deglaceringen|deglasere|deglasering|kog panden af|kog gryden af', 'Du hælder lidt væske i den varme pande, når kødet er taget op, og skraber det brune i bunden løst. Det brune er sukker og protein, der har fået farve. Det er ren smag, og i vasken er den tabt. Er bunden sort i stedet for brun, så skyl den ud. Sort smager bittert.'],
 ['Anretning', 'anretning', 'At lægge maden på tallerkenen i en bestemt rækkefølge. Det bløde først, så det tunge, så sauce, og det sprøde til allersidst. Så forbliver det sprøde sprødt.'],
 ['Beurre monté', 'beurre monté', 'Smør pisket ud i en lille smule varmt vand, så det bliver til en tyk, blank sauce i stedet for at skille. Det holder sammen mellem ca. 50 og 85 °C.'],
 ['Beurre noisette', 'beurre noisette|brunet smør|brun smørret|brunede smør|brunt smør', 'Smør, der er smeltet og kogt, til vandet er væk, og mælkestoffet på bunden er ristet nøddebrunt. Det går fra perfekt til brændt på cirka 20 sekunder, så hæld det op i en kold skål, så snart det dufter af nødder.'],
@@ -8,7 +8,6 @@ window.FAGORD = [
 ['Braisering', 'braiser|braisér|braisere|braisering|braiseret|braiserede|braiseringen', 'Langsom tilberedning i lidt væske under låg, efter at kødet er brunet. Sejt bindevæv bliver langsomt til gelatine ved 80-95 °C. Derfor smager billige udskæringer bedst på den måde.'],
 ['Bruning', 'bruning|bruningen|brun hårdt|maillard|stegeskorpe|stegeskorpen', 'Når en tør overflade bliver over ca. 140 °C, dannes hundredvis af nye smage og en brun farve. Vand holder temperaturen nede på 100 °C. Derfor bruner vådt kød aldrig, det koger.'],
 ['Confitering', 'confitér|confitere|confitering|confiteret|confiterede', 'Langsom tilberedning i fedt ved lav varme, typisk 80-100 °C. Maden bliver blød og rund i smagen uden at få farve.'],
-['Deglasering', 'deglaser|deglasere', 'Det samme som afglasering: væske i en varm pande for at få det brune i bunden med.'],
 ['Emulsion', 'emulsion|emulsionen|emulgere|emulgerer|emulgér', 'Fedt og vand, der er pisket så fint sammen, at de bliver til én cremet sauce. Sennep, æggeblomme og smør hjælper dem med at holde sammen. For meget varme eller for meget fedt på én gang skiller dem ad.'],
 ['Gastrique', 'gastrique|gastriquen', 'Sukker kogt til karamel og slukket med eddike. Det er bunden i mange klassiske saucer til and og vildt. Sødt og surt i samme skefuld gør fed mad lettere.'],
 ['Glace', 'glace', 'Fond, der er kogt så langt ind, at den er tyk som sirup og bliver til gelé på køl. En teskefuld løfter en hel sauce.'],
@@ -20,18 +19,18 @@ window.FAGORD = [
 ['Lage', 'saltlage|lagen|lage', 'Vand med salt og nogle gange sukker. 5 % salt er 50 g pr. liter. Saltet trænger ind og får kødet eller fisken til at holde bedre på saften.'],
 ['Mise en place', 'mise en place', 'Alt er vejet, skåret og stillet frem, før der er varme på panden. Det er forskellen på ro og panik.'],
 ['Montering', 'montér|monter|montere|montering|monteret|monteringen', 'At piske iskoldt smør i en varm sauce uden for varmen. Smørret deler sig i bittesmå dråber, som gør saucen tyk og blank. Koger den bagefter, skiller den.'],
-['Napper', 'nappe|nappér|napperer', 'En sauce napperer, når den dækker bagsiden af en ske, og en streg trukket med fingeren bliver stående.'],
+['Nappering', 'nappe|nappere|nappér|napperer', 'En sauce napperer, når den dækker bagsiden af en ske, og en streg trukket med fingeren bliver stående.'],
 ['Panering', 'panér|panere|panering|paneret|panerede', 'Mel, så æg, så rasp. Melet tørrer overfladen, ægget klæber, og raspen bliver sprød. Hånden, der er i ægget, må ikke komme i raspen.'],
 ['Pochering', 'pochér|pochere|pochering|pocheret|pocherede', 'Skånsom tilberedning i væske, der er varm, men ikke bobler, omkring 70-80 °C. Fisk og æg bliver saftige i stedet for tørre.'],
-['Pincering', 'pincér|pincere|pincering', 'At riste tomatpuré i fedt, til den bliver mørkerød og dufter sødt. Den rå, metalliske smag forsvinder.'],
+['Pincer', 'pincer|pincere|pincé', 'Fransk køkkenudtryk for at riste tomatpuré i fedt, til den bliver mørkerød og dufter sødt. Den rå, metalliske smag forsvinder.'],
 ['Quenelle', 'quenelle|quenellen', 'En oval klat formet mellem to skeer, der er dyppet i varmt vand.'],
 ['Reduktion', 'reducér|reducer|reducere|reduktion|reduktionen|reduceret|kog ind|koge ind|kogt ind|kog den ind|kog det ind', 'At koge væske ind uden låg. Vandet damper væk, og smagen bliver tilbage. Salt først til sidst, for saltet bliver også stærkere.'],
-['Rouladesnit', 'chiffonade', 'Blade rullet sammen og skåret i helt tynde strimler.'],
+['Chiffonade', 'chiffonade', 'Blade rullet sammen og skåret i helt tynde strimler.'],
 ['Soffritto', 'soffritto|soffrittoen', 'Løg, gulerod og bladselleri i helt fine tern, svitset langsomt i fedt. Bunden under næsten al italiensk simremad. I Frankrig hedder den mirepoix.'],
 ['Smagsbalance', 'smagsbalance|smagsbalancen', 'Salt, syre, sødme, fedt og bitterhed, der holder hinanden i skak. Smager noget fladt, mangler det oftest salt. Smager det tungt, mangler det syre.'],
 ['Sous vide', 'sous vide|sous vide-stav|sous vide-staven', 'Maden ligger i en tætlukket pose i vand med helt fast temperatur. Den kan ikke blive varmere end vandet, så kødet er ens rosa fra kant til kant. Til sidst brunes det kort og hårdt.'],
 ['Svitsning', 'svits|svitse|svitset|svitsede|svitsning', 'At stege småt skåret grønt i fedt, til det er blødt og blankt, uden at det bliver brunt.'],
-['Tempering', 'temperér|temperere|tempereret|tempering', 'At vænne noget koldt til varme lidt ad gangen, så det ikke skiller. Fx varm væske rørt i æg med en skefuld ad gangen. Om kød betyder det at tage det ud af køleskabet i god tid.'],
+['Temperering', 'temperér|temperere|tempereret|temperering', 'At vænne noget koldt til varme lidt ad gangen, så det ikke skiller. Fx varm væske rørt i æg med en skefuld ad gangen. Om kød betyder det at tage det ud af køleskabet i god tid.'],
 ['Umami', 'umami', 'Den femte smag. Dyb og fyldig, som i soja, parmesan, tomat, kogt fond og brunet kød.'],
 ['Vandbad', 'vandbad|vandbadet', 'En skål over en gryde med vand, der lige netop damper. Bunden må ikke røre vandet. Så varmes indholdet langsomt og jævnt uden at brænde på.']
 ];

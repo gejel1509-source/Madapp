@@ -7,7 +7,7 @@ loeft('moerbradgryde', {
   t: ['Mørbradgryde med bacon og paprika', 'Mørbradgryde med røget paprika, æble og timian', 'Hel mørbrad, rosastegt, med paprikasauce og smørstegte løg'],
   s: ['Cremet paprika med salt bacon', 'Røg og sødme, rundet af æble', 'Saftigt kød i tykke skiver og en sauce som fløjl'],
   faar: ['Mørt kød i cremet sauce, der ikke har fået lov at blive tørt.', 'Mere dybde af røget paprika og et æble, der holder fedtet i skak.', 'Kødet får sin egen tid i ovnen, og saucen bliver kogt ind og blendet blank.'],
-  oever: ['At brune og tage kødet op i tide.', 'Afglasering, og at bygge en sauce i lag.', 'Præcis kernetemperatur, hvile og reduktion.'],
+  oever: ['At brune og tage kødet op i tide.', 'Deglacering, og at bygge en sauce i lag.', 'Præcis kernetemperatur, hvile og reduktion.'],
   koster: ['Én stor pande og en gryde til ris.', 'Lidt mere at skære.', 'Mørbraden saltes dagen før, og sauce og kød får hver sin gryde.'],
   foer: 'Saucen kan laves dagen før. Varm den op, og kom først kødet i til allersidst, ellers bliver det tørt.',
   st: [['Flad', '½ tsk sennep mere, og så salt.'], ['Tung', 'Citron, et par dråber ad gangen.'], ['For sød', 'Mere peber og lidt eddike.']],

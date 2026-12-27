@@ -8,7 +8,7 @@ loeft('tomatsauce', {
   faar: ['En sauce, der er bedre end de fleste, og som passer sig selv.', 'Mere krop uden mere arbejde.', 'To smage af tomat, der løfter hinanden.'],
   oever: ['At lade få råvarer tale.', 'At bygge en bund i olie.', 'At lægge noget friskt i en lang kogt sauce.'],
   koster: ['En gryde.', 'Et par ekstra hvidløg.', 'Ovnen til de friske tomater.'],
-  foer: 'Holder sig fire dage på køl og tre måneder i fryseren.',
+  foer: 'Holder sig tre dage på køl og tre måneder i fryseren.',
   st: [['Sur', 'Lidt smør og et nip sukker.'], ['Flad', 'Salt i to omgange.'], ['Tynd', 'Kog den ti minutter uden låg.']],
   dele: [
   ['Tomat', [
@@ -57,7 +57,7 @@ loeft('remoulade', {
   faar: ['Den bedste grund til at spise fiskefilet.', 'En remoulade, der smager af mere end gul.', 'Den mest danske sauce, som du aldrig har set den.'],
   oever: ['At skære meget små tern.', 'At hurtigsylte grønt og riste karry.', 'At skille en sauce ad og samle den på tallerkenen.'],
   koster: ['En skarp kniv og lidt tålmodighed.', 'En lille gryde.', 'En stegepande og en sprøjteflaske.'],
-  foer: 'Bedst efter en time. Holder sig fire dage på køl.',
+  foer: 'Bedst efter en time. Holder sig tre dage på køl.',
   st: [['Sød', 'Mere eddike og sennep.'], ['Flad', 'Mere karry, ristet først.'], ['Tynd', 'Klem grøntsagerne tørre.']],
   dele: [
   ['Grønt', [

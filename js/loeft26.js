@@ -10,7 +10,7 @@ loeft('ratatouille', {
   faar: ['Hver grøntsag kan smages.', 'Mere røg, mere sødme og en sauce, der er kogt helt ind.', 'Den fra filmen. Den er opfundet af en rigtig kok, og den er sjov at lave.'],
   oever: ['At stege i hold.', 'At flå peberfrugt og bygge en tyk tomatbund.', 'At skære helt ens og bage under låg af papir.'],
   koster: ['En pande og en gryde.', 'Ovnen mere.', 'Rolige hænder. Et mandolinjern hjælper meget.'],
-  foer: 'Bedre dagen efter. Holder sig fire dage på køl.',
+  foer: 'Bedre dagen efter. Holder sig tre dage på køl.',
   st: [['Flad', 'Eddike, så salt.'], ['Vandet', 'Kog den ind uden låg.'], ['Fed', 'Frisk basilikum og citronskal.']],
   dele: [
   ['Grøntsager', [

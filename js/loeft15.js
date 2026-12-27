@@ -5,11 +5,11 @@ const B = BYGGESTEN;
 /* ---------- Teriyakilaks ---------- */
 loeft('teriyaki', {
   t: ['Teriyakilaks med sprød broccoli', 'Teriyakilaks lakeret tre gange, med sesambroccoli', 'Misosaltet laks med teriyakilak, broccolicreme og syltet ingefær'],
-  s: ['Sød, salt og blank glasur', 'Tykkere lak og kold sesamdressing', 'Fisk, der skiller i blanke flager under en mørk skorpe'],
+  s: ['Sød, salt og blank glasur', 'Tykkere lak og kold sesamdressing', 'Fisk, der falder i blanke flager under en mørk skorpe'],
   faar: ['En hjemmelavet teriyaki, der er bedre end den fra flasken.', 'Lakken er kogt i forvejen og lægges på i tynde lag.', 'Fisken er saltet i miso natten over, som man gør i Kyoto.'],
   oever: ['At glasere til sidst, så sukkeret ikke brænder.', 'At bygge en lak i flere lag.', 'At salte fisk i miso og bruge hele broccolien.'],
   koster: ['To pander og en gryde.', 'En lille gryde mere til lakken.', 'Laksen saltes dagen før.'],
-  foer: 'Glasuren holder sig en uge på køl. Lav gerne dobbelt.',
+  foer: 'Glasuren holder sig en uge på køl. Lav gerne dobbelt.', warn: 'Laksen er saftig ved 50-52 °C, men ikke gennemstegt. Steg den til 63 °C, når du laver mad til gravide, små børn, ældre og svækkede.',
   st: [['Salt', 'Mere ris og lidt lime eller riseddike.'], ['For sød', 'Riseddike, ½ tsk ad gangen.'], ['Flad', 'Frisk ingefær og lidt soja.']],
   dele: [
   ['Laks', [
@@ -90,10 +90,10 @@ loeft('kungpao', {
   ['Ris', [B.ASIARIS(150)[0], B.ASIARIS(150)[1], 1]]],
   an: [['Anret', 'anret', 0, 1, 'Vend nødderne i, og hæld retten ud på et varmt fad. Server med ris.', 'Saucen er blank, og nødderne knaser.', 'Nødderne kommer i til allersidst. De bliver bløde på få minutter.', 'Chilierne spiser man ikke. Skub dem til side.'],
     ['Anret', 'anret', 0, 1, 'Hæld retten op i varme skåle med ris i den ene side, og drys nødderne over.', 'Nødderne ligger på toppen.', 'Varm skålen med kogende vand først. Lakken stivner på kold keramik.', 'Chilierne spiser man ikke. Skub dem til side.'],
-    ['Anret', 'anret', 0, 2, 'Følg tegningen. Byg kyllingen som en høj bakke, og læg de mørke chilier synligt på toppen.|Drys med karamelliserede jordnødder og [koriander@6g]. Server risene i en skål for sig.', 'Bakken har luft, og skorpen er sprød.', 'Luft mellem stykkerne lader dampen slippe ud. Så holder det sprøde sig.', 'Er de blevet bløde, så servér dem straks. De er stadig gode.']],
+    ['Anret', 'anret', 0, 2, 'Følg tegningen. Byg kyllingen op i en høj bunke, og læg de mørke chilier synligt på toppen.|Drys med karamelliserede jordnødder og [koriander@6g]. Server risene i en skål for sig.', 'Bakken har luft, og skorpen er sprød.', 'Luft mellem stykkerne lader dampen slippe ud. Så holder det sprøde sig.', 'Er de blevet bløde, så servér dem straks. De er stadig gode.']],
   pl: [[['ris', 68, 94, 0, .75, 'Ris', 'Ske', 'Til venstre.'], ['kod', 122, 104, 0, 1.15, 'Kung pao-kylling', 'Ske', 'Til højre.'], ['ringe', 128, 88, 0, .7, 'Forårsløg', 'Ske', 'Følger med.'], ['krummer', 116, 118, 0, 1, 'Jordnødder', 'Ske', 'Til sidst.']],
     [['ris', 72, 90, 0, .7, 'Ris', 'Lille skål', 'Til venstre.'], ['kod', 114, 108, 0, 1.2, 'Fløjlsblød kylling', 'Ske', 'Op ad risene.'], ['strimler', 124, 86, 0, .7, 'Sorte chilier', 'Pincet', 'Øverst.'], ['krummer', 108, 118, 0, 1, 'Jordnødder', 'Fingre', 'Til sidst.']],
-    [['tern', 100, 104, 0, 1.2, 'Sprød kylling', 'Tang', 'Som en bakke.'], ['strimler', 104, 88, 0, .9, 'Mørke chilier', 'Pincet', 'På toppen.'], ['krummer', 92, 112, 0, 1, 'Karamelliserede nødder', 'Fingre', 'Over det hele.'], ['blade', 112, 78, 0, .9, 'Koriander', 'Pincet', 'Til sidst.']]],
+    [['tern', 100, 104, 0, 1.2, 'Sprød kylling', 'Tang', 'I en høj bunke.'], ['strimler', 104, 88, 0, .9, 'Mørke chilier', 'Pincet', 'På toppen.'], ['krummer', 92, 112, 0, 1, 'Karamelliserede nødder', 'Fingre', 'Over det hele.'], ['blade', 112, 78, 0, .9, 'Koriander', 'Pincet', 'Til sidst.']]],
   skaal: [false, true, false]
 });
 

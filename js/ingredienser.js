@@ -110,8 +110,8 @@ hvidvinseddike|hvidvinseddike|kolonial|syre|||æblecidereddike~1~Lidt sødere og
 rødvinseddike|rødvinseddike|kolonial|syre|||balsamico~1.2~Sødere. Skru ned for sukkeret.;æblecidereddike~1~Lysere og rundere.;hvidvinseddike~1~Skarpere.
 balsamico|balsamico|kolonial|syre sødme|||rødvinseddike~0.7~Tilsæt lidt honning.;granatæblesirup~0.7~Frugtig og syrlig.;æblecidereddike~0.7~Tilsæt lidt brun farin.
 riseddike|riseddike|kolonial|syre|||æblecidereddike~0.8~Lidt skarpere.;lime~0.5~Friskere.~stk;hvidvinseddike~0.7~Skarpere. Tilsæt lidt sukker.
-sojasauce|sojasauce|kolonial|salt umami|||tamari~1~Glutenfri og rundere.;fiskesauce~0.6~Mere salt og funky.;miso~0.7~Rør den ud i lidt vand.
-fiskesauce|fiskesauce|kolonial|salt umami|||sojasauce~1.3~Mørkere og mindre funky.;ansjos~3~Mos dem helt ud.~stk;tamari~1.3~Rundere.
+sojasauce|sojasauce|kolonial|salt umami|||tamari~1~Glutenfri og rundere.;fiskesauce~0.6~Mere salt, og den smager af fisk.;miso~0.7~Rør den ud i lidt vand.
+fiskesauce|fiskesauce|kolonial|salt umami|||sojasauce~1.3~Mørkere og uden smag af fisk.;ansjos~3~Mos dem helt ud.~stk;tamari~1.3~Rundere.
 østerssauce|østerssauce|kolonial|umami sødme salt|||hoisinsauce~0.8~Sødere.;sojasauce~0.7~Tilsæt en knivspids sukker.;svampesauce~1~Vegetarisk udgave.
 miso|lys miso|kolonial|umami salt|||sojasauce~1~Mere flydende og mere salt.;tahin~1~Cremet uden salt. Tilsæt soja.;gochujang~0.8~Stærk og sød.;fiskesauce~0.5~Rent salt og umami. Bliver tyndere.;gærekstrakt~0.4~Meget koncentreret.
 gochujang|gochujang|kolonial|stærk umami sødme|||sriracha~0.8~Tyndere og mere syrlig.;harissa~0.8~Mere røget krydderi.;miso~0.8~Uden styrke. Tilsæt chili.

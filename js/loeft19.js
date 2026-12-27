@@ -77,7 +77,7 @@ loeft('enchiladas', {
   faar: ['En hel ovnret af ting fra skabet.', 'Saucen er lavet på hele chilier og smager af meget mere.', 'Mexicos mest berømte sauce i en udgave, der kan laves på en aften.'],
   oever: ['At riste krydderier i fedt og dyppe tortillas.', 'At bruge tørrede chilier.', 'At bygge mole og anrette en ovnret, så den ligner en ret.'],
   koster: ['En gryde, en pande og et fad.', 'Chilierne skal trække.', 'En lang liste krydderier, og saucen laves dagen før.'],
-  foer: 'Saucen holder sig fem dage på køl og tre måneder i fryseren.',
+  foer: 'Saucen holder sig tre dage på køl og tre måneder i fryseren.',
   st: [['Flad', 'Eddike eller lime, ½ tsk.'], ['For stærk', 'Mere creme og ost.'], ['Tung', 'Rå løg og koriander på toppen.']],
   dele: [
   ['Chilisauce', [

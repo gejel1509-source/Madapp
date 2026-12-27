@@ -1,7 +1,7 @@
 /* Løftede retter, hold 3: fisk og danske klassikere. Formatet står i niveau.js, de fælles trin i byggesten.js */
 (() => {
 const B = BYGGESTEN;
-const FISK = 'Fisk ved 50-52 °C er saftig, men ikke gennemstegt. Steg den til 63 °C, hvor den falder helt i flager, når du laver mad til gravide, små børn, ældre og svækkede.';
+const FISK = 'Fisk ved 50-52 °C er saftig, men ikke gennemstegt. Steg den til 63 °C, hvor den falder helt i flager, når du laver mad til gravide, små børn, ældre og svækkede.', VILD = 'Fisk ved 50-52 °C er saftig, men ikke gennemstegt. Vild torsk kan have parasitter. Brug derfor torsk, der har været frosset i et døgn ved -20 °C eller fire døgn ved -18 °C, eller steg den til 63 °C. Vælg altid 63 °C til gravide, små børn, ældre og svækkede.';
 
 /* ---------- Laks med spidskål ---------- */
 { const skindside = (tid, x) => GIV('fisk', ['Steg laksen på skindet', 'pande', 6, tid, `Varm [rapsolie@1spsk] på en pande, til den løber som vand. Læg fisken i med skindet nedad, og pres den fladt i 20 sekunder.|${x}`, 'Den lyse farve er kravlet to tredjedele op ad siden, og skindet slipper af sig selv.', 'Skindet er det eneste, der tåler lang tid i varmen. Det beskytter kødet, mens det selv bliver sprødt. Kødsiden skal næsten kun kysse panden.', 'Sidder skindet fast, så vent et minut mere. Det slipper, når det er sprødt, og ikke før.']);
@@ -44,7 +44,7 @@ loeft('torsk', {
   oever: ['At bage fisk blidt, og at montere en sauce.', 'Brunet smør og varmekontrol to steder på én gang.', 'Pochering i smør, skum og sprøde kartoffelflager.'],
   koster: ['Et fad, en lille gryde og en pande.', 'En gryde mere til porren.', 'Meget smør i gryden. Det kan sies og bruges igen til kartofler.'],
   foer: 'Bunden til saucen kan koges ind dagen før. Smørret piskes først i lige før servering.',
-  warn: FISK,
+  warn: VILD,
   st: [['Flad', 'Salt i saucen, en knivspids ad gangen.'], ['Fed', 'Flere kapers eller et par dråber citron.'], ['Sur', 'Pisk 10 g smør mere i.']],
   dele: [
   ['Torsk', [

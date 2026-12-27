@@ -131,7 +131,7 @@ loeft('perfekteris', {
   faar: ['Ris, der aldrig klistrer.', 'Ris, der smager af noget i sig selv.', 'Ris, der kan bære en hel middag.'],
   oever: ['At skylle, måle og lade være.', 'At udbløde og krydre til sidst.', 'At riste korn og bage dem i fond.'],
   koster: ['En gryde med tæt låg.', 'Risene skal stå i vand først.', 'En pande med løg og en ovn.'],
-  foer: 'Køl rester hurtigt, og stil dem på køl inden for en time. Spis dem inden for to dage.',
+  foer: 'Køl rester hurtigt, og stil dem på køl inden for en time. Spis dem inden for et døgn.',
   st: [['Klistrede', 'Skyl dem bedre næste gang.'], ['Hårde', 'Et par skefulde vand og fem minutter mere under låg.'], ['Flade', 'Salt og en klat smør.']],
   dele: [
   ['Ris', B.RIS(160)],

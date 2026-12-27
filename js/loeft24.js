@@ -71,7 +71,7 @@ loeft('linsesalat', {
   faar: ['En madpakke, der er bedre om onsdagen end om mandagen.', 'Lyonnaisesalat med linser. Blommen er dressing nummer to.', 'Linser behandlet som en risotto og anret som en forret.'],
   oever: ['At krydre bælgfrugter, mens de er varme.', 'At bruge æggeblomme og baconfedt som dressing.', 'At glasere linser i en indkogt sauce.'],
   koster: ['En gryde.', 'En pande og ovnen mere.', 'Rødbederne bages længe.'],
-  foer: 'Holder sig fire dage på køl uden feta. Tag den ud en halv time før.',
+  foer: 'Holder sig tre dage på køl uden feta. Tag den ud en halv time før.',
   warn: 'Blommen er blød i Bedre. Kog ægget i 10 minutter i madpakken og til gravide, små børn, ældre og svækkede.',
   st: [['Flad', 'Eddike, så salt. Kulde dæmper begge dele.'], ['Tør', 'Olie og en skefuld kogevand.'], ['Tung', 'Rå selleri og persille.']],
   dele: [

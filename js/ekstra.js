@@ -77,6 +77,7 @@ window.RESTIDE = { fløde: ['Rør i kartoffelmos', 'Frys i isterningbakke til sa
 /* Kilder, som sikkerhed og fakta er tjekket imod */
 window.KILDER = [
 ['Fødevarestyrelsen', 'Opvarmning til 75 °C, hurtig nedkøling, køleskab på højst 5 °C, gennemstegt fjerkræ og fisk', 'https://www.foedevarestyrelsen.dk/kost-og-foedevarer/alt-om-mad/god-koekkenhygiejne/fem-raad-til-god-koekkenhygiejne/varm-mad-ordentligt-op'],
+['Fødevarestyrelsen', 'Parasitter i fisk: over 60 °C i et minut, eller frost ved -20 °C i et døgn eller -18 °C i fire døgn', 'https://foedevarestyrelsen.dk/Media/638188017769966046/Faktaark%20om%20fiskeparasitter%20april%202022.pdf'],
 ['Forbrugerrådet Tænk', 'Udblødning og kogning af kidneybønner, regler for alkoholfri øl, danske råvarer i sæson', 'https://taenk.dk/forbrugerliv/mad-og-indkoeb/vaelg-danske-frugter-og-groentsager-i-saeson'],
 ['Madens Verden', 'Sæsonkalender måned for måned og klassisk dansk mad', 'https://madensverden.dk/groentsager-og-frugter-i-saeson/'],
 ['Grøntsager.dk', 'Sæsonkalender, frisk og fra lager', 'https://groentsager.dk/saesonkalender/'],

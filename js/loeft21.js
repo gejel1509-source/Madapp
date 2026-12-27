@@ -40,7 +40,7 @@ loeft('smash', {
 loeft('maccheese', {
   t: ['Mac and cheese med sprød top', 'Mac and cheese med røget bacon og karamelliseret løg', 'Mac and cheese stegt i skiver med tomatkompot og ostechips'],
   s: ['Cremet cheddar under en sprød top', 'Tre oste, røg og dybt sødt løg', 'Sprød skorpe, flydende midte og syrlig tomat'],
-  faar: ['Den bedste komfortmad, der findes.', 'En rundere ostesauce og noget, der bider igen.', 'Børnemaden som forret på en restaurant.'],
+  faar: ['Mild og cremet mad til en kold aften.', 'En rundere ostesauce og noget, der bider igen.', 'Børnemaden som forret på en restaurant.'],
   oever: ['At smelte ost uden at den skiller.', 'At blande oste efter smag og smelt.', 'At størkne en sauce, skære den og stege den.'],
   koster: ['En gryde og et fad.', 'En pande mere og tålmodighed med løget.', 'Den laves dagen før og steges kold.'],
   foer: 'Kan samles om morgenen og bages om aftenen. Giv den så 10 minutter mere.',

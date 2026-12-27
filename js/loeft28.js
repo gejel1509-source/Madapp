@@ -10,7 +10,7 @@ loeft('gulerodssuppe', {
   faar: ['En suppe, der smager af gulerod og ikke af bouillon.', 'Mere dybde uden mere arbejde.', 'Den reneste gulerodssmag, du har prøvet.'],
   oever: ['At riste før du koger.', 'At bruge brunet smør som krydderi.', 'At erstatte vand med saft og glasere.'],
   koster: ['En plade og en gryde.', 'En lille gryde mere.', 'Tre små ting ved siden af suppen.'],
-  foer: 'Holder sig fire dage på køl og tre måneder i fryseren.',
+  foer: 'Holder sig tre dage på køl og tre måneder i fryseren.',
   st: [['Flad', 'Lime og salt.'], ['For sød', 'Mere lime og lidt chili.'], ['For tyk', 'En skefuld varmt vand ad gangen.']],
   dele: [
   ['Suppe', [
@@ -201,8 +201,8 @@ loeft('poke', {
   faar: ['En skål, hvor hver del smager af noget.', 'Laksen har fået en lak, som du vil have på alt.', 'Sushibarens bedste skål for en brøkdel.'],
   oever: ['At krydre ris.', 'At lakere fisk uden at brænde den.', 'At behandle rå fisk rigtigt.'],
   koster: ['En gryde og en pande.', 'En skål mere til lakken.', 'Laksen skal have været frosset, og risen presses dagen før.'],
-  foer: 'Ris og grønt kan laves på forhånd. Fisk samme dag.',
-  warn: 'Laks spist rå skal have været frosset ved -20 °C i mindst et døgn. Rå fisk og fisk under 63 °C frarådes gravide, små børn, ældre og svækkede. Giv dem den gennemstegte.',
+  foer: 'Kog ris og skær grønt samme dag, og hold det hele koldt. Fisken skæres til sidst.',
+  warn: 'Laks spist rå skal have været frosset i et døgn ved -20 °C eller fire døgn ved -18 °C. Rå fisk og fisk under 63 °C frarådes gravide, små børn, ældre og svækkede. Giv dem den gennemstegte.',
   st: [['Flad', 'Riseddike og et drys salt.'], ['Tung', 'Mere agurk, mindre mayo.'], ['For salt', 'Mere ris og avocado.']],
   dele: [
   ['Laks', [

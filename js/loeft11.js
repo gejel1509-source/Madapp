@@ -42,7 +42,7 @@ loeft('puttanesca', {
   oever: ['At bygge smag af konserves.', 'At riste tomat hårdt i olie.', 'At bage tomater langsomt og stege fisk kort.'],
   koster: ['En pande og en gryde.', 'En lille pande mere.', 'Tomater og krumme laves i ovnen dagen før.'],
   foer: 'Saucen holder 3 dage på køl og kan fryses. Rør persillen i, når du varmer den.',
-  warn: 'Laksen i Restaurant er rå i midten. Brug frisk, opdrættet laks. Steg den helt igennem, når du laver mad til gravide, små børn, ældre og svækkede.',
+  warn: 'Laksen i Restaurant er rå i midten. Brug laks, der har været frosset i et døgn ved -20 °C eller fire døgn ved -18 °C. Steg den helt igennem, når du laver mad til gravide, små børn, ældre og svækkede.',
   st: [['Salt', 'Lidt mere tomat eller et drys sukker. Vent altid med salt.'], ['Sur', 'Et drys sukker og en skefuld olie.'], ['Flad', 'Et par kapers mere og lidt af lagen.']],
   dele: [
   ['Sauce', [
