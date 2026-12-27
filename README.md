@@ -18,6 +18,9 @@ Der er ingen byggeproces. Åbn `index.html` gennem en lokal server, fx `npx serv
 |---|---|
 | `js/ingredienser*.js`, `js/saeson.js` | Råvarer, erstatninger og sæson |
 | `js/opskrifter*.js` | Opskrifterne |
+| `js/niveau.js`, `js/loeft*.js` | De tre niveauer: God, Bedre og Restaurant, del for del |
+| `js/tallerken.js` | Tallerkenskitserne, der viser rækkefølgen |
+| `js/fagord.js` | Fagord, der kan trykkes på |
 | `js/smag.js` | Én linje om smagen til hver ret |
 | `js/laer.js`, `js/ekstra.js` | Træning, smagsformler, pakker og holdbarhed |
 | `js/motor.js`, `js/plan.js` | Portioner, bytte, slet, madplan, indkøb og arbejdsplan |
@@ -30,6 +33,7 @@ Før en ny version:
 
 ```
 node test/tjek.js                 # alle opskrifter og varianter
+node test/niveau.js               # tre niveauer: varer, trin, tider og alle blandinger af dele
 node test/plan.js                 # 52 ugers madplan
 node test/app.js                  # hele forløbet i en browser (kræver Playwright og en server på port 8123)
 node vaerktoej/udgiv.js           # laver sw.js, så telefonen henter det nye

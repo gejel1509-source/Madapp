@@ -92,3 +92,12 @@ skyr|skyr|mejeri|syre protein||skyr|græsk yoghurt~1~Federe.;hytteost~1~Blend de
 window.BASIS = { hvidløg: 'fed', hvidløgspulver: 'tsk', chili: 'stk', citron: 'stk', lime: 'stk', appelsin: 'stk', avocado: 'stk', æg: 'stk', hvidvinseddike: 'spsk', æblecidereddike: 'spsk', riseddike: 'spsk',
   chiliflager: 'tsk', oregano: 'tsk', 'tørret timian': 'tsk', laurbær: 'stk', burgerboller: 'stk', tortillas: 'stk', ansjos: 'stk', fiskesauce: 'spsk', kapers: 'spsk', tørgær: 'tsk', tarteletter: 'stk', gyozaplader: 'stk',
   tamarindpasta: 'spsk', limeblade: 'stk', pitabrød: 'stk', rispapir: 'stk', husblas: 'blade', stjerneanis: 'stk', kanelstang: 'stk', 'store tortillas': 'stk' };
+laesIng(`
+pancetta|pancetta i tern|kød|umami salt fedt||pancetta|bacon~0.8~Røget, så smagen bliver mere dansk end italiensk. Skru lidt ned for saltet.;flæsk~1~Skær det i små tern, og salt det let.;kogt skinke~1~Magrere. Kom en skefuld olie mere i gryden.
+flagesalt|flagesalt|krydderi|salt||flagesalt|salt~0.5~Finere korn fylder mindre. Brug kun halvdelen.;groft salt~0.6~Knus det let mellem fingrene.;urtesalt~0.6~Giver lidt ekstra smag. Drys forsigtigt.
+karse|karse|grønt|friskhed||karse|purløg~1~Mild løgsmag i stedet for peber.;radise~2~Fint hakket. Samme skarpe bid.;kørvel~0.7~Mildere og lidt sødere.
+`);
+laesIng(`
+sushiris|sushiris|kolonial|fylde||sushiris|grødris~1~Samme korte, klistrede korn og meget billigere.;ris~1~Mere løse. Giv dem 2 minutter mindre.;risottoris~1~Lidt mere bid. Giv dem 3 minutter mere.
+`);
+Object.assign(AFD_EKSTRA, { 'groft salt': 'krydderi', urtesalt: 'krydderi', plantemargarine: 'mejeri', solsikkeolie: 'kolonial' });

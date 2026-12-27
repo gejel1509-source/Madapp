@@ -139,10 +139,10 @@ const lap = (s) => {
 
 /* tekst med [vare+vare], [vare:udtryk] og {valgfri del}. mrk pakker et navn ind (fx i <b>) */
 const saetning = (r, s, vis, mrk) => {
-  const brugt = [], navne = [];
+  const brugt = [], navne = [], maal = [];
   const klammer = (t) => t.replace(/\[([^\]]+)\]/g, (_, inde) => {
     const k = inde.indexOf(':'), ids = (k < 0 ? inde : inde.slice(0, k)).split('+');
-    const n = ids.map(id => { const v = vis[id]; if (!v) return null; brugt.push(id); return mrk(k > 0 && !v.byttet ? inde.slice(k + 1) : v.navn, v); }).filter(Boolean);
+    const n = ids.map(x => { const [id, mm] = x.split('@'), v = vis[id]; if (!v) return null; brugt.push(id); const a = mm && v.dl(mm); if (a) maal.push([id, a]); const navn = k > 0 && !v.byttet ? inde.slice(k + 1) : v.navn; return mrk(a && k < 0 ? a.replace(/ stk$/, '') + ' ' + navn : navn, v); }).filter(Boolean);
     if (!n.length) return '∅';
     navne.push(og(n)); return '§' + (navne.length - 1) + '§';
   });
@@ -155,7 +155,7 @@ const saetning = (r, s, vis, mrk) => {
   if (l.slettet && !/§/.test(t) && !t.includes(',')) return null;
   const med = new Set([...t.matchAll(/§(\d+)§/g)].map(m => +m[1]));
   t = t.replace(/§(\d+)§/g, (_, i) => navne[i]).replace(/\s+([.,])/g, '$1').replace(/ {2,}/g, ' ').trim();
-  return { t: t[0].toUpperCase() + t.slice(1), brugt: brugt.filter(id => { const v = vis[id]; return navne.some((n, i) => med.has(i) && n.includes(mrk(v.navn, v))) || true; }), slettet: l.slettet, rettet: s.includes('[') && lapPet };
+  return { t: t[0].toUpperCase() + t.slice(1), maal, brugt: brugt.filter(id => { const v = vis[id]; return navne.some((n, i) => med.has(i) && n.includes(mrk(v.navn, v))) || true; }), slettet: l.slettet, rettet: s.includes('[') && lapPet };
 };
 /* "Kog [ris] imens" skrevet i et tip er en handling og flyttes op i trinnet */
 const ret = (s) => {
@@ -167,7 +167,8 @@ OPS.forEach(r => { r.steps = r.steps.map(ret); ['fast', 'slow'].forEach(k => r[k
 
 /* mild madlavning: de stærke varer dæmpes, og resten kan serveres ved siden af */
 const DAEMP = { chili: .5, chiliflager: .5, cayennepeber: .5, sriracha: .5, chiliolie: .5, 'tørrede chilier': .5, 'chipotle': .5, gochujang: .7, doubanjiang: .7, 'rød karrypasta': .7, szechuanpeber: .6 };
-const byg = (r, st = {}, mrk = (n) => n) => {
+const byg = (r0, st = {}, mrk = (n) => n) => {
+  const r = UDGAVE(r0, st);
   const p = st.p || r.p, faktor = p / r.p, del = new Set(st.del || []), byt = st.byt || {}, tid = r[st.tid] ? st.tid : 'normal';
   const advarsler = [], justeret = [];
   /* grupper: resten dækker for det slettede, højst 50 % mere */
@@ -185,9 +186,11 @@ const byg = (r, st = {}, mrk = (n) => n) => {
       const y = ingOf(b.i); vareId = b.i; navn = y.n; note = b.w;
       if (b.u) { const basis = BASIS[id] || 'g', k = omregn(mg, u, basis); mg = (k === null ? mg : k) * b.f; enh = b.u; } else mg *= b.f;
     }
+    /* en delmængde fra teksten ("30g") regnes om med samme faktorer som hele varen */
+    const dl = (t) => { const a = t.match(/^([\d.]+) ?(\D+)$/); let q = +a[1] * faktor, eh = a[2]; if (b) { if (b.u) { const basis = BASIS[id] || 'g', k = omregn(q, eh, basis); q = (k === null ? q : k) * b.f; eh = b.u; } else q *= b.f; } if (DAEMP[vareId]) q *= st.styrke === 'mild' ? DAEMP[vareId] : st.styrke === 'stærk' ? 1.4 : 1; return eh === 'stk' ? stykTxt(vareId, q) : maengde(q, eh); };
     const y = ingOf(vareId), mild = st.styrke === 'mild' && DAEMP[vareId] && r.id !== 'chiliolie' && r.id !== 'karrypasta'; if (mild) mg *= DAEMP[vareId];
     if (st.styrke === 'stærk' && DAEMP[vareId]) mg *= 1.4;
-    const v = { id, vareId, navn, m: mg, u: enh, txt: enh === 'stk' ? stykTxt(vareId, mg) : maengde(mg, enh), stk: enh === 'g' && y.pc && mg >= y.pc * 0.4 ? 'ca. ' + broek(Math.max(0.5, Math.round(mg / y.pc * 2) / 2)) + ' stk' : '', note, byttet: !!b, op, mild, hoved: g === '!', r: y.r, a: y.a, alkohol: y.r.includes('alkohol') };
+    const v = { id, vareId, navn, dl, m: mg, u: enh, txt: enh === 'stk' ? stykTxt(vareId, mg) : maengde(mg, enh), stk: enh === 'g' && y.pc && mg >= y.pc * 0.4 ? 'ca. ' + broek(Math.max(0.5, Math.round(mg / y.pc * 2) / 2)) + ' stk' : '', note, byttet: !!b, op, mild, hoved: g === '!', r: y.r, a: y.a, alkohol: y.r.includes('alkohol') };
     vis[id] = v; ing.push(v);
   });
   /* trin */
@@ -195,14 +198,14 @@ const byg = (r, st = {}, mrk = (n) => n) => {
   let spildt = 0; const steps = [], notevist = new Set();
   r.steps.forEach((s0, i) => {
     if (skip.has(i)) return;
-    const s = (T.rep && T.rep[i]) || s0, [titel, tek, varme, min, tekst, tip] = s;
+    const s = (T.rep && T.rep[i]) || s0, ny8 = s.length === 8, [titel, tek, varme, min, tekst] = s, tip = ny8 ? '' : s[5];
     const dele = tekst.split('|').map(x => saetning(r, x, vis, mrk)).filter(Boolean);
     if (!dele.length) { spildt += min; return; }
     const brugt = [...new Set(dele.flatMap(d => d.brugt))];
     const noter = brugt.filter(id => vis[id].byttet && vis[id].note && !notevist.has(id)).map(id => { notevist.add(id); return vis[id].navn[0].toUpperCase() + vis[id].navn.slice(1) + ': ' + vis[id].note; });
     if (dele.some(d => d.slettet)) noter.push('Noget af teksten nævner en ingrediens, du har slettet. Spring den del over.');
-    const tipUd = (tip || '').split(/(?<=[.!?])\s+/).map(x => loese(r, x, vis, n => n)).filter(x => !x.slettet).map(x => x.t).join(' ');
-    steps.push({ titel: loese(r, titel, vis, n => n).t, tek, varme, min, s: dele.map(d => d.t), tip: tipUd, brugt, noter, nr: i, rettet: dele.some(d => d.rettet) || dele.length < tekst.split('|').length });
+    const let1 = (q) => (q || '').split(/(?<=[.!?])\s+/).map(x => loese(r, x, vis, n => n)).filter(x => !x.slettet).map(x => x.t).join(' '), tipUd = let1(tip);
+    steps.push({ titel: loese(r, titel, vis, n => n).t, tek, varme, min, s: dele.map(d => d.t), tip: tipUd, brugt, noter, nr: i, rettet: dele.some(d => d.rettet) || dele.length < tekst.split('|').length, ...(ny8 ? { se: let1(s[5]), hv: let1(s[6]), galt: let1(s[7]), del: s.del, fra: s.fra, slut: s.slut, foer: s.foer, pas: s.pas, ny: s.ny, maal: dele.flatMap(d => d.maal) } : {}) });
   });
   /* noget kan være blevet overflødigt, fordi det hørte til det slettede */
   const iBrug = new Set(steps.flatMap(s => s.brugt)); ing.forEach(v => v.ledig = !iBrug.has(v.id));
@@ -210,13 +213,13 @@ const byg = (r, st = {}, mrk = (n) => n) => {
   if (ledige.length) advarsler.push(og(ledige)[0].toUpperCase() + og(ledige).slice(1) + ' hørte til det, du har slettet, og bruges ikke længere i trinnene.');
   /* smagsbalance før og nu */
   const har = (rol) => ing.filter(v => v.r.includes(rol) || (rol === 'salt' && v.vareId === 'salt'));
-  const foer = (rol) => r.ing.some(([id]) => ingOf(id).r.includes(rol));
-  const balance = ROLLER.map(rol => ({ rol, fra: har(rol).map(v => v.navn), foer: foer(rol) }));
-  const raad = Object.keys(KOMP).filter(rol => foer(rol) && !har(rol).length).map(rol => KOMP[rol]);
+  const foerR = (rol) => r.ing.some(([id]) => ingOf(id).r.includes(rol));
+  const balance = ROLLER.map(rol => ({ rol, fra: har(rol).map(v => v.navn), foer: foerR(rol) }));
+  const raad = Object.keys(KOMP).filter(rol => foerR(rol) && !har(rol).length).map(rol => KOMP[rol]);
   if (justeret.length) raad.unshift('Mængden af ' + og(justeret) + ' er sat op, så retten fylder det samme.');
   if (ing.some(v => v.mild)) raad.push('Styrken er sat ned til mild. Stil ' + og(ing.filter(v => v.mild).map(v => v.navn)) + ' på bordet, så den, der vil, kan tage mere.');
-  const min0 = T.min || r.min;
-  return { p, tid, ing, steps, min: Math.max(5, min0 - spildt), act: Math.min(T.min || r.act, r.act), balance, raad, advarsler, note: T.note || '', alkohol: ing.some(v => v.alkohol) };
+  const min0 = T.min || r.min, idag = steps.filter(s => !s.foer), foer = steps.filter(s => s.foer);
+  return { r, p, tid, ing, steps: idag, foer, frem: r.frem, min: Math.max(5, r.valgt ? r.frem + Math.max(...idag.map(s => s.fra), 0) : min0 - spildt), act: Math.min(T.min || r.act, r.act), balance, raad, advarsler, note: T.note || '', alkohol: ing.some(v => v.alkohol) };
 };
 /* bytter al alkohol ud med den første alkoholfri erstatning */
 const udenAlkohol = (r, byt = {}) => { const b = { ...byt }; r.ing.forEach(([id]) => { if (ingOf(id).r.includes('alkohol')) { const s = erstatninger(r, id)[0]; if (s) b[id] = s.i; } }); return b; };
@@ -240,5 +243,5 @@ const rettensSaeson = (r) => {
 };
 /* bedste sæsonbytte: den første erstatning, som selv er i sæson (eller ikke har nogen) */
 const saesonbytte = (r, id, sa) => { const e = erstatninger(r, id); return e.find(s => varesaeson(s.i, sa) >= 2) || null; };
-window.MOTOR = { SAES, MND, saesonNu, varesaeson, rettensSaeson, saesonbytte, byg, erstatninger, maengde, omregn, og, udenAlkohol, tidstekst, KOMP };
+window.MOTOR = { udgave: UDGAVE, SAES, MND, saesonNu, varesaeson, rettensSaeson, saesonbytte, byg, erstatninger, maengde, omregn, og, udenAlkohol, tidstekst, KOMP };
 })();

@@ -1,7 +1,7 @@
 /* Kør: node test/tjek.js  - prøver alle erstatninger, sletninger, tider og portioner i alle opskrifter */
 const fs = require('fs'), path = require('path');
 global.window = global;
-for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'laer', 'motor']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
+for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'loeft1', 'loeft2', 'laer', 'motor']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
 const fejl = [], obs = [], tabt = [], hoved = [], sæsontal = [], tekster = new Set(); let g; let n = 0;
 const E = (r, t) => fejl.push(r.id + ': ' + t);
 const TEK_OK = ['skær', 'pande', 'gryde', 'ovn', 'simre', 'rør', 'pisk', 'hvil', 'smag', 'anret', 'kog', 'marinér', 'dej', 'blend', 'si', 'køl'];
@@ -13,18 +13,19 @@ const lydefri = (r, b, hvad) => { n++;
   b.steps.forEach(s => s.s.concat(s.tip || '', s.titel).forEach(t => { if (/[∅§\[\]{}|]|undefined|NaN|null|  | \.| ,|\bog og\b|,\s*,/.test(t)) E(r, hvad + ' -> "' + t + '"'); }));
   b.ing.forEach(v => { if (/undefined|NaN|Infinity/.test(v.txt + v.navn) || !(v.m > 0)) E(r, hvad + ' mængde ' + v.id + ' ' + v.txt); });
   if (!b.steps.length && b.ing.some(v => v.hoved)) E(r, hvad + ' ingen trin tilbage'); };
-for (const r of OPS) {
+/* en løftet ret prøves på alle tre niveauer */
+for (const r of OPS.flatMap(r => r.niv ? [0, 1, 2].map(n => Object.assign(UDGAVE(r, { niv: n }), { id: r.id })) : [r])) {
   const har = new Set(r.ing.map(i => i[0]));
   if (har.size !== r.ing.length) E(r, 'samme ingrediens to gange');
-  if (!r.steps.every(s => s.length === 6 && TEK_OK.includes(s[1]) && s[2] >= 0 && s[2] <= 9 && s[3] > 0)) E(r, 'forkert trin ' + JSON.stringify(r.steps.find(s => s.length !== 6 || !TEK_OK.includes(s[1]) || !(s[3] > 0))));
+  if (!r.steps.every(s => s.length === (r.niv ? 8 : 6) && TEK_OK.includes(s[1]) && s[2] >= 0 && s[2] <= 9 && s[3] > 0)) E(r, 'forkert trin ' + JSON.stringify(r.steps.find(s => s.length !== (r.niv ? 8 : 6) || !TEK_OK.includes(s[1]) || !(s[3] > 0))));
   r.tr.forEach(t => TR.includes(t) || E(r, 'ukendt egenskab ' + t));
   if (!r.ing.some(i => i[3] === '!')) obs.push(r.id + ': ingen hovedingrediens');
   const alle = [r.steps, ...['fast', 'slow'].map(k => Object.values((r[k] || {}).rep || {}))].flat();
   const brugt = new Set();
-  alle.forEach(s => (s[4].match(/\[([^\]]+)\]/g) || []).forEach(k => { const i = k.slice(1, -1), c = i.indexOf(':'); (c < 0 ? i : i.slice(0, c)).split('+').forEach(id => { brugt.add(id); if (!har.has(id)) E(r, 'trin bruger [' + id + '], som ikke er på listen'); }); }));
+  alle.forEach(s => (s[4].match(/\[([^\]]+)\]/g) || []).forEach(k => { const i = k.slice(1, -1), c = i.indexOf(':'); (c < 0 ? i : i.slice(0, c)).split('+').map(x => x.split('@')[0]).forEach(id => { brugt.add(id); if (!har.has(id)) E(r, 'trin bruger [' + id + '], som ikke er på listen'); }); }));
   har.forEach(id => { if (!ING[id]) E(r, 'ukendt vare ' + id); if (!brugt.has(id)) E(r, 'varen ' + id + ' bruges ikke i nogen trin'); });
   /* tid: summen af trin skal kunne rummes nogenlunde */
-  const sum = r.steps.reduce((a, s) => a + s[3], 0); if (Math.abs(sum - r.min) > Math.max(12, r.min * 0.3)) obs.push(r.id + ': trin ' + sum + ' min, angivet ' + r.min);
+  const sum = r.steps.reduce((a, s) => a + s[3], 0); if (!r.niv && Math.abs(sum - r.min) > Math.max(12, r.min * 0.3)) obs.push(r.id + ': trin ' + sum + ' min, angivet ' + r.min);
   if (r.act > r.min) E(r, 'aktiv tid over samlet tid');
   if (r.fast && r.fast.min >= r.min) E(r, 'travl udgave er ikke hurtigere');
   ['normal', 'fast', 'slow'].forEach(tid => { if (tid !== 'normal' && !r[tid]) return;
@@ -41,7 +42,7 @@ for (const r of OPS) {
       r.ing.forEach(([id2]) => { if (id2 !== id && r.ing.length > 3) lydefri(r, MOTOR.byg(r, { tid, del: [id, id2] }), 'uden ' + id + '+' + id2); });
     }); });
   /* alkohol: altid en fri udgave, og kun i retter der simrer længe */
-  if (MOTOR.byg(r).alkohol) { const b = MOTOR.byg(r, { byt: MOTOR.udenAlkohol(r) }); if (b.alkohol) E(r, 'alkohol kan ikke fjernes'); if (r.min < 120) E(r, 'alkohol i kort ret'); }
+  if (MOTOR.byg(r).alkohol) { const b = MOTOR.byg(r, { byt: MOTOR.udenAlkohol(r) }); if (b.alkohol) E(r, 'alkohol kan ikke fjernes'); if (r.min < 120 && !r.steps.some(s => s[1] === 'simre' && s[3] >= 100)) E(r, 'alkohol i kort ret'); }
   /* varer nævnt i ren tekst uden klammer */
   alle.forEach(s => { const ren = s[4].replace(/\[[^\]]*\]/g, '').toLowerCase(); har.forEach(id => { const o = ingOf(id).n.split(/[ ,(]/)[0].toLowerCase(); if (o.length > 4 && !['frisk', 'stødt', 'mørk', 'grønne', 'sorte', 'hvide', 'store', 'røget', 'tørret', 'hakket', 'hakkede', 'neutral', 'tørrede', 'stærk,', 'lagret', 'sprød', 'små', 'syltede', 'kogt', 'røde'].includes(o) && ren.includes(o)) obs.push(r.id + ': "' + o + '" i ren tekst: ' + s[0]); }); });
 }

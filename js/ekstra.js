@@ -28,7 +28,7 @@ window.FORMLER = [
 window.METODER = {
   kyllingeoverlår: { n: 'Kyllingeoverlår', g: 160, m: [['Pandestegt', 7, 16, '75 °C', 'Steg på den glatte side uden at røre i 8 minutter, vend, og giv 6 minutter mere.'], ['Braiseret', 3, 40, '75 °C eller mere', 'Brun, dæk halvt med væske, og lad det simre uden låg.'], ['Wok', 9, 8, '75 °C', 'Skær i strimler, og steg ad to omgange på højeste varme.']] },
   kyllingebryst: { n: 'Kyllingebryst', g: 150, m: [['Pandestegt og smørøst', 6, 14, '75 °C', 'Flæk til ens tykkelse. Steg 5 minutter pr. side, og øs smør over til sidst.'], ['Pocheret', 2, 16, '75 °C', 'Læg i saltet fond lige under kogepunktet, og lad det trække under låg.']] },
-  bøf: { n: 'Oksebøf', g: 180, m: [['Hård stegning', 9, 8, '55 °C rosa', 'Tør kødet. Vend hvert minut på rygende pande, og øs smør, hvidløg og timian over det sidste minut.'], ['Ovn først, pande sidst', 8, 45, '55 °C rosa', 'Bag ved 110 °C til 48 °C, og brun derefter 1 minut pr. side.']] },
+  bøf: { n: 'Oksebøf', g: 180, m: [['Hård stegning', 9, 8, '56-58 °C rosa', 'Tør kødet. Vend hvert minut på rygende pande, og øs smør, hvidløg og timian over det sidste minut. Tag det af ved 52-53 °C, og lad det hvile 8 minutter.'], ['Ovn først, pande sidst', 8, 45, '56-58 °C rosa', 'Bag ved 110 °C til 48 °C, og brun derefter 1 minut pr. side.']] },
   oksebov: { n: 'Oksebov', g: 180, m: [['Braiseret', 2, 170, '90-95 °C', 'Brun i store tern, tilsæt væske, og lad det simre under låg, til gaflen glider igennem.']] },
   svinemørbrad: { n: 'Svinemørbrad', g: 160, m: [['Medaljoner', 7, 9, '65 °C', 'Skær 3 cm skiver, pres let, og steg 3 minutter pr. side.'], ['Hel i ovn', 6, 25, '65 °C', 'Brun rundt, og bag ved 180 °C. Hvil i 8 minutter.']] },
   'hakket svinekød': { n: 'Hakket kød', g: 150, m: [['Hårdt brunet', 9, 10, '75 °C', 'Bred ud, og lad ligge i 4 minutter, før du bryder det op. Det skal være sprødt i kanten.'], ['Boller', 6, 14, '75 °C', 'Rør sejt med salt først. Form, og steg eller lad dem simre i sauce.']] },
@@ -85,7 +85,12 @@ window.KILDER = [
 ['Idaho State University (USDA-tal)', 'Hvor meget alkohol der er tilbage efter kogning', 'https://www.isu.edu/news/2019-fall/no-worries-the-alcohol-burns-off-during-cookingbut-does-it-really.html'],
 ['Accademia Italiana della Cucina', 'Den opdaterede opskrift på ragù bolognese, 2023', 'https://www.accademiaitalianadellacucina.it'],
 ['America’s Test Kitchen', 'Forhold i carbonara', 'https://www.americastestkitchen.com/lessons/recipes/364-spaghetti-carbonara'],
-['Videnskab.dk', 'Hvordan svær bliver sprød', 'https://videnskab.dk/miljo-naturvidenskab/hvordan-far-jeg-sprode-svaer-pa-flaeskestegen']];
+['Videnskab.dk', 'Hvordan svær bliver sprød', 'https://videnskab.dk/miljo-naturvidenskab/hvordan-far-jeg-sprode-svaer-pa-flaeskestegen'],
+['Teknologisk Institut', 'Hvorfor hele stykker oksekød må være rosa, og hakket kød ikke må', 'https://www.teknologisk.dk/_/media/82225_15405_produktark-sikker-tilberedning_web.pdf'],
+['Madens Verden', 'Kernetemperaturer til kød, fjerkræ og fisk', 'https://madensverden.dk/kernetemperatur-og-stegetid-paa-alt-koed/'],
+['Nofima', 'Hvad salt gør ved torsk, før den tilberedes', 'https://nofima.com/results/simple-measures-for-much-better-cod/'],
+['America’s Test Kitchen', 'Kort saltning af fisk', 'https://www.americastestkitchen.com/how-tos/6455-quick-brine-for-prettier-fish'],
+['Just One Cookbook', 'Rækkefølge og forhold i oyakodon', 'https://www.justonecookbook.com/oyakodon/']];
 /* Opskrifter på nettet: åbnes hos den, der har skrevet dem */
 window.NETTET = [
 ['Perfekt flæskesteg i ovn', 'Madens Verden', 'https://madensverden.dk/perfekt-flaeskesteg-i-ovn/', 'vinter'], ['Brun sovs', 'Madens Verden', 'https://madensverden.dk/brun-sovs/', 'alle'], ['Sauce bearnaise', 'Madens Verden', 'https://madensverden.dk/opskrift-sauce-bearnaise-sovs/', 'alle'], ['Rabarber: sæson, frysning og brug', 'Madens Verden', 'https://madensverden.dk/rabarber/', 'forår'], ['Knoldselleri: tilberedning og opskrifter', 'Madens Verden', 'https://madensverden.dk/knoldselleri/', 'vinter'],

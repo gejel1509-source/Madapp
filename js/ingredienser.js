@@ -69,7 +69,7 @@ torsk|torskefilet|fisk|protein||torskefilet|kuller~1~Næsten identisk.;laks~1~Fe
 rejer|rejer, rå|fisk|protein sødme||rejer|kyllingebryst~1~Tynde strimler, 4 minutter til 75 °C.;fast tofu~1~Steg sprød.;torsk~1~Store tern, kom i til sidst.
 fast tofu|fast tofu|kolonial|protein||tofu|kikærter~1~Mere nøddeagtige, og ingen stegeskorpe.;kyllingebryst~1~Skær i tern, og steg til 75 °C.;paneer~1~Holder faconen og er mere salt.
 æg|æg|mejeri|protein fylde|58|æg|silketofu~60~Cremet, men uden æggesmag.~g;kikærter~60~Giver protein og fylde.~g;feta~40~Salt og cremet i stedet.~g
-smør|smør|mejeri|fedt|||olivenolie~0.8~Mindre rund. Kan ikke brunes.;rapsolie~0.8~Neutral.;ghee~0.8~Tåler højere varme.
+smør|smør|mejeri|fedt|||olivenolie~0.8~Mindre rund. Kan ikke brunes.;rapsolie~0.8~Neutral.;ghee~0.8~Tåler højere varme.;plantemargarine~1~Uden mælk. Bruner ikke på samme måde.
 fløde|piskefløde|mejeri|fedt fylde|||kokosmælk~1~Sødere og med kokossmag.;cremefraiche~0.8~Syrligere. Rør den i uden for varmen.;flødeost~0.5~Tykkere. Spæd med lidt vand.;madlavningsfløde~1~Lettere. Kog den ikke hårdt.
 mælk|sødmælk|mejeri|fylde||sødmælk|havremælk~1~Lidt sødere. Vælg usødet.;fløde~0.5~Spæd med samme mængde vand.;sojamælk~1~Vælg usødet.
 cremefraiche|cremefraiche 18 %|mejeri|syre fedt|||græsk yoghurt~1~Friskere og magrere. Må ikke koge.;skyr~1~Magrere og mere syrlig.;fløde~0.8~Tilsæt et par dråber citron.
@@ -99,10 +99,10 @@ linser|røde linser|kolonial|protein fylde jævner||røde linser|gule flækærte
 kyllingefond|kyllingefond|kolonial|umami fylde||hønsefond|grøntsagsfond~1~Lettere. Tilsæt lidt sojasauce.;bouillonvand~1~Mere salt. Vent med at salte.;dashi~1~Asiatisk retning med meget umami.
 oksefond|oksefond|kolonial|umami fylde|||kyllingefond~1~Lysere og mildere.;svampebouillon~1~Vegetarisk og dyb.;grøntsagsfond~1~Tilsæt 1 tsk sojasauce.
 grøntsagsfond|grøntsagsfond|kolonial|umami|||kyllingefond~1~Fyldigere.;bouillonvand~1~Salt først til sidst.;svampebouillon~1~Mørkere og dybere.
-mørk øl|mørk øl|drikke|alkohol bitter sødme||mørk øl|maltøl 0,0 %~1~100 % alkoholfri. Samme maltsmag, lidt sødere.;oksefond~1~100 % alkoholfri. Tilsæt 1 tsk mørk sirup for maltsmagen.;æblejuice~0.7~100 % alkoholfri. Sødere, tilsæt lidt eddike.
+mørk øl|mørk øl|drikke|alkohol bitter sødme||mørk øl|maltøl 0,0 %~1~100 % alkoholfri. Samme maltsmag, lidt sødere.;oksefond~1~100 % alkoholfri. Tilsæt 1 tsk mørk sirup for maltsmagen.;æblejuice~0.7~100 % alkoholfri. Sødere, tilsæt lidt eddike.;druesaft~0.7~100 % alkoholfri. Mørk og sød. Tilsæt lidt eddike.
 rødvin|rødvin|drikke|alkohol syre||rødvin|granatæblejuice~0.7~100 % alkoholfri. Tilsæt 1 spsk balsamico pr. 2 dl.;solbærsaft, usødet~0.6~100 % alkoholfri. Mørk frugt og syre.;oksefond~1~100 % alkoholfri. Tilsæt 1 spsk rødvinseddike pr. 2 dl.
 hvidvin|hvidvin|drikke|alkohol syre||hvidvin|grøntsagsfond~1~100 % alkoholfri. Tilsæt 1 spsk citronsaft pr. dl.;æblejuice~0.7~100 % alkoholfri. Tilsæt 1 spsk eddike pr. dl.;verjus~0.6~100 % alkoholfri druesyre.
-olivenolie|olivenolie|kolonial|fedt aroma|||rapsolie~1~Mere neutral.;smør~1.2~Rundere. Brænder ved høj varme.;avocadoolie~1~Neutral og tåler høj varme.
+olivenolie|olivenolie|kolonial|fedt aroma|||rapsolie~1~Mere neutral.;smør~1.2~Rundere. Brænder ved høj varme.;avocadoolie~1~Neutral og tåler høj varme.;solsikkeolie~1~Neutral og billig.
 rapsolie|neutral olie (raps)|kolonial|fedt||rapsolie|solsikkeolie~1~Fungerer helt ens.;olivenolie~1~Mere smag. Undgå meget høj varme.;jordnøddeolie~1~Tåler høj varme. Allergen.
 sesamolie|ristet sesamolie|kolonial|aroma fedt|||ristede sesamfrø~1.5~Drys på til sidst.;tahin~0.7~Mere cremet.;valnøddeolie~1~Anden nød, samme varme.
 hvidvinseddike|hvidvinseddike|kolonial|syre|||æblecidereddike~1~Lidt sødere og rundere.;citron~0.4~Friskere syre.~stk;riseddike~1.2~Mildere.
@@ -124,7 +124,7 @@ sukker|sukker|kolonial|sødme|||honning~1.2~Mere aroma.;brun farin~1~Karamelsmag
 kapers|kapers|kolonial|salt syre|||grønne oliven~15~Hak dem fint.~g;cornichoner~15~Mere syre og bid.~g;ansjos~2~Mere umami.~stk
 ansjos|ansjoser|kolonial|salt umami|||fiskesauce~0.5~Samme dybde i flydende form.~tsk;kapers~1~Salt og syre uden fisk.~tsk;miso~0.5~Vegetarisk umami.~tsk
 pinjekerner|pinjekerner|kolonial|fedt sprød|||mandler~1~Hak dem groft.;solsikkekerner~1~Billigt og godt. Rist dem.;cashewnødder~1~Mere cremet.
-salt|fint salt|krydderi|salt|||sojasauce~3~Farver retten.;flagesalt~1.7~Fylder mere, derfor større mål.;miso~3~Umami oveni.
+salt|fint salt|krydderi|salt|||sojasauce~3~Farver retten.;flagesalt~1.7~Fylder mere, derfor større mål.;miso~3~Umami oveni.;groft salt~1.2~Fylder lidt mere. Knus det let.
 peber|sort peber|krydderi|stærk aroma||peber|hvid peber~0.7~Skarpere og mere jordet.;chiliflager~0.4~Mere direkte styrke.;szechuanpeber~0.8~Prikker på tungen.
 chiliflager|chiliflager|krydderi|stærk|||chili~1~Friskere. Steg med fra start.~stk;cayennepeber~0.4~Meget stærkere.;røget paprika~1~Røg i stedet for styrke.
 paprika|sød paprika|krydderi|aroma sødme||paprika|røget paprika~0.7~Tydelig røgsmag.;ancho chili~1~Frugtig og mild.;tomatpuré~2~Farve og sødme.

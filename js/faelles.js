@@ -8,20 +8,20 @@ renEgne();
 window.R = (id) => PLAN.find(id);
 window.alle = () => OPS.concat(S.egne);
 /* fjern en fravalgt vare fra titlen, når den er byttet ud */
-window.navnAf = (r, b) => { const no = b && [b.byt || {}, ...(b.del || [])]; if (!no) return r.t; const v = (id) => (b.byt && b.byt[id]) || (b.del || []).includes(id); return v('champignon') || v('skovsvampe') ? stort(r.t.replace(/ med svampe og /i, ' med ').replace(/ med svampe$/i, '').replace(/^svampe/i, 'Perlebyg')) : r.t; };
-/* gram -> rummål og omvendt */
-const TÆT = { mel: 60, rugmel: 55, sukker: 85, 'brun farin': 75, flormelis: 60, havregryn: 38, ris: 85, basmatiris: 85, risottoris: 85, grødris: 85, paellaris: 85, bulgur: 75, couscous: 75, perlebyg: 85, linser: 80, 'grønne linser': 85, 'gule ærter': 85, smør: 95, 'græsk yoghurt': 100, cremefraiche: 100, hytteost: 100, mayonnaise: 95, honning: 140, majsstivelse: 55, rasp: 50, panko: 25, parmesan: 40, gruyère: 40, cheddar: 40, mandler: 60, hasselnødder: 60, valnødder: 45, jordnødder: 60, solsikkekerner: 60, græskarkerner: 60, pinjekerner: 60, kakao: 45, ærter: 60, bær: 55, 'hakkede tomater': 100, tahin: 100, peanutbutter: 105, ketchup: 110, 'syltede rødbeder': 100, spinat: 20, sesamfrø: 60, salt: 115, tomatpuré: 105, sennep: 100, miso: 115, æblejuice: 100, kapers: 60, rosiner: 65 };
-window.TÆT = TÆT;
+window.navnAf = (r, b) => { if (r.niv) return r.valgt ? r.t : b && b.niv !== undefined && b.niv !== null ? r.niv.t[+b.niv] : r.t; const no = b && [b.byt || {}, ...(b.del || [])]; if (!no) return r.t; const v = (id) => (b.byt && b.byt[id]) || (b.del || []).includes(id); return v('champignon') || v('skovsvampe') ? stort(r.t.replace(/ med svampe og /i, ' med ').replace(/ med svampe$/i, '').replace(/^svampe/i, 'Perlebyg')) : r.t; };
+/* gram -> rummål og omvendt. TÆT står i niveau.js. Friske urter vejes sjældent, så de vises også i kviste og håndfulde */
+const KVIST = { timian: 1, rosmarin: 2, salvie: 1 }, URT = ['persille', 'dild', 'koriander', 'kørvel', 'purløg', 'basilikum', 'mynte'];
+const urtTxt = (v) => v.u !== 'g' ? '' : KVIST[v.vareId] ? 'ca. ' + Math.max(1, Math.round(v.m / KVIST[v.vareId])) + (v.vareId === 'salvie' ? ' blade' : ' kviste') : URT.includes(v.vareId) ? (v.m < 7 ? 'en lille håndfuld' : v.m < 16 ? 'en håndfuld' : v.m < 32 ? 'ca. et bundt' : 'ca. ' + Math.round(v.m / 25) + ' bundter') : '';
 const rum = (dl) => dl >= 0.95 ? MOTOR.maengde(Math.round(dl * 2) / 2 * 100, 'ml').replace(/ ml$/, ' ml') : MOTOR.maengde(Math.max(.25, Math.round(dl * 100 / 15 * 2) / 2), 'spsk');
-window.begge = (v) => { const t = TÆT[v.vareId]; let to = ''; if (v.u === 'g' && t) to = 'ca. ' + rum(v.m / t); else if (v.u === 'ml' && v.m >= 100 && v.m < 1000) to = Math.round(v.m / 5) * 5 + ' ml'; else if (v.u === 'spsk' || v.u === 'tsk') { const ml = v.m * (v.u === 'spsk' ? 15 : 5); if (t && ml >= 5) to = 'ca. ' + Math.max(1, Math.round(ml * t / 100)) + ' g'; else if (ml >= 45) to = Math.round(ml) + ' ml'; } return [v.txt, [to, v.stk].filter(Boolean).join(' · ')]; };
+window.begge = (v) => { const t = TÆT[v.vareId]; let to = ''; if (v.u === 'g' && t) to = 'ca. ' + rum(v.m / t); else if (v.u === 'ml' && v.m >= 100 && v.m < 1000) to = Math.round(v.m / 5) * 5 + ' ml'; else if (v.u === 'spsk' || v.u === 'tsk') { const ml = v.m * (v.u === 'spsk' ? 15 : 5); if (t && ml >= 5) to = 'ca. ' + Math.max(1, Math.round(ml * t / 100)) + ' g'; else if (ml >= 45) to = Math.round(ml) + ' ml'; } return [v.txt, [to, v.stk, urtTxt(v)].filter(Boolean).join(' · ')]; };
 /* valgene for en ret: ugens dag, hvis man kommer derfra, ellers mine egne */
-window.valgFor = (r, dag) => { if (dag !== undefined && dag !== '' && S.uge && S.uge.dage[dag] && S.uge.dage[dag].id === r.id) return S.uge.dage[dag]; const t = PLAN.tilpas(r, S.prof) || { byt: {}, del: [] }; return S.valg[r.id] || { p: Math.max(1, r.c.some(c => ['bagværk', 'grund', 'fond', 'sauce', 'dressing', 'olie', 'drik', 'dessert'].includes(c)) || r.p > 4 ? r.p : S.prof.p), tid: 'normal', byt: { ...t.byt }, del: [...t.del], ny: true }; };
+window.valgFor = (r, dag) => { if (dag !== undefined && dag !== '' && S.uge && S.uge.dage[dag] && S.uge.dage[dag].id === r.id) return S.uge.dage[dag]; const t = PLAN.tilpas(UDGAVE(r), S.prof) || { byt: {}, del: [] }; if (r.niv && S.valg[r.id] && S.valg[r.id].niv === undefined) Object.assign(S.valg[r.id], { niv: 1, loft: {}, tid: 'normal' }); return S.valg[r.id] || { p: Math.max(1, r.c.some(c => ['bagværk', 'grund', 'fond', 'sauce', 'dressing', 'olie', 'drik', 'dessert'].includes(c)) || r.p > 4 ? r.p : S.prof.p), tid: 'normal', byt: { ...t.byt }, del: [...t.del], ...(r.niv ? { niv: 1, loft: {} } : {}), ny: true }; };
 window.saetValg = (r, dag, o) => { const v = valgFor(r, dag); Object.assign(v, o); if (v.ny) { delete v.ny; S.valg[r.id] = v; } gem(); return v; };
 const b = (n) => `<b>${e(n)}</b>`;
-window.bygR = (r, v, ren) => MOTOR.byg(r, { p: v.p, tid: v.tid, byt: v.byt, del: v.del, styrke: v.styrke || S.prof.styrke }, ren ? undefined : b);
+window.bygR = (r, v, ren) => MOTOR.byg(r, { p: v.p, tid: v.tid, niv: v.niv, loft: v.loft, byt: v.byt, del: v.del, styrke: v.styrke || S.prof.styrke }, ren ? undefined : b);
 /* en ret som på et menukort: navn, én linje om smagen, tid */
-window.smagslinje = (r) => SMAG[r.id] || String(r.why || '').split(/(?<=[.!?]) /)[0].replace(/\.$/, '');
-const retInd = (r, x) => `<span class="n">${e(navnAf(r, x.v || PLAN.tilpas(r, S.prof)))}</span><span class="t">${MOTOR.tidstekst(x.v ? PLAN.tidAf(r, x.v.tid) : r.min)}</span><span class="s">${e(smagslinje(r))}</span>${x.mk ? `<span class="s mk">${e(x.mk)}</span>` : ''}`;
+window.smagslinje = (r, v) => r.niv && v && v.niv !== undefined && v.niv !== null ? r.niv.s[+v.niv] : SMAG[r.id] || String(r.why || '').split(/(?<=[.!?]) /)[0].replace(/\.$/, '');
+const retInd = (r, x) => `<span class="n">${e(navnAf(r, x.v || PLAN.tilpas(r, S.prof)))}</span><span class="t">${r.niv && !x.v ? 'fra ' : ''}${MOTOR.tidstekst(x.v ? PLAN.tidAf(r, x.v) : r.min)}</span><span class="s">${e(smagslinje(r, x.v))}</span>${x.mk ? `<span class="s mk">${e(x.mk)}</span>` : ''}`;
 window.ret = (r, x = {}) => x.g ? `<button class="ret" data-g="${x.g}" data-a="${e(x.a)}">${retInd(r, x)}</button>` : `<a class="ret" href="${x.h || '#/opskrift/' + r.id}">${retInd(r, x)}</a>`;
 window.retter = (rs, x = {}) => `<div>${rs.map(r => ret(r, typeof x === 'function' ? x(r) : x)).join('')}</div>`;
 /* rækker, der fører et sted hen. "!navn|a" kalder en handling */
@@ -35,6 +35,20 @@ window.video = (q) => 'https://www.youtube.com/results?search_query=' + encodeUR
 window.varmeord = (n) => ['', 'Laveste varme', 'Lav varme', 'Lav til middel', 'Middel varme', 'Middel varme', 'God middel varme', 'Høj varme', 'Meget høj varme', 'Fuld varme'][n] || '';
 /* komfuret i trin 1-9, ovnen i grader */
 window.varmeH = (s) => { if (s.tek === 'ovn') { const g = s.s.join(' ').match(/(\d{2,3}) °C/); return g && +g[1] >= 80 ? `Ovn ${g[1]} °C` : ''; } return s.varme ? s.varme + ' af 9' : ''; };
+/* ---------- tre niveauer ---------- */
+/* fagord i en tekst bliver til noget, man kan trykke på. Kun første gang hvert ord nævnes på siden */
+const FORMER = FAGORD.flatMap(([n, f], i) => f.split('|').map(x => [x, i])).sort((a, b) => b[0].length - a[0].length), FRE = new RegExp('(?<![\\p{L}])(' + FORMER.map(x => x[0]).join('|') + ')(?![\\p{L}])', 'giu'), FNR = Object.fromEntries(FORMER);
+window.fagord = (h, set = new Set()) => { let i = 0; return h.split(/(<[^>]+>)/).map(d => { if (d[0] === '<') { if (/^<(a|button)\b/.test(d)) i++; else if (/^<\/(a|button)>/.test(d)) i--; return d; } return i ? d : d.replace(FRE, (o) => { const k = FNR[o.toLowerCase()]; if (k === undefined || set.has(k)) return o; set.add(k); return `<button class="ord fg" data-g="fagord" data-a="${k}">${o}</button>`; }); }).join(''); };
+G.fagord = (k) => { const f = FAGORD[k]; ark(f[0], `<p class="led" style="margin:0 0 8px">${e(f[2])}</p>${raekke(video(f[0] + ' madlavning teknik'), 'Se det på video', 'Åbner en søgning på YouTube')}<div class="ln"></div>`); };
+/* tiden står under hvert niveau */
+window.nivTid = (r, n) => MOTOR.tidstekst(PLAN.tidAf(r, { niv: n })) + (UDGAVE(r, { niv: n }).steps.some(s => s.foer) ? ' og dagen før' : '');
+/* kun det, der skal bruges i dag, eller kun det, der hører til dagen før */
+const kunTrin = (b, st) => ({ ...b, ing: b.ing.filter(v => st.some(s => s.brugt.includes(v.id))).map(v => { const m = st.flatMap(s => (s.maal || []).filter(x => x[0] === v.id).map(x => x[1].replace(/ stk$/, '').replace(/ /g, '\u00a0'))); return m.length ? { ...v, txt: m.join(' + ') } : v; }) });
+window.iDag = (b) => b.foer && b.foer.length ? kunTrin(b, b.steps) : b;
+window.iGaar = (b) => { const t = Math.max(...b.foer.map(s => s.fra)); return { ...kunTrin(b, b.foer), steps: b.foer, foer: [], frem: 5, min: t + 5, act: b.foer.filter(s => !PLAN.erPassiv(s)).reduce((a, s) => a + s.min, 5) }; };
+window.nivvalg = (g, r, v, pre = '') => { const eget = Object.values(v.loft || {}).some(x => x !== +v.niv); return niv(g, NIVEAU.map((n, i) => [pre + i, n, nivTid(r, i)]), k => +String(k).split(',').pop() === +v.niv, 'Niveau') + (eget ? `<p class="sub mt">Dit eget mix: ${e(MOTOR.og(Object.entries(v.loft).filter(([, x]) => x !== +v.niv).map(([i, x]) => r.niv.dele[i][0].toLowerCase() + ' på ' + NIVEAU[x])))}.</p>` : ''); };
+/* skift niveau, og sig, hvad det gør ved indkøbslisten, hvis retten er på ugens plan */
+window.skiftNiv = (v, o, iUgen) => { const r = R(v.id), hjemme = (x) => S.hjemme[x.vareId] || PLAN.BASISVARER().has(x.vareId) || x.vareId === 'vand', før = new Set(bygR(r, v, true).ing.map(x => x.vareId)); Object.assign(v, o); gem(); const nye = bygR(r, v, true).ing.filter(x => !før.has(x.vareId) && !hjemme(x)); opdater(); if (iUgen && nye.length) besked(`På listen: ${MOTOR.og(nye.slice(0, 3).map(x => x.navn))}${nye.length > 3 ? ' og ' + (nye.length - 3) + ' til' : ''}`); };
 /* drikke: smag mod smag, og lidt ekstra til årstiden */
 window.drikTil = (r, n = 3) => { const sa = SA(), kold = /is|lime|agurk|hibiscus|bobler/i; return DRI.map(d => { let x = r.tr.reduce((a, t, i) => a + (d[3][t] || 0) * (i === 0 ? 1.4 : 1), 0); if (sa === 'vinter' && kold.test(d[0])) x -= .6; if (sa === 'sommer' && /varm|kakao|sort te/i.test(d[0])) x -= .8; if (d[0].toLowerCase().includes('rabarber') && sa !== 'forår') x -= 1.5; return { d, x }; }).sort((a, b) => b.x - a.x).slice(0, n).map(x => x.d); };
 /* varer i sæson en bestemt måned */
@@ -61,6 +75,10 @@ window.saesonvalg = () => { const nu = MOTOR.saesonNu(); return `<div class="sa"
 G.saeson = (s) => { S.nuSaeson = s === MOTOR.saesonNu() ? null : s; if (document.startViewTransition) document.startViewTransition(opdater); else opdater(); };
 /* øverste linje er tekst. Den store overskrift står i siden, den lille kommer frem, når man ruller */
 window.hoved = (t, x = '') => `<header class="bar"><span class="navn">${e(t)}</span>${x}<button data-g="søg">Søg</button></header><div class="sek"><h1>${e(t)}</h1></div>`;
-window.under = (t, x = '', o = {}) => `<header class="bar"><button data-g="tilbage">Tilbage</button><span class="navn">${e(t)}</span>${x}</header>${o.uden ? '' : `<div class="sek"><h1 class="under">${e(t)}</h1>${o.led ? `<p class="led">${e(o.led)}</p>` : ''}</div>`}`;
+/* lange sammensatte ord må kun deles, hvor delene mødes */
+window.delbar = (t) => e(t).replace(/(chokolade|hytteost|rabarber|jordbær|granatæble)(mousse|cookies|pandekager|lemonade|kerner)/gi, '$1\u00ad$2');
+/* "45 min, heraf 20 min med hænderne", men ikke når det er det samme */
+window.tidMed = (min, act, ved = 'med hænderne') => act >= min - 2 ? `${MOTOR.tidstekst(min)}, og du er i gang hele tiden` : `${MOTOR.tidstekst(min)}, heraf ${MOTOR.tidstekst(act)} ${ved}`;
+window.under = (t, x = '', o = {}) => `<header class="bar"><button data-g="tilbage">Tilbage</button><span class="navn">${e(t)}</span>${x}</header>${o.uden ? '' : `<div class="sek"><h1 class="under">${delbar(t)}</h1>${o.led ? `<p class="led">${e(o.led)}</p>` : ''}</div>`}`;
 G.fav = (id, el) => { const i = S.fav.indexOf(id); i < 0 ? S.fav.unshift(id) : S.fav.splice(i, 1); gem(); $$(`[data-g=fav][data-a="${id}"]`).forEach(x => { x.setAttribute('aria-pressed', i < 0); x.textContent = i < 0 ? 'Gemt' : 'Gem'; }); besked(i < 0 ? 'Gemt som favorit' : 'Fjernet fra favoritter'); };
 })();
