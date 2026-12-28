@@ -1,6 +1,6 @@
 # Madapp
 
-Personlig madapp på dansk: ugens madplan, 226 opskrifter efter årstid, indkøbsliste med lager, kokketilstand og 25 træningsmoduler. Den kører i browseren, virker uden net og gemmer alt på telefonen.
+Personlig madapp på dansk: ugens madplan, 302 opskrifter efter årstid, indkøbsliste med lager, kokketilstand og 25 træningsmoduler. Den kører i browseren, virker uden net og gemmer alt på telefonen.
 
 ## På iPhone
 

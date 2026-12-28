@@ -46,5 +46,7 @@ for (const r of retter) {
       const t = PLAN.tidsplan([{ r, b }], 1080); nej(1080 - t.start === u.min, navn + ' tidsplan ' + (1080 - t.start) + ' mod ' + u.min); if (niv) nej(st.concat(u.steps).some(s => s.ny), navn + ' intet nyt'); if (!niv) nej(!u.steps.some(s => s.ny || s.foer && !r.niv.nat), navn + ' God har nyt eller dagen før'); if (niv === 1) nej(r.niv.nat || !u.steps.some(s => s.foer), navn + ' Bedre har dagen før'); } }
   const tid = [0, 1, 2].map(n => UDGAVE(r, { niv: n })); console.log(id.padEnd(14) + tid.map(u => (u.min + ' min').padStart(8) + ' (' + u.act + ')').join('') + '  varer ' + tid.map(u => u.ing.length).join('/'));
 }
+/* rettens egne erstatninger skal gælde på alle tre niveauer */
+OPS.filter(r => r.niv && r.sub).forEach(r => [0, 1, 2].forEach(n => Object.keys(r.sub).forEach(k => nej((UDGAVE(r, { niv: n }).sub || {})[k] === r.sub[k], r.id + ' ' + n + ' mangler egen erstatning for ' + k))));
 console.log(retter.length + ' løftede retter, ' + blandinger + ' blandinger'); if (O.size) console.log('Bemærk ' + O.size + '\n' + [...O].slice(0, 30).join('\n'));
 console.log(F.size ? 'FEJL ' + F.size + '\n' + [...F].slice(0, 60).join('\n') : 'Alt i orden'); process.exit(F.size ? 1 : 0);
