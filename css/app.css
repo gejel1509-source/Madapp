@@ -154,3 +154,7 @@ details>summary{cursor:pointer;list-style:none;padding:15px 0;border-top:1px sol
 .kan small{line-height:1.4}
 .vej{overflow:hidden}@media(max-width:350px){.vej{padding-left:12px;padding-right:12px}}
 button[data-g=lagerVaelg]{min-width:48px;text-align:right}
+
+/* slet hele indkøbslisten, og hent ugens varer igen */
+.sletalt{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:4px}
+.sletalt .ord{min-height:48px;font-size:15px;color:var(--sub);text-align:left}
