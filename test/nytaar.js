@@ -3,17 +3,19 @@ global.window = global; const fs = require('fs'), path = require('path'), J = pa
 const N = NYTAAR, F = [], nej = (ok, t) => { if (!ok) F.push(t); }, kl = (m) => Math.floor(m / 60) + '.' + String(m % 60).padStart(2, '0'), alle = N.dage.flatMap(d => d.trin), RET = N.retter.map(r => r.id);
 /* form */
 nej(new Set(alle.map(s => s.id)).size === alle.length, 'to trin har samme id');
-alle.forEach(s => { ['id', 't', 'min', 'g', 'se', 'hv', 'galt', 'ord', 'krav'].forEach(f => nej(s[f] && s[f].length !== 0, s.id + ' mangler ' + f)); nej(!s.ret || RET.includes(s.ret), s.id + ' ukendt ret'); nej(!s.anret || RET.includes(s.anret), s.id + ' ukendt anretning'); nej(/\?$/.test(s.krav) || s.maal, s.id + ' kravet er ikke et spørgsmål'); if (s.ovn) nej(s.pas, s.id + ' ovntrin skal passe sig selv'); (s.ur || []).forEach(u => nej(s.g.concat(s.t).join(' ').includes(u + ' ') || s.id === 'ovnop', s.id + ' uret på ' + u + ' står ikke i teksten')); });
+alle.forEach(s => { ['id', 't', 'min', 'g', 'se', 'hv', 'galt', 'ord', 'krav'].forEach(f => nej(s[f] && s[f].length !== 0, s.id + ' mangler ' + f)); nej(!s.ret || RET.includes(s.ret), s.id + ' ukendt ret'); nej(!s.anret || RET.includes(s.anret), s.id + ' ukendt anretning'); nej(/\?$/.test(s.krav) || s.maal, s.id + ' kravet er ikke et spørgsmål'); if (s.ovn) nej(s.pas, s.id + ' ovntrin skal passe sig selv'); (s.ur || []).forEach(u => nej(s.g.concat(s.t).join(' ').includes(u + ' ') , s.id + ' uret på ' + u + ' står ikke i teksten')); });
 N.dage.forEach((d, i) => { nej(d.dato === `2026-12-${28 + i}`, 'dato'); nej(d.tale && d.dom, 'tale og dom'); });
 N.retter.forEach(r => { nej(FOTOS[r.foto], r.id + ' foto'); r.pl.forEach(q => nej(TALLERKEN.FORM.includes(q[0]), r.id + ' ukendt form ' + q[0])); const s = alle.find(x => x.server && x.ret === r.id); nej(s && s.kl === r.kl, r.id + ' serveres på et andet tidspunkt end menuen siger'); });
 /* nytårsaften: to hænder, én ovn, fire zoner */
 const D = N.dage[3].trin, akt = D.filter(s => !s.pas);
 D.forEach((s, i) => { nej(s.kl, s.id + ' mangler klokkeslæt'); if (i) nej(s.kl >= D[i - 1].kl, s.id + ' står i forkert rækkefølge'); });
 akt.forEach((s, i) => { const n = akt[i + 1]; if (n) nej(s.kl + s.min <= n.kl, `${s.id} slutter ${kl(s.kl + s.min)}, men ${n.id} begynder ${kl(n.kl)}`); });
-for (let m = 540; m < 1300; m++) { const z = D.filter(s => s.kl <= m && s.kl + s.min > m).reduce((a, s) => a + (s.zone || 0), 0) + (m >= 1200 && m < 1240 ? 1 : 0); nej(z <= 4, 'for mange zoner ' + kl(m)); }
-const fid = (id) => D.find(s => s.id === id), ov = fid('annaovn'), sv = fid('sousvide');
+for (let m = 540; m < 1300; m++) { const z = D.filter(s => s.kl <= m && s.kl + s.min > m).reduce((a, s) => a + (s.zone || 0), 0) + (m >= 1205 && m < 1233 ? 1 : 0); nej(z <= 4, 'for mange zoner ' + kl(m)); }
+const fid = (id) => D.find(s => s.id === id), ov = fid('annaovn'), sv = fid('boefovn');
 nej(ov.kl + ov.min <= fid('annaud').kl, 'kartoflerne er ikke færdige, når de skal vendes'); nej(ov.ur.reduce((a, b) => a + b) === ov.min, 'ovntiden er ikke summen af urene');
-nej(sv.kl + sv.min <= fid('tor').kl && fid('tor').kl - sv.kl <= 240 && sv.min >= 120, 'bøfferne i vand: 2 til 4 timer'); nej(fid('s2').kl + 0 && 1260 - sv.kl <= 240, 'kl. 21 er stadig under fire timer');
+/* bøfferne: ovnen skal være ledig, 48 grader ud, 55 grader på panden, og intet vandbad */
+nej(sv.kl + sv.min === fid('ovnop').kl && fid('maalovn').kl === sv.kl + sv.ur[0] + 2 && sv.ovn === 100, 'bøffernes tid i ovnen'); nej(fid('lunblinis').kl + 8 < sv.kl, 'blinis skal ud, før ovnen er 100 grader'); nej(fid('ovnop').maal[0] === 48 && fid('brun').maal[0] === 55, 'måling'); nej(fid('hvil').kl - fid('ovnop').kl >= 20, 'kartoflerne skal blive sprøde'); alle.filter(s => s.maal).forEach(s => nej(s.svar && s.svar.length === 3, s.id + ' svar')); nej(!/sous|\bstav|vakuum|i vandet til/i.test(JSON.stringify(N)), 'sous vide i menuen');
+const ov2 = D.filter(s => s.ovn); ov2.forEach((s, i) => { const n = ov2[i + 1]; if (n) nej(s.kl + s.min <= n.kl, 'to temperaturer i ovnen'); });
 /* laksen: to døgn i salt */
 nej((new Date('2026-12-31T09:00') - new Date('2026-12-29T09:00')) / 36e5 === 48, 'to døgn');
 /* indkøb mod brug */
