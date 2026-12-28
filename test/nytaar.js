@@ -18,8 +18,8 @@ nej(sv.kl + sv.min === fid('ovnop').kl && fid('maalovn').kl === sv.kl + sv.ur[0]
 nej(fid('anna').g.some(t => /15\.50: Tænd ovnen på 200/.test(t)) && ov.kl - 950 >= 25, 'ovnen skal forvarmes'); nej(D.filter(s => s.kl < sv.kl && s.g.some(t => /på en rist/.test(t))).length === 0, 'ovnens rist er optaget af bøfferne'); nej(/køkkenvægt/.test(N.dage[0].trin.find(s => s.id === 'grej').g.join()), 'vægt');
 nej(!alle.some(s => s.link && s.link[0].startsWith('#/opskrift')), 'link til en opskrift med andre mængder'); nej(!/vasken/.test(fid('ovnop').g[3].split('.')[0]), 'vasken skal være fri'); ['laksop', 'skaertatar', 'tor', 'hvil'].concat('saltboef').forEach(i => nej(/[Vv]ask hænder/.test(alle.find(s => s.id === i).g.join()), i + ' håndvask'));
 const ov2 = D.filter(s => s.ovn); ov2.forEach((s, i) => { const n = ov2[i + 1]; if (n) nej(s.kl + s.min <= n.kl, 'to temperaturer i ovnen'); });
-/* laksen: to døgn i salt */
-nej((new Date('2026-12-31T09:00') - new Date('2026-12-29T09:00')) / 36e5 === 48, 'to døgn');
+/* laksen: frosset før sidste dato, et døgn i salt */
+nej(N.dage[2].trin[0].id === 'grav' && N.dage[1].trin.some(s => /laks op af/.test(s.t)) && N.dage[0].trin.some(s => s.id === 'laksfrys'), 'laks: frys mandag, op tirsdag, salt onsdag'); nej(!/to døgn|tør op i nat|oghvede[^m]/.test(JSON.stringify(N)), 'gammel plan for laks eller mel');
 /* indkøb mod brug */
 const br = (id, v) => (alle.find(s => s.id === id).brug.find(b => b[0] === v) || [])[1];
 const K = Object.fromEntries(N.koeb.flatMap(([, xs]) => xs).map(x => [x[0], x])), SUM = {}, HAR = {}, FAST = { ribeye: 6, striploin: 350 }, EJ = { korn: 1, kviste: 1 };
@@ -29,7 +29,7 @@ nej(N.dage.slice(0, 3).flatMap(d => d.trin).every(s => !(s.brug || []).some(b =>
 Object.entries(SUM).forEach(([v, m]) => { nej(m <= K[v][2], `${v}: bruger ${m} ${K[v][3]}, men listen har ${K[v][2]}`); }); nej(HAR['pasteuriserede æggeblommer'] === 180 && HAR['pasteuriserede æggehvider'] === 35, 'æg ' + JSON.stringify(HAR)); nej(!/friske? æg|del seks æg|'æg'/i.test(JSON.stringify(N)), 'hele æg i menuen'); nej(SUM['smør'] === 720, 'smør ' + SUM['smør']);
 Object.keys(K).forEach(v => { if (!['is', 'film', 'bearnaise', 'poser', 'rulle', 'papir', 'æblemost', 'danskvand', 'grøn te', 'rødbedesaft', 'druesaft', 'sort te'].includes(v)) nej(alle.some(s => (s.brug || []).some(b => b[0] === v)), v + ' købes, men bruges ikke'); });
 /* salt: laks 5 %, bøf 1 %, kartofler omkring 1 % */
-nej(br('grav', 'fint salt') / 500 === .05, 'laksens salt'); nej(br('saltboef', 'fint salt') / 2100 === .01, 'bøffernes salt');
+nej(Math.abs(br('grav', 'fint salt') / K.laks[2] - .05) < .002 && br('grav', 'sukker') === 30, 'laksens salt'); nej(br('saltboef', 'fint salt') / 2100 === .01, 'bøffernes salt');
 /* sprog: korte sætninger, ingen fremmede tegn, ingen fravalgte varer nævnt */
 nej(alle.filter(s => /isvand/.test(s.g.join())).length === 2 && K.is, 'isvand uden is på listen'); nej(!/film/i.test(JSON.stringify(N.dage)) || K.film, 'film mangler på listen'); Object.entries(N.har).forEach(([v, m]) => nej(HAR[v] * 2 <= m, v + ' reserve')); nej(N.udsolgt.length >= 8, 'erstatninger');
 const tekst = [...alle.flatMap(s => s.fra || []), ...N.hjemme.flatMap(x => x.slice(1)), ...N.udsolgt.flat(), N.led, N.hent, N.sikker, ...N.dage.flatMap(d => [d.tale, d.dom, d.t, d.u]), ...N.retter.flatMap(r => [r.t, r.s, r.hv, ...r.an]), ...alle.flatMap(s => [s.t, ...s.g, s.se, s.hv, s.galt, s.ord, s.krav])]; let saet = 0;
