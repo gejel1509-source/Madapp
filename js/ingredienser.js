@@ -53,6 +53,7 @@ laurbær|laurbærblade|krydderi|aroma||laurbær|timian~2~Et par kviste giver sam
 salat|sprød salat|grønt|friskhed sprød|250|salat|spidskål~0.8~Snit den helt fint.;agurk~1~Giver den samme sprøde friskhed.;rucola~0.6~Mere pebret.
 kylling, hel|hel kylling|kød|protein umami|1400|hel kylling|kyllingeoverlår~0.8~Steg i 40-45 minutter til mindst 75 °C i midten.;kyllingelår~0.8~Steg i 45-50 minutter til mindst 75 °C.;knoldselleri~0.7~Vegetarisk. Bag den hel i 90 minutter.
 kyllingeoverlår|kyllingeoverlår uden ben|kød|protein umami||kyllingeoverlår|kyllingebryst~1~Tørrer hurtigere ud. Tag det af ved 75 °C.;fast tofu~1~Pres vandet ud, og steg den gylden.;kikærter~0.9~Dryp dem af, og giv dem 10 minutter.
+overlår med skind|kyllingeoverlår med skind og ben|kød|protein umami||kyllingeoverlår|kyllingelår~1.2~Hele lår. Giv dem længere tid, til de er 80 °C ved benet.;kyllingeoverlår~0.8~Uden ben og skind. Hurtigere færdige, men intet sprødt skind.;kyllingebryst~0.8~Intet sprødt skind. Tag det af ved 75 °C.
 kyllingelår|kyllingelår|kød|protein umami||kyllingelår|kyllingeoverlår~0.8~Uden ben er de hurtigere færdige.;kyllingebryst~0.8~Kortere tid. 75 °C i midten.;knoldselleri~1~Vegetarisk, bag i tykke skiver.
 kyllingebryst|kyllingebryst|kød|protein||kyllingebryst|kyllingeoverlår~1~Mere saftigt og sværere at overstege.;fast tofu~1~Pres og steg gylden.;kalkunbryst~1~Lidt mere tørt.
 kyllingeskrog|kyllingeskrog og vinger|kød|umami fylde||kyllingevinger|kyllingelår~0.8~Mere kød, lidt mindre gelatine.;kalvekød med ben~1~Neutral og fyldig. Skal simre i 6 timer.;champignon~0.6~Vegetarisk. Brun dem hårdt og simr 45 minutter.
@@ -60,13 +61,14 @@ hakket oksekød|hakket oksekød 8-12 %|kød|protein umami fedt||hakket oksekød|
 hakket svinekød|hakket svine- og kalvekød|kød|protein umami fedt||hakket grisekød|hakket oksekød~1~Kraftigere smag og lidt tørrere. Tilsæt lidt mere væde.;hakket kylling~1~Mildere. 75 °C i midten.;fast tofu~1~Smuldr den, og steg den gylden.
 hakket kylling|hakket kylling|kød|protein||hakket kylling|hakket svinekød~1~Federe og mere saftigt.;fast tofu~1~Smuldr den, og steg den hårdt.;champignon~1.2~Finhak og brun dem.
 svinekæber|svinekæber|kød|protein umami fylde||svinekæber|oksekæber~1~Kraftigere. Giv 1 time mere.;nakkefilet~1~Skær i store stykker. Lidt federe.;knoldselleri~1~Vegetarisk, i store stykker i 50 minutter.
-flæsk|flæsk i skiver|kød|protein fedt sprød||stegeflæsk|nakkekotelet~1~Mindre sprød, mere kødfuld.;bacon~0.8~Meget mere salt. Drop saltet.;østershatte~1~Steg dem sprøde i olie.
+flæsk|stegeflæsk|kød|protein fedt sprød||stegeflæsk|nakkekotelet~1~Mindre sprød, mere kødfuld.;bacon~0.8~Meget mere salt. Drop saltet.;østershatte~1~Steg dem sprøde i olie.
+flæsk i ét stykke|flæsk i ét stykke, med svær|kød|protein fedt||flæsk|nakkefilet~1~Magrere og uden svær. Samme tid.;svinekam med svær~1~Meget magrere. Tag den af ved 65 °C.
 bacon|bacon|kød|salt umami fedt||bacon|pancetta~1~Mindre røget.;champignon~1.3~Steg dem hårdt og tilsæt lidt ekstra salt.;kapers~0.2~Salt bid uden fedtet. Tilsæt en spsk olie.
 bøf|bøf (entrecote eller filet)|kød|protein umami||oksesteak|nakkekotelet~1~Svinekød. Steg til 65 °C.;kyllingebryst~1~Steg til 75 °C.;portobello~1~Steg i 4 minutter på hver side.
 andebryst|andebryst|kød|protein fedt umami||andebryst|bøf~1~Kom fedt på panden, og steg varmere fra start.;kyllingebryst~1~Med skind. Steg til 75 °C.;nakkefilet~1~Steg hel til 65 °C.
 laks|laksefilet med skind|fisk|protein fedt||laksefilet|ørred~1~Næsten samme smag. Tyndere, så kortere tid.;torsk~1~Magrere og mere sart. Vend den kun én gang.;fast tofu~1~Pres og steg gylden.
 torsk|torskefilet|fisk|protein||torskefilet|kuller~1~Næsten identisk.;laks~1~Federe og kraftigere.;knoldselleri~1.2~Vegetarisk, bag i tykke skiver.
-rejer|rejer, rå|fisk|protein sødme||rejer|kyllingebryst~1~Tynde strimler, 4 minutter til 75 °C.;fast tofu~1~Steg sprød.;torsk~1~Store tern, kom i til sidst.
+rejer|rå rejer|fisk|protein sødme||rejer|kyllingebryst~1~Tynde strimler, 4 minutter til 75 °C.;fast tofu~1~Steg sprød.;torsk~1~Store tern, kom i til sidst.
 fast tofu|fast tofu|kolonial|protein||tofu|kikærter~1~Mere nøddeagtige, og ingen stegeskorpe.;kyllingebryst~1~Skær i tern, og steg til 75 °C.;paneer~1~Holder faconen og er mere salt.
 æg|æg|mejeri|protein fylde|58|æg|silketofu~60~Cremet, men uden æggesmag.~g;kikærter~60~Giver protein og fylde.~g;feta~40~Salt og cremet i stedet.~g
 smør|smør|mejeri|fedt|||olivenolie~0.8~Mindre rund. Kan ikke brunes.;rapsolie~0.8~Neutral.;ghee~0.8~Tåler højere varme.;plantemargarine~1~Uden mælk. Bruner ikke på samme måde.

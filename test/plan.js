@@ -1,6 +1,6 @@
 /* Kør: node test/plan.js [-v]  - madplan, indkøb, arbejdsplan og tilbud over et helt år */
 const fs = require('fs'), path = require('path'); global.window = global;
-for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(path.join(__dirname, '../js')).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5)), 'laer', 'motor', 'ekstra', 'plan']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
+for (const f of ['ingredienser', 'ingredienser2', 'saeson', 'opskrifter', 'opskrifter2', 'opskrifter3', 'opskrifter4', 'opskrifter5', 'fagord', 'niveau', 'byggesten', ...fs.readdirSync(path.join(__dirname, '../js')).filter(x => /^loeft\d+\.js$/.test(x)).map(x => x.slice(0, -3)).sort((a, b) => a.slice(5) - b.slice(5)), 'laer', 'antal', 'motor', 'ekstra', 'plan']) (0, eval)(fs.readFileSync(path.join(__dirname, '../js/' + f + '.js'), 'utf8'));
 const F = []; const nej = (b, t) => b || F.push(t); const prof = { p: 2, madpakke: 1, tid: 40, weekend: 200, dag: 0, styrke: 'mild', fravalg: ['svampe'] };
 const ugedag = ['søn', 'man', 'tir', 'ons', 'tor', 'fre', 'lør']; let sidst = [], uger = 0, spild = 0, spar = 0, spild0 = 0; const talt = {};
 for (let u = 0; u < 52; u++) {

@@ -15,7 +15,7 @@ fusilli|fusilli|kolonial|fylde||pasta|penne~1~Samme tid.;farfalle~1~Lidt kortere
 ricottasalata|ricotta salata|mejeri|salt|||feta~0.8~Mere syrlig og salt.;parmesan~0.6~Mere umami.;pecorino~0.6~Skarpere.
 salvie|frisk salvie|grønt|aroma||salvie|timian~0.7~Mildere.;rosmarin~0.5~Skarpere.;tørret salvie~0.2~Kom den i tidligt.~tsk
 hvide bønner|hvide bønner på dåse|kolonial|protein fylde||hvide bønner|kikærter~1~Fastere.;kidneybønner~1~Mere kødfulde.;linser~0.5~Tørre linser. Kog dem med.
-oksebov|oksebov i stykker|kød|protein umami||oksebov|oksekæber~1~Endnu mere gelatine. Giv 1 time mere.;svinekæber~1~Kortere tid, ca. 2 timer.;champignon~1~Vegetarisk. Kog kun i 45 minutter.
+oksebov|oksebov|kød|protein umami||oksebov|oksekæber~1~Endnu mere gelatine. Giv 1 time mere.;svinekæber~1~Kortere tid, ca. 2 timer.;champignon~1~Vegetarisk. Kog kun i 45 minutter.
 sorte oliven|sorte oliven|kolonial|salt fedt|||grønne oliven~1~Skarpere.;kapers~0.4~Mere syre.;soltørrede tomater~0.8~Sødere.
 grønne oliven|grønne oliven|kolonial|salt fedt|||sorte oliven~1~Rundere.;kapers~0.4~Mere syre.;cornichoner~0.8~Sprødere.
 risnudler|risnudler|kolonial|fylde||risnudler|glasnudler~0.8~Glattere og mere seje.;nudler~1~Hvedenudler. Kog dem for sig.;spaghetti~1~Kog den lige under mør.
@@ -93,7 +93,7 @@ window.BASIS = { hvidløg: 'fed', hvidløgspulver: 'tsk', chili: 'stk', citron: 
   chiliflager: 'tsk', oregano: 'tsk', 'tørret timian': 'tsk', laurbær: 'stk', burgerboller: 'stk', tortillas: 'stk', ansjos: 'stk', fiskesauce: 'spsk', kapers: 'spsk', tørgær: 'tsk', tarteletter: 'stk', gyozaplader: 'stk',
   tamarindpasta: 'spsk', limeblade: 'stk', pitabrød: 'stk', rispapir: 'stk', husblas: 'blade', stjerneanis: 'stk', kanelstang: 'stk', 'store tortillas': 'stk' };
 laesIng(`
-pancetta|pancetta i tern|kød|umami salt fedt||pancetta|bacon~0.8~Røget, så smagen bliver mere dansk end italiensk. Skru lidt ned for saltet.;flæsk~1~Skær det i små tern, og salt det let.;kogt skinke~1~Magrere. Kom en skefuld olie mere i gryden.
+pancetta|pancetta|kød|umami salt fedt||pancetta|bacon~0.8~Røget, så smagen bliver mere dansk end italiensk. Skru lidt ned for saltet.;flæsk~1~Skær det i små tern, og salt det let.;kogt skinke~1~Magrere. Kom en skefuld olie mere i gryden.
 flagesalt|flagesalt|krydderi|salt||flagesalt|salt~0.5~Finere korn fylder mindre. Brug kun halvdelen.;groft salt~0.6~Knus det let mellem fingrene.;urtesalt~0.6~Giver lidt ekstra smag. Drys forsigtigt.
 karse|karse|grønt|friskhed||karse|purløg~1~Mild løgsmag i stedet for peber.;radise~2~Fint hakket. Samme skarpe bid.;kørvel~0.7~Mildere og lidt sødere.
 `);
@@ -120,7 +120,7 @@ culotte|okseculotte|kød|protein fedt||culottesteg|oksetyksteg~1~Magrere. Skær 
 spareribs|spareribs|kød|protein fedt||spareribs|flæsk~0.6~I skiver. Samme tid.;nakkefilet~0.6~I tykke skiver. Samme tid.;kyllingelår~0.8~Færdige på halvdelen af tiden.
 svinelever|svinelever|kød|umami||svinelever|kalvelever~1~Mildere og finere.;kyllingelever~1~Mildere. Fjern senerne.
 kalveschnitzel|kalveschnitzler|kød|protein|130|kalveschnitzel|svinemørbrad~1~Skær i tykke skiver, og bank dem flade.;kyllingebryst~1~Flæk dem, og bank dem flade. Skal nå 75 °C.;svineschnitzler~1~Billigere og næsten lige så møre.
-nori|noritang i plader|kolonial|umami|3|nori|rispapir~1~Fugt det først. Uden smag af hav.;tynd omelet~1~Rul risene i en kold, tynd omelet.
+nori|noritang|kolonial|umami|3|nori|rispapir~1~Fugt det først. Uden smag af hav.;tynd omelet~1~Rul risene i en kold, tynd omelet.
 wasabi|wasabi|kolonial|stærk||wasabi|peberrod~2~Samme skarphed i næsen. Riv den fint.;sennep~1~Rundere. Brug den stærkeste, du har.
 flødeost|flødeost naturel|mejeri|fedt syre||flødeost naturel|mascarpone~1~Sødere og federe. Kom lidt citron i.;ricotta~1~Lettere og mere grynet.;skyr~1~Magrere og mere syrlig. Dræn den først.
 ricotta|ricotta|mejeri|fylde||ricotta|hytteost~1~Blend den helt glat, og dræn den.;mascarpone~0.8~Federe og sødere.;græsk yoghurt~1~Mere syre. Dræn den natten over.

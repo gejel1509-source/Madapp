@@ -63,7 +63,7 @@ window.OPS.push(
  why:'Salt trækker saften ud, før du blender, og olien emulgerer suppen, så den bliver cremet og lys.',
  ing:[['tomat',800,'g','!'],['agurk',200,'g'],['rød peberfrugt',150,'g'],['rødløg',30,'g'],['hvidløg',1,'fed'],['salt',1.5,'tsk'],['brød',50,'g'],['rødvinseddike',2,'spsk'],['olivenolie',80,'ml']],
  steps:[['Marinér','hvil',0,25,'Skær [tomat+agurk+rød peberfrugt+rødløg+hvidløg] groft, og vend det med [salt+brød].','Brug helt modne tomater. Uden dem er det en anden ret.'],
- ['Blend','blend',0,5,'Blend med [rødvinseddike], og hæld [olivenolie] i i en tynd stråle.|Si den, hvis du vil have den helt glat.',''],
+ ['Blend','blend',0,5,'Blend med [rødvinseddike], og tilsæt [olivenolie] i en tynd stråle.|Si den, hvis du vil have den helt glat.',''],
  ['Køl','køl',0,105,'Stil på køl i mindst 1½ time, og smag til igen.','Kulde dæmper salt. Den skal næsten altid have lidt mere.']]},
 {id:'paella',t:'Paella med kylling og bønner',k:'Spansk',c:['weekend','gæster'],l:3,p:4,min:75,act:45,tr:['umami','salt'],pic:'pan:#e0a02a|chunks,bønner,citron',
  why:'Fra fonden er i, må du ikke røre. Så dannes der socarrat, den sprøde bund, som er hele pointen.',

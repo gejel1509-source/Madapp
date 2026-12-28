@@ -63,7 +63,7 @@ const byg = (r, nv) => {
   const plan = planlaeg(dele, an), sum = {}, brug = {};
   const tael = (t, i) => varerI(t).forEach(([id, m, u]) => { sum[id] = plus(id, sum[id], [m, u]); (brug[id] = brug[id] || {})[i] = plus(id, brug[id][i], [m, u]); });
   dele.forEach((d, i) => d.t.forEach(s => tael(s[4], i))); tael(an[4], -1);
-  const ing = Object.keys(sum).map(id => [id, Math.round(sum[id][0] * 1000) / 1000, sum[id][1], N.hoved.includes(id) ? '!' : undefined]).sort((a, b) => (b[3] === '!') - (a[3] === '!'));
+  const ing = Object.keys(sum).map(id => [id, Math.round(sum[id][0] * 1000) / 1000, sum[id][1], N.hoved.includes(id) || id === 'overlår med skind' || id === 'flæsk i ét stykke' && N.hoved.includes('flæsk') ? '!' : undefined]).sort((a, b) => (b[3] === '!') - (a[3] === '!'));
   const i_alt = Math.max(...plan.map(x => x.fra)), frem = 5 + (5 - i_alt % 5) % 5;
   /* nyt i forhold til niveauet under: trin, som ikke fandtes, og varer, der ikke var brug for */
   const nogle = (s) => s[4].replace(/@[\d.]+ ?[a-z]+/g, ''), gammel = new Set(), gvarer = new Set();

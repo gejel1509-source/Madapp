@@ -3,7 +3,7 @@
 const B = BYGGESTEN;
 
 /* ---------- Panzanella ---------- */
-{ const salt = (g, x) => GIV('tomat', P(['Salt tomaterne', 'hvil', 0, 17, `Skær [tomat@${g}g] i grove stykker${x}, og vend dem med [salt@1tsk] i en si over en skål. Lad dem stå i 15 minutter.`, 'Der er mindst en halv deciliter saft i skålen.', 'Saltet trækker saften ud, og den er den bedste del af hele retten. Den bliver til dressing.', 'Er der ingen saft, er tomaterne for tørre. Mos to af dem.']));
+{ const salt = (g, x) => GIV('tomat', P(['Salt tomaterne', 'hvil', 0, 17, `Skær [tomat@${g}g] i grove stykker${x}, og vend dem med [salt@1tsk] i en si over en skål. Lad dem stå i 15 minutter.`, 'Der er mindst ½ dl saft i skålen.', 'Saltet trækker saften ud, og den er den bedste del af hele retten. Den bliver til dressing.', 'Er der ingen saft, er tomaterne for tørre. Mos to af dem.']));
 loeft('panzanella', {
   t: ['Panzanella med modne tomater', 'Panzanella med ristede tomater, mozzarella og sprødt brød', 'Panzanella med tomat i tre udgaver og mozzarellacreme'],
   s: ['Modne tomater og brød, der suger saften', 'Rå og ristet tomat på samme gaffel', 'Rå tomat, bagt tomat og klar tomatsaft med luftig creme'],
