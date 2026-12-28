@@ -15,6 +15,7 @@ const fid = (id) => D.find(s => s.id === id), ov = fid('annaovn'), sv = fid('boe
 nej(ov.kl + ov.min <= fid('annaud').kl, 'kartoflerne er ikke færdige, når de skal vendes'); nej(ov.ur.reduce((a, b) => a + b) === ov.min, 'ovntiden er ikke summen af urene');
 /* bøfferne: ovnen skal være ledig, 48 grader ud, 55 grader på panden, og intet vandbad */
 nej(sv.kl + sv.min === fid('ovnop').kl && fid('maalovn').kl === sv.kl + sv.ur[0] + 2 && sv.ovn === 100, 'bøffernes tid i ovnen'); nej(fid('lunblinis').kl + 8 < sv.kl, 'blinis skal ud, før ovnen er 100 grader'); nej(fid('ovnop').maal[0] === 48 && fid('brun').maal[0] === 55, 'måling'); nej(fid('hvil').kl - fid('ovnop').kl >= 20, 'kartoflerne skal blive sprøde'); alle.filter(s => s.maal).forEach(s => nej(s.svar && s.svar.length === 3, s.id + ' svar')); nej(!/sous|\bstav|vakuum|i vandet til/i.test(JSON.stringify(N)), 'sous vide i menuen');
+nej(fid('anna').g.some(t => /15\.50: Tænd ovnen på 200/.test(t)) && ov.kl - 950 >= 25, 'ovnen skal forvarmes'); nej(D.filter(s => s.kl < sv.kl && s.g.some(t => /på en rist/.test(t))).length === 0, 'ovnens rist er optaget af bøfferne'); nej(/køkkenvægt/.test(N.dage[0].trin.find(s => s.id === 'grej').g.join()), 'vægt');
 const ov2 = D.filter(s => s.ovn); ov2.forEach((s, i) => { const n = ov2[i + 1]; if (n) nej(s.kl + s.min <= n.kl, 'to temperaturer i ovnen'); });
 /* laksen: to døgn i salt */
 nej((new Date('2026-12-31T09:00') - new Date('2026-12-29T09:00')) / 36e5 === 48, 'to døgn');
