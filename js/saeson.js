@@ -16,6 +16,7 @@ fennikel|fennikel|grønt|friskhed sprød|250|fennikel|selleri~1~Bladselleri i ty
 medister|medisterpølse|kød|protein fedt||medister|røget pølse~0.8~Skal kun varmes og brunes.;frikadellefars~1~Form den til aflange boller.;vegetariske pølser~1~Skal kun steges igennem.
 hvidkål|hvidkål|grønt|sprød sødme|1200|hvidkål|spidskål~1~Bliver hurtigere mør.;savojkål~1~Mere smag.;grønkål~0.8~Mørkere og kraftigere.
 hindbær|friske hindbær|grønt|syre sødme||hindbær|bær~1~Fra frost: kog dem i 1 minut, og køl dem.;jordbær~1~Sødere. Skær dem i halve.;blåbær~1~Mindre syre. Tilsæt lidt citron.
+svesker|svesker|kolonial|sødme syre|||dadler~0.8~Sødere og mindre syrlige.;abrikoser, tørrede~1~Lysere og mere syrlige.;rosiner~0.8~Mindre og sødere.
 rosiner|rosiner|kolonial|sødme|||tørret frugt~1~Hak den fint.;tranebær, tørrede~1~Mere syre.;dadler~1~Hakkede. Sødere.
 nelliker|hele nelliker|krydderi|aroma|||allehånde~1~Hele korn. Mildere.;stjerneanis~0.3~Lakridsagtig. Én er nok.;kanelstang~0.3~Varm og sød. Brug en lille stang.;muskatnød~0.3~Varm og krydret. Riv lidt ad gangen.
 danskvand|danskvand|drikke|friskhed|||tonicvand~1~Bitter og sødere. Skru ned for sukkeret.;ginger ale~1~Sødere. Skru ned for sukkeret.
