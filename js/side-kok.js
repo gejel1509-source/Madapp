@@ -11,8 +11,9 @@ const ring = () => { if (!lyd) return; try { [0, .22, .44].forEach((d, i) => { c
 const mmss = (s) => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s % 60).padStart(2, '0'); };
 let sidstRing = 0;
 const ureH = () => { const nu = Date.now(); return S.ure.map((u, i) => { const r = (u.slut - nu) / 1000, slut = r <= 0; return `<div class="ur ${slut ? 'slut' : ''}"><span>${e(u.navn)}</span><b>${slut ? 'Nu' : mmss(r)}</b>${knap('urMere', i, slut ? 'Sluk' : 'Ret', '', `aria-label="${slut ? 'Sluk ur' : 'Ret ur'}"`)}</div>`; }).join(''); };
-const slag = () => { const h = dlg && $('.ure', dlg); if (h) { const t = ureH(); if (h.innerHTML !== t) h.innerHTML = t; } if (S.ure.some(u => u.slut <= Date.now()) && Date.now() - sidstRing > 2400) { sidstRing = Date.now(); ring(); } if (!S.ure.length && !dlg) { clearInterval(tik); tik = null; } };
+const slag = () => { $$('.ure').forEach(h => { const t = ureH(); if (h.innerHTML !== t) h.innerHTML = t; }); if (S.ure.some(u => u.slut <= Date.now()) && Date.now() - sidstRing > 2400) { sidstRing = Date.now(); ring(); } if (!S.ure.length && !dlg) { clearInterval(tik); tik = null; } };
 const startTik = () => { if (!tik) tik = setInterval(slag, 500); };
+window.UREH = ureH; window.lydKlar = lydKlar;
 window.startUr = (navn, min) => { lydKlar(); S.ure.push({ navn, slut: Date.now() + min * 6e4, dur: min * 60 }); gem(); startTik(); slag(); besked('Uret går: ' + MOTOR.tidstekst(min)); };
 G.ur = (a) => { const [m, ...n] = a.split('|'); startUr(n.join('|'), +m); };
 G.urMere = (i) => { const u = S.ure[i]; if (!u) return; if (u.slut <= Date.now()) { S.ure.splice(i, 1); gem(); slag(); return; } ark(u.navn, `<div class="rk">${knap('urPlus', i + ',1', '1 min mere')}${knap('urPlus', i + ',5', '5 min mere')}</div>${knap('urStop', i, 'Stop uret', 'kn bred fare mt')}`); };

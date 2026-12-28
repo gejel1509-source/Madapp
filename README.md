@@ -33,6 +33,7 @@ Før en ny version:
 
 ```
 node test/tjek.js                 # alle opskrifter og varianter
+node test/nytaar.js              # nytårsmenuen: hænder, ovn, kogezoner, klokkeslæt og indkøb
 node test/niveau.js               # tre niveauer: varer, trin, tider og alle blandinger af dele
 node test/plan.js                 # 52 ugers madplan
 node test/app.js                  # hele forløbet i en browser (kræver Playwright og en server på port 8123)

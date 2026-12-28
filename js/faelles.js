@@ -98,7 +98,7 @@ G.saeson = (s) => { S.nuSaeson = s === MOTOR.saesonNu() ? null : s; if (document
 /* øverste linje er tekst. Den store overskrift står i siden, den lille kommer frem, når man ruller */
 window.hoved = (t, x = '') => `<header class="bar"><span class="navn">${e(t)}</span>${x}<button data-g="søg">Søg</button></header><div class="sek"><h1>${e(t)}</h1></div>`;
 /* lange sammensatte ord må kun deles, hvor delene mødes */
-window.delbar = (t) => e(t).replace(/(chokolade|hytteost|rabarber|jordbær|granatæble|hokkaido|hasselnødde|hvidløgs|peberrods|smørdampede|blomkåls|jordskokke|kartoffel|lamme|fiske)(mousse|cookies|pandekager|lemonade|kerner|græskar|olie|mayo|suppe|salat|puré|frikadeller)/gi, '$1\u00ad$2');
+window.delbar = (t) => e(t).replace(/(chokolade|hytteost|rabarber|jordbær|granatæble|hokkaido|hasselnødde|hvidløgs|peberrods|smørdampede|blomkåls|jordskokke|kartoffel|lamme|fiske|estragon|reje)(mousse|mayonnaise|creme|chips|cookies|pandekager|lemonade|kerner|græskar|olie|mayo|suppe|salat|puré|frikadeller)/gi, '$1\u00ad$2');
 /* "45 min, heraf 20 min med hænderne", men ikke når det er det samme */
 window.tidMed = (min, act, ved = 'med hænderne') => act >= min - 2 ? `${MOTOR.tidstekst(min)}, og du er i gang hele tiden` : `${MOTOR.tidstekst(min)}, heraf ${MOTOR.tidstekst(act)} ${ved}`;
 window.under = (t, x = '', o = {}) => `<header class="bar"><button data-g="tilbage">Tilbage</button><span class="navn">${e(t)}</span>${x}</header>${top1(o.foto)}${o.uden ? '' : `<div class="sek"><h1 class="under">${delbar(t)}</h1>${o.led ? `<p class="led">${e(o.led)}</p>` : ''}</div>`}`;

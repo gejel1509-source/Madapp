@@ -8,7 +8,7 @@ window.OLIEMETODE = {
 /* [id, navn, foto, metode, mængder, særligt, smager, brug, holder, opskrift] */
 window.OLIESELV = [
 ['persille','Persilleolie','persille','groen','50 g persille og purløg, 1½ dl rapsolie','Tag de tynde stilke med. De giver farve.','Frisk og grøn','Kartoffelsuppe, fisk, æg','4 dage på køl eller 3 måneder på frost','urteolie'],
-['estragon','Estragonolie','oliedraaber','groen','30 g estragon, 30 g persille, 1½ dl rapsolie','Persillen giver farven, og estragonen giver smagen.','Frisk, med en blød smag af anis','Kylling, laks, æg, nye kartofler, asparges','4 dage på køl eller 3 måneder på frost','estragonolie'],
+['estragon','Estragonolie','estragon','groen','30 g estragon, 30 g persille, 1½ dl rapsolie','Persillen giver farven, og estragonen giver smagen.','Frisk, med en blød smag af anis','Kylling, laks, æg, nye kartofler, asparges','4 dage på køl eller 3 måneder på frost','estragonolie'],
 ['dild','Dildolie','dild','groen','50 g dild, 1½ dl rapsolie','Dild taber hurtigt smag. Blend så kort som muligt.','Let sød, lidt som anis','Laks, agurk, nye kartofler, tykmælk','4 dage på køl eller 3 måneder på frost'],
 ['basilikum','Basilikumolie','basilikum','groen','50 g basilikum, 1½ dl mild olivenolie','Basilikum bliver sort, hvis den ikke bliver dyppet først.','Sød og krydret','Tomat, mozzarella, pasta, jordbær','4 dage på køl eller 3 måneder på frost'],
 ['porre','Olie af porretop','porre','groen','100 g mørkegrøn porretop i tynde strimler, 1½ dl rapsolie','Du bruger noget, der ellers bliver smidt ud.','Mild løg','Suppe, torsk, kartofler','4 dage på køl eller 3 måneder på frost'],

@@ -29,7 +29,7 @@ const iAar = (M, sa) => M.sa.includes(sa) && (!M.mdr || sa !== MOTOR.saesonNu() 
 const mkort = (M) => kort('#/gaester/' + M.id, MENUFOTO[M.id], M.t, M.u);
 const forside = () => { const sa = SA(), m = S.menu, M = m && MENUPLAN.menu(m.id); return { fane: 'opskrifter', titel: 'Menuer til gæster', dyb: true, h: under('Menuer til gæster', '', { foto: 'granat', led: 'Hele aftener, hvor retterne passer sammen, og tiderne er regnet ud. Du får indkøb, tidsplan og ét trin ad gangen.' })
   + (M ? `<section class="sek" style="margin-top:22px"><div class="felt dyb"><p class="sub">Din menu, ${datoOrd(m.dato)}</p><h3>${e(M.t)}</h3><p>${m.klar ? 'Lavet.' : `${m.g} ved bordet kl. ${PLAN.kl(m.spis)}.`}</p><a class="kn lille" href="#/gaester/${M.id}" style="border-color:#fff;color:#fff">Åbn menuen</a></div></section>` : '')
-  + `<div class="sek" style="margin-top:20px">${saesonvalg()}</div>`
+  + nytaarFlise() + `<div class="sek" style="margin-top:20px">${saesonvalg()}</div>`
   + MENUTYPER.map(t => { const xs = MENUER.filter(q => q.type === t.id && iAar(q, sa)); return xs.length ? `<section class="sek"><header><h2>${t.t}</h2></header><p style="margin:-6px 0 18px">${e(t.led)}</p>${xs.length > 2 ? `<div class="spor">${xs.map(mkort).join('')}</div>` : `<div class="gitter">${xs.map(mkort).join('')}</div>`}</section>` : ''; }).join('')
   + `<section class="sek"><header><h2>Godt at vide</h2></header>${raekke('#/modul/menu', 'Lektion: byg en menu til gæster', 'Så du kan sætte din egen sammen')}${raekke('#/drikke', 'Drikke uden alkohol', 'Hvad passer til maden?')}<div class="ln"></div></section>` }; };
 /* ---------- en menu ---------- */
