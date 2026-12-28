@@ -82,7 +82,7 @@ const tidH = (s) => `<div class="stort"><div><span>${s.kl ? 'Klokken' : s.ovn ? 
 /* det, der passer sig selv, mens du laver det her trin */
 const koerer = (s) => s.kl ? N.dage[D].trin.filter(x => x.pas && x !== s && x.kl <= s.kl && x.kl + x.min > s.kl).map(x => `${e(x.t)}, til kl. ${PLAN.kl(x.kl + x.min)}`).join('<br>') : '';
 const trinH = (s) => { const r = s.ret && RT(s.ret), set = new Set(); return `<p class="sub" style="margin-bottom:4px">${r ? `${r.nr}: ${e(r.t)}` : 'Hele menuen'}</p><h2>${delbar(s.t)}</h2>${tidH(s)}
-  <div class="felt mt2"><p class="sub">Træneren</p><p>${e(T(s.ord))}</p></div>${s.brug ? `<h3>Brug</h3><p>${brugH(s)}</p>` : ''}
+  <div class="felt mt2"><p class="sub">Træneren</p><p>${e(T(s.ord))}</p></div>${s.brug ? `<h3>Brug</h3><p>${brugH(s)}</p>` : ''}${s.fra ? `<h3>Tag frem</h3><p>${s.fra.map(e).join('<br>')}</p>` : ''}
   ${s.g.map((t, k) => `<p class="gør"><span class="nr1">${k + 1}</span> ${fagord(e(T(t, s)), set)}</p>`).join('')}
   ${s.ur ? `<div class="rk mt2">${s.ur.map(m => knap('ur', `${m}|${s.t}`, 'Start ur: ' + MOTOR.tidstekst(m), 'kn lille')).join('')}</div>` : ''}${s.link ? `<p class="mt2">${knap('nyLink', s.link[0], s.link[1], 'kn lille')}</p>` : ''}
   ${s.anret ? `<h3>Sådan anretter du</h3><ol class="tal1">${RT(s.anret).an.map((t, k) => `<li><span>${k + 1}</span><span>${e(T(t))}</span></li>`).join('')}</ol>${TALLERKEN.raekke(RT(s.anret).pl)}` : ''}
