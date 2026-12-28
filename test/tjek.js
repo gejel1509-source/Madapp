@@ -15,7 +15,7 @@ const lydefri = (r, b, hvad) => { n++;
   if (!b.steps.length && b.ing.some(v => v.hoved)) E(r, hvad + ' ingen trin tilbage'); };
 /* en løftet ret prøves på alle tre niveauer */
 /* DEL=0/3 kører den første tredjedel af retterne, så delene kan køre samtidig. Uden DEL køres alt */
-const [DEL, AF] = (process.env.DEL || '0/1').split('/').map(Number), MINE = OPS.filter((_, i) => i % AF === DEL);
+const [DEL, AF] = (process.env.DEL || '0/1').split('/').map(Number), KUN = process.env.KUN && process.env.KUN.split(','), MINE = OPS.filter((r, i) => KUN ? KUN.includes(r.id) : i % AF === DEL);
 for (const r of MINE.flatMap(r => r.niv ? [0, 1, 2].map(n => Object.assign(UDGAVE(r, { niv: n }), { id: r.id })) : [r])) {
   const har = new Set(r.ing.map(i => i[0]));
   if (har.size !== r.ing.length) E(r, 'samme ingrediens to gange');

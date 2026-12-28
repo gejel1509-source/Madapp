@@ -22,7 +22,7 @@ const naeste = () => { const ud = [], fk = fortsaetKok(); if (fk) ud.push(['Fort
   fr.filter(s => s.optø === i && s.dag > i).forEach(s => ud.push([`Tø ${s.navn} op nu`, `Læg det i køleskabet. Det skal bruges ${UGED[(PLAN.fraDato(S.uge.start).getDay() + s.dag) % 7]}.`, '']));
   const plan = new Set(ugePoster(true).filter(v => v.dag <= i + 2).flatMap(v => bygR(R(v.id), v, true).ing.map(x => x.vareId)));
   Object.entries(S.hjemme).filter(([k, x]) => x.til && !x.fros && PLAN.dageTil(x.til) <= 2 && PLAN.dageTil(x.til) > -5 && !plan.has(k)).slice(0, 1).forEach(([k]) => ud.push([`Brug ${ingOf(k).n} snart`, (RESTIDE[k] || ['Find en ret, der bruger det'])[0], '#/koeb/hjemme']));
-  const tu = TRAENER.uge(); if (tu) ud.push(tu);
+  const tu = TRAENER.uge() || TRAENER.oevelse(); if (tu) ud.push(tu);
   if (S.log.length > 3 && (!S.set.backup || PLAN.dageTil(PLAN.dato(new Date()), S.set.backup) > 30)) ud.push(['Tag en backup', 'Så er alt klar til din nye telefon', '#/flyt']);
   if (/iPhone|iPad/.test(navigator.userAgent) && !navigator.standalone && !S.set.instNej) ud.push(['Læg appen på hjemmeskærmen', 'Tryk på Del i Safari, og vælg Føj til hjemmeskærm', '']);
   return ud.slice(0, 3); };

@@ -1,7 +1,7 @@
 /* Kernen: gemte data, navigation, ark, beskeder og backup */
 (() => {
 const NØGLE = 'madapp', STD = () => ({ v: 1, prof: { p: 2, madpakke: 1, tid: 40, weekend: 200, dag: 0, spise: '18.00', styrke: 'mild', fravalg: ['svampe'], butikker: ['REMA 1000', 'Netto', 'Lidl', 'føtex', 'Bilka', 'MENY'], maxb: 2, komfur: 'keramisk', ovn: 'normal', tema: 'auto' },
-  uge: null, kurv: { egne: [], tjek: {}, vaek: {}, start: '' }, hjemme: {}, fav: [], log: [], laert: {}, egne: [], noter: [], valg: {}, ure: [], sidst: [], kok: null, set: {}, traener: { start: '', klar: {}, svar: {}, dom: {}, forsoeg: {}, fejl: {}, lavet: {}, stille: false } });
+  uge: null, kurv: { egne: [], tjek: {}, vaek: {}, start: '' }, hjemme: {}, fav: [], log: [], laert: {}, egne: [], noter: [], valg: {}, ure: [], sidst: [], kok: null, set: {}, traener: { start: '', klar: {}, svar: {}, dom: {}, forsoeg: {}, fejl: {}, lavet: {}, maal: {}, oev: {}, kontrol: {}, stille: false } });
 let hukommelse = null;
 const laes = () => { try { return localStorage.getItem(NØGLE); } catch { return hukommelse; } };
 const ind = (o) => { const s = STD(); if (!o || typeof o !== 'object') return s; Object.keys(s).forEach(k => { if (o[k] !== undefined && o[k] !== null && (Array.isArray(s[k]) === Array.isArray(o[k]))) s[k] = s[k] && typeof s[k] === 'object' && !Array.isArray(s[k]) ? { ...s[k], ...o[k] } : o[k]; }); return s; };

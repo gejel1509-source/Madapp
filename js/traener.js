@@ -121,9 +121,9 @@ window.BLOKKE = [
     ['Skindet er sprødt som en chip.', 'Mere pres og mere tid. Det skal være helt fladt og tørt.'],
     ['Olien er grøn og klar.', 'Klem urterne helt tørre, og lad olien løbe gennem filteret af sig selv. Du må ikke presse.']], 'Den tallerken kunne du tage penge for. Blokken er din.']]],
 ['Lang tid', 'Billigt kød og en god plan.', [
-  ['Ragù', 'bolognese', 1, 'braisering', 'Brun kødet, som om det var en bøf. To en halv time på svag varme. Og så samler du pastaen i saucen. Sauce ovenpå hvid pasta er en skolekantine.', [
+  ['Ragù', 'bolognese', 1, 'braisering', 'Brun kødet, som om det var en bøf. To og en halv time på svag varme. Og så samler du pastaen i saucen. Sauce ovenpå hvid pasta er en skolekantine.', [
     ['Kødet var mørkebrunt, før væsken kom i.', 'Del det i to hold. Gråt kød giver grå sauce.'],
-    ['Den simrede i to en halv time.', 'Der findes ingen genvej. Begynd tidligere.'],
+    ['Den simrede i to og en halv time.', 'Der findes ingen genvej. Begynd tidligere.'],
     ['Pastaen er vendt blank i saucen.', 'Pasta, sauce og lidt kogevand i panden sammen. Vend, til det skinner.']], 'Dyb og blank. Frys resten, og vær stolt.'],
   ['Mørt med en ske', 'gullasch', 1, 'braisering', 'Paprika brænder let, og kød bliver ikke mørt af at koge hårdt. Lav varme. Smag på syren til sidst.', [
     ['Du kan dele kødet med en ske.', 'Det er ikke sejt, fordi det har fået for meget. Det har fået for lidt. En halv time mere.'],

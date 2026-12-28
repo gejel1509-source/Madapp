@@ -70,9 +70,9 @@ const ORD = {
   kikærter: 'kikærterne kikærter', aubergine: 'auberginerne auberginen aubergine', champignon: 'svampene', 'fast tofu': 'tofuen', citron: 'citronsaften citronsaft citronen citron', lime: 'limesaften limen', persille: 'persillen persille', nudler: 'nudlerne nudler', risnudler: 'nudlerne nudler', udonnudler: 'nudlerne',
   fløde: 'fløden fløde', mælk: 'mælken', spidskål: 'kålen kål', tomat: 'tomaterne', rejer: 'rejerne', 'grønne bønner': 'bønnerne', 'hvide bønner': 'bønnerne', 'sorte bønner': 'bønnerne', æble: 'æblerne æbler', agurk: 'agurkerne agurken agurker', sojasauce: 'sojaen', linser: 'linserne', 'grønne linser': 'linserne', spinat: 'spinaten',
   makroner: 'makronerne makroner', husblas: 'husblassen husblas', kapers: 'kapers', kokosmælk: 'kokosmælken', ansjos: 'ansjoserne ansjoser', flormelis: 'flormelissen', appelsin: 'appelsinfileter', broccoli: 'broccolien', karry: 'karryen', banan: 'bananerne', græskar: 'græskarret græskarkødet', squash: 'squashen', flæsk: 'flæsket',
-  hytteost: 'hytteosten', chokolade: 'chokoladen', pølse: 'pølsen', mel: 'melet', 'kylling, hel': 'kyllingen', kyllingebryst: 'kyllingen kylling', kyllingelår: 'kyllingen', kyllingeskrog: 'skroget', tun: 'tunen'
+  hytteost: 'hytteosten', chokolade: 'chokoladen', pølse: 'pølsen', mel: 'melet', 'kylling, hel': 'kyllingen', kyllingebryst: 'kyllingen kylling', kyllingelår: 'kyllingen', kyllingeskrog: 'skroget', tun: 'tunen', ørred: 'fisken', 'røget laks': 'laksen', blåmuslinger: 'muslingerne muslinger', andelår: 'lårene', 'and, hel': 'anden', svinelever: 'leveren', marcipan: 'marcipanen', nori: 'tangen'
 };
-const KOED = ['svinekæber', 'bøf', 'andebryst', 'hakket oksekød', 'hakket svinekød', 'hakket kylling', 'hakket lammekød', 'kyllingeoverlår', 'kyllingebryst', 'kyllingelår', 'svinemørbrad', 'oksebov', 'nakkefilet', 'stegt kød, rest', 'svinekam med svær'];
+const KOED = ['svinekæber', 'bøf', 'andebryst', 'hakket oksekød', 'hakket svinekød', 'hakket kylling', 'hakket lammekød', 'kyllingeoverlår', 'kyllingebryst', 'kyllingelår', 'svinemørbrad', 'oksebov', 'nakkefilet', 'stegt kød, rest', 'svinekam med svær', 'culotte', 'kalveschnitzel', 'spareribs'];
 const ordFor = (r) => {
   if (r._ord) return r._ord;
   const ids = r.ing.map(x => x[0]), ud = {}, optaget = {};

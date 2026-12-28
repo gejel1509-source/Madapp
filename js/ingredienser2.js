@@ -110,3 +110,29 @@ røget makrel|røget makrel|fisk|røg umami fedt||røget makrel|makrel på dåse
 naanbrød|naanbrød|brød|fylde||naanbrød|pitabrød~1~Tyndere. Varm det i halv tid.;store tortillas~1~Tynde og bløde.
 `);
 Object.assign(AFD_EKSTRA, { 'groft salt': 'krydderi', urtesalt: 'krydderi', plantemargarine: 'mejeri', solsikkeolie: 'kolonial' });
+/* Varer til de nye retter */
+laesIng(`
+røget laks|koldrøget laks|fisk|røg salt fedt||røget laks|gravad laks~1~Mildere og sødere, uden røg.;røget makrel~0.8~Kraftigere og federe. Pluk den i flager.;kogt skinke~1~Uden fisk. Mildere, så brug lidt mere salt.
+blåmuslinger|blåmuslinger i skal|fisk|umami salt||blåmuslinger|muslinger uden skal, frosne~0.3~Tø dem op, og varm dem kun i 2 minutter.;rejer~0.35~Sødere. Kom dem i til sidst, og kog dem ikke.;torsk~0.4~I store tern. Skal kun trække i 5 minutter.
+andelår|andelår|kød|protein fedt|300|andelår|kyllingelår~1~Magrere. Færdige på halvanden time.;svinekæber~0.7~Mere kød og mindre fedt. Kom 2 spsk olie ved.;lammeskank~1~Kraftigere smag. Giv den en time mere.
+and, hel|hel and|kød|protein fedt|2800|and|kylling, hel~0.6~Magrere. Halvér tiden, og mål 75 °C i låret.;andelår~0.5~Samme smag. Færdige på to timer.;kyllingelår~0.5~Færdige på en time.
+culotte|okseculotte|kød|protein fedt||culottesteg|oksetyksteg~1~Magrere. Skær den ekstra tyndt.;oksefilet~1~Mere mør og dyrere. Mål temperaturen tidligt.;svinemørbrad~0.7~Meget mindre stykke. Færdig på en tredjedel af tiden.
+spareribs|spareribs|kød|protein fedt||spareribs|flæsk~0.6~I skiver. Samme tid.;nakkefilet~0.6~I tykke skiver. Samme tid.;kyllingelår~0.8~Færdige på halvdelen af tiden.
+svinelever|svinelever|kød|umami||svinelever|kalvelever~1~Mildere og finere.;kyllingelever~1~Mildere. Fjern senerne.
+kalveschnitzel|kalveschnitzler|kød|protein|130|kalveschnitzel|svinemørbrad~1~Skær i tykke skiver, og bank dem flade.;kyllingebryst~1~Flæk dem, og bank dem flade. Skal nå 75 °C.;svineschnitzler~1~Billigere og næsten lige så møre.
+nori|noritang i plader|kolonial|umami|3|nori|rispapir~1~Fugt det først. Uden smag af hav.;tynd omelet~1~Rul risene i en kold, tynd omelet.
+wasabi|wasabi|kolonial|stærk||wasabi|peberrod~2~Samme skarphed i næsen. Riv den fint.;sennep~1~Rundere. Brug den stærkeste, du har.
+flødeost|flødeost naturel|mejeri|fedt syre||flødeost naturel|mascarpone~1~Sødere og federe. Kom lidt citron i.;ricotta~1~Lettere og mere grynet.;skyr~1~Magrere og mere syrlig. Dræn den først.
+ricotta|ricotta|mejeri|fylde||ricotta|hytteost~1~Blend den helt glat, og dræn den.;mascarpone~0.8~Federe og sødere.;græsk yoghurt~1~Mere syre. Dræn den natten over.
+marcipan|marcipan|kolonial|sødme||marcipan|mandler~0.7~Blend dem fint med samme mængde flormelis og lidt æggehvide.;hasselnødder~0.7~Blend dem med samme mængde flormelis. Mørkere smag.
+butterdej|butterdej|frost|sprød fedt||butterdej|filodej~0.6~Læg fem lag med smeltet smør imellem.;tærtedej~1~Mere sprød og uden lag.
+grøn karrypasta|grøn karrypasta|kolonial|aroma stærk||grøn karrypasta|rød karrypasta~1~Varmere og mindre frisk. Kom ekstra koriander i.;gul karrypasta~1~Mildere og sødere.
+pak choi|pak choi|grønt|friskhed sprød|150|pak choi|spidskål~1~Sødere. I brede strimler, samme tid.;broccoli~1~I små buketter. Giv dem 2 minutter mere.;spinat~1~Skal kun lige falde sammen.
+kokosmel|kokosmel|kolonial|sødme||kokosmel|kokosflager~1~Hak dem groft.;mandler~1~Hakket. Uden smag af kokos.
+fuldkornsmel|fuldkornshvedemel|kolonial|fylde||fuldkornshvedemel|grahamsmel~1~Lidt grovere.;rugmel~0.8~Mørkere og tungere dej.;mel~1~Lysere og lettere. Brug lidt mindre vand.
+estragon|estragon|grønt|aroma||estragon|kørvel~1.5~Samme smag af anis, men mildere.;tørret estragon~0.3~Kom den i fra starten i stedet for til sidst.;persille~1~Uden anis.
+hvid chokolade|hvid chokolade|kolonial|sødme fedt||hvid chokolade|mælkechokolade~1~Mørkere og smager af karamel.;chokolade~0.8~Mindre sød og fastere.
+ørred|ørredfilet med skind|fisk|protein fedt||ørred|laks~1~Næsten samme smag. Tykkere, så giv den længere tid.;torsk~1~Magrere og mere sart.;makrel~1~Kraftigere smag.
+ristede løg|ristede løg|kolonial|sprød sødme||ristede løg|skalotteløg~2~Steg dem selv sprøde i olie.;rasp~1~Rist det i smør med lidt salt.
+`);
+Object.assign(BASIS, { nori: 'stk', wasabi: 'tsk' });
