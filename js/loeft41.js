@@ -69,7 +69,7 @@ const knusAg = (g) => GIV('agurk', P(['Knus og salt agurken', 'hvil', 0, 13, `Sl
 loeft('smashagurk', {
   t: ['Knust agurk med sesam og chili', 'Knust agurk med sesamcreme og jordnødder', 'Iskold agurk med chiliolie og agurkevand'],
   s: ['Kold og sprød, med sesam og varme', 'Cremet, knasende og let stærk', 'Koldt, klart, stærkt og grønt'],
-  faar: ['En klassisk kinesisk salat på et øjeblik.', 'Samme agurk, men med krop og knas.', 'En lille kold ret, der vækker appetitten.'],
+  faar: ['En klassisk kinesisk salat på et øjeblik.', 'Samme agurk, men mere cremet og med knas.', 'En lille kold ret, der vækker appetitten.'],
   oever: ['At knuse i stedet for at skære.', 'At binde en dressing med sesam.', 'At bruge alt på en agurk, også vandet.'],
   koster: ['En kniv og en skål.', 'En pande til nødderne.', 'Chiliolien laves dagen før.'],
   foer: 'Spis den straks. Dressingen holder sig en uge på køl uden hvidløg.',
@@ -99,7 +99,7 @@ const stegFlad = (x) => TAG('dej', ['Rul og steg brødene', 'pande', 9, 16, `Del
 loeft('fladbroed', {
   t: ['Yoghurtfladbrød på pande', 'Fladbrød med gær, sesam og hvidløgssmør', 'Koldhævet fladbrød med rug og pisket urtesmør'],
   s: ['Blødt og boblet, med mørke pletter', 'Luftigt og sejt med ristede frø', 'Dyb smag af korn og luftigt, salt smør'],
-  faar: ['Varmt brød uden gær og uden ventetid.', 'Mere luft og mere smag.', 'Et brød, der kan stå alene som første servering.'],
+  faar: ['Varmt brød uden gær og uden ventetid.', 'Mere luft og mere smag.', 'Et brød, du kan servere for sig selv som forret.'],
   oever: ['At røre en blød dej og stege varmt.', 'At arbejde med gær.', 'At lade tid give smag.'],
   koster: ['En skål og en pande.', 'Dejen skal hæve.', 'Dejen skal stå på køl natten over.'],
   foer: 'Bedst nystegt. Frys dem med bagepapir imellem, og varm dem på en tør pande.',
@@ -153,7 +153,7 @@ loeft('tabbouleh', {
   s: ['Næsten kun urter, citron og olie', 'Grøn og frisk med søde kerner og kanel', 'Sprødt korn, kold creme og grønne blade'],
   faar: ['Den rigtige, libanesiske måde: en urtesalat med lidt korn.', 'Mere dybde uden at miste friskheden.', 'En lille ret, man spiser med fingrene.'],
   oever: ['At hakke urter uden at mase dem.', 'At krydre koldt.', 'At bruge samme korn blødt og sprødt.'],
-  koster: ['En skarp kniv og ro.', 'Lidt mere skærearbejde.', 'En pande og en skål mere.'],
+  koster: ['En skarp kniv og ro.', 'Lidt mere at skære.', 'En pande og en skål mere.'],
   foer: 'Hak urterne samme dag. Rester holder sig en dag på køl, men mister farve.',
   st: [['Tung', 'For meget bulgur. Hak flere urter.'], ['Våd', 'Urterne var ikke tørre.'], ['Flad', 'Citron og salt.']],
   dele: [

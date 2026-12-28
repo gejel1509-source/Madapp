@@ -5,7 +5,7 @@ const KOLD = 'Hvidløg i olie må aldrig stå ved stuetemperatur. Uden ilt kan b
 
 loeft('vinaigrette', {
   t: ['Klassisk vinaigrette', 'Vinaigrette med syrede skalotteløg og to slags sennep', 'Vinaigrette på brunet smør og indkogt æble'],
-  s: ['Skarp, blank og lige i balance', 'Små lyserøde løg i hver bid', 'Lun, nøddeagtig og sød af æble'],
+  s: ['Skarp og blank, med syre og olie i balance', 'Små lyserøde løg i hver bid', 'Lun, nøddeagtig og sød af æble'],
   faar: ['Aldrig mere købt dressing.', 'En dressing med bid, der også passer til fisk og kød.', 'En dressing, der er blevet til en sauce.'],
   oever: ['Forholdet 3 til 1.', 'At syre løg og bygge smag i eddiken.', 'At koge ind og holde en lun emulsion samlet.'],
   koster: ['Et syltetøjsglas.', 'Et skalotteløg og lidt ventetid.', 'To små gryder.'],
@@ -31,7 +31,7 @@ loeft('vinaigrette', {
 loeft('misodressing', {
   t: ['Miso- og ingefærdressing', 'Misodressing med ristet sesam og lime', 'Dressing på bagt miso, æble og ingefærsaft'],
   s: ['Salt, sød og fuld af ingefær', 'Nød og frisk syre oveni', 'Misoen er bagt mørk og smager af karamel'],
-  faar: ['Fem minutter til en dressing, der kan løfte kål, ris og kylling.', 'Mere at tygge i og en friskere slutning.', 'En dybde, som ingen kan sætte ord på.'],
+  faar: ['Fem minutter til en dressing, der kan løfte kål, ris og kylling.', 'Mere at tygge i og en friskere slutning.', 'En dyb smag, som gæsterne ikke kan gætte.'],
   oever: ['At balancere salt, sødt og surt.', 'At riste frø på det rigtige tidspunkt.', 'At bage en smagspasta for at gøre den dybere.'],
   koster: ['En skål.', 'En pande mere.', 'En bageplade mere.'],
   foer: 'Holder sig en uge på køl.',
@@ -54,7 +54,7 @@ loeft('misodressing', {
 
 loeft('yoghurtdressing', {
   t: ['Yoghurtdressing med urter', 'Yoghurtdressing med bagt hvidløg og ristet spidskommen', 'Drænet yoghurt med grøn olie og citronskal'],
-  s: ['Kølig og syrlig med mynte', 'Rund, varm i krydderiet og kold i skålen', 'Tyk som creme og grøn i kanten'],
+  s: ['Kølig og syrlig med mynte', 'Kold og rund, med varme fra spidskommen', 'Tyk som creme og grøn i kanten'],
   faar: ['Køling til alt, der er stærkt eller stegt.', 'Hvidløg uden det skarpe, som bliver siddende.', 'En creme, der kan bære en hel ret.'],
   oever: ['At salte og syrne yoghurt.', 'At bage hvidløg og riste krydderier.', 'At dræne yoghurt og lave grøn olie.'],
   koster: ['En skål.', 'Ovnen, gerne mens noget andet bager.', 'Yoghurten drænes dagen før.'],
@@ -95,7 +95,7 @@ loeft('tahindressing', {
     { h: 'Brændt citron og hurtig chiliolie', t: [GIV('syre', ['Brænd citronen', 'pande', 8, 6, 'Halvér [citron@1.25stk], og læg dem med snitfladen ned på en meget varm, tør pande i 4 minutter. Pres saften, og riv [hvidløg@1fed] i.', 'Snitfladen er sort i pletter, og saften er gylden.', 'Varmen giver citronen karamel og tager toppen af syren. Saften smager næsten af appelsin.', 'Sidder den fast, så vent et minut. Den slipper selv.']), ['Lun en rød olie', 'gryde', 2, 4, 'Varm [olivenolie@3spsk+paprika@0.5tsk+chiliflager@0.5tsk] i 2 minutter, og si den.', 'Olien er rød og dufter uden at syde.', 'Paprika brænder ved høj varme. Lun olie trækker farven ud uden at gøre den bitter.', 'Er den brun, så begynd igen.']] }]]],
   an: [['Smag til', 'smag', 0, 1, 'Smag til med [salt@0.13tsk], og rør i den lige før servering.', 'Den løber langsomt af skeen som creme.', 'Den tykner, når den står. Hav altid lidt koldt vand ved siden af.', 'Er den for tyk, så pisk 1 spsk vand i.'],
     ['Smag til', 'smag', 0, 1, 'Smag til med [salt@0.13tsk], og drys med [persille@4g].', 'Den løber langsomt af skeen som creme.', 'Honningen gør, at den bruner under grillen. Prøv den på halve auberginer.', 'Er den for tyk, så pisk 1 spsk vand i.'],
-    ['Læg den i en dam', 'anret', 0, 2, 'Følg tegningen. Læg en stor skefuld sauce på tallerkenen, tryk den ud med skeen, og dryp den røde olie i.', 'Snehvid sauce med røde perler.', 'Rødt på hvidt ses fra den anden ende af bordet. Det smager også af mere.', 'Falder den sammen, så pisk den igen med en isterning.']],
+    ['Hæld den midt på tallerkenen', 'anret', 0, 2, 'Følg tegningen. Læg en stor skefuld sauce på tallerkenen, tryk den ud med skeen, og dryp den røde olie i.', 'Snehvid sauce med røde perler.', 'Rødt på hvidt ses fra den anden ende af bordet. Det smager også af mere.', 'Falder den sammen, så pisk den igen med en isterning.']],
   pl: [[['buketter', 98, 96, 0, 1.2, 'Bagt blomkål', 'Tang', 'I midten.'], ['baand', 98, 104, 0, .9, 'Tahindressing', 'Ske', 'På tværs.']],
     [['buketter', 98, 96, 0, 1.2, 'Bagt blomkål', 'Tang', 'I midten.'], ['baand', 98, 104, 0, .9, 'Tahindressing', 'Ske', 'På tværs.'], ['blade', 98, 88, 0, .8, 'Persille', 'Fingre', 'Til sidst.']],
     [['soe', 98, 104, 0, .95, 'Luftig tahinsauce', 'Bagsiden af en ske', 'Nederst.'], ['buketter', 98, 94, 0, 1.1, 'Bagt blomkål', 'Tang', 'I midten.'], ['prikker', 98, 138, 0, .9, 'Rød olie', 'Teske', 'I saucen.']]]
@@ -106,7 +106,7 @@ const pisk = (hvad, x) => TAG('blomme', ['Dråbe for dråbe', 'pisk', 0, 9, `Pis
 loeft('mayo', {
   warn: RAAT,
   t: ['Mayonnaise', 'Mayonnaise med brunet smør og citron', 'Grøn mayonnaise på purløgsolie'],
-  s: ['Tyk, blank og mild, med et stik af sennep', 'Nøddeagtig og rund med frisk skal', 'Knaldgrøn, med løg og salt syre'],
+  s: ['Tyk, blank og mild, med et stik af sennep', 'Nøddeagtig og rund med frisk skal', 'Knaldgrøn, med smag af purløg'],
   faar: ['Din egen, på ti minutter.', 'En mayonnaise, folk spiser med ske.', 'En farve, der får resten af tallerkenen til at lyse.'],
   oever: ['At bygge en emulsion.', 'At bytte olie ud med et fedt, der smager.', 'At lave en grøn olie og bruge den som sauce.'],
   koster: ['Et piskeris og en rolig arm.', 'En gryde mere.', 'Olien laves dagen før.'],
@@ -132,7 +132,7 @@ loeft('mayo', {
 loeft('pesto', {
   t: ['Basilikumpesto', 'Pesto stødt i hånden med to slags ost', 'Lysegrøn pesto, der holder farven, med ristet hvidløg'],
   s: ['Grøn, nøddeagtig og salt', 'Grovere, mere salt og cremet uden blender', 'Glat som fløjl og grøn i flere dage'],
-  faar: ['Bedre end alt på glas.', 'Den måde, de gør det på i Genova.', 'En pesto, der kan lægges i et rent strøg.'],
+  faar: ['Bedre end alt på glas.', 'Den måde, de gør det på i Genova.', 'En pesto, der stadig er grøn, når gæsterne kommer.'],
   oever: ['At blende koldt og kort.', 'At bruge en morter i den rigtige rækkefølge.', 'At blanchere bladene, så farven låses.'],
   koster: ['En blender.', 'En morter og lidt armkraft.', 'En gryde vand og isvand.'],
   foer: 'Holder sig fire dage på køl med olie over. Frys den i isterningbakke.',
@@ -182,7 +182,7 @@ loeft('chimichurri', {
 loeft('hvidloegsolie', {
   warn: KOLD,
   t: ['Hvidløgsolie og confiteret hvidløg', 'Hvidløgsolie med rosmarin, citronskal og chili', 'Hvidløg i brunet smør, moset til en gylden lak'],
-  s: ['Sødt, blødt hvidløg uden det skarpe', 'Olien dufter af en hel have', 'Smør, hvidløg og soja, tykt som karamel'],
+  s: ['Sødt, blødt hvidløg uden det skarpe', 'Olie med duft af rosmarin og citron', 'Smør, hvidløg og soja, tykt som karamel'],
   faar: ['Et køkken, hvor alt smager bedre i fire dage.', 'En olie, du kan servere, som den er.', 'En lak til kød, fisk og bagte rødder.'],
   oever: ['At styre meget lav varme.', 'At krydre en olie i lag.', 'At lave en lak af tre ting.'],
   koster: ['Tid, men intet arbejde.', 'En citron og en chili.', 'En stavblender.'],
@@ -210,7 +210,7 @@ const blend = (ml) => ['Blend, til den er lun', 'blend', 0, 5, `Blend urterne me
 loeft('urteolie', {
   t: ['Grøn urteolie', 'Purløgsolie med persille og citronskal', 'Klar, smaragdgrøn olie og urtesalt af resterne'],
   s: ['Klar, grøn smag af persille og purløg', 'Et tydeligt stik af løg og en frisk top', 'Så klar, at du kan læse igennem den'],
-  faar: ['Restaurantens hemmelige grønne prikker.', 'En olie, der også smager og ikke kun er pæn.', 'Ingen rester og to ting på hylden.'],
+  faar: ['Restaurantens hemmelige grønne prikker.', 'En olie, der også smager og ikke kun er pæn.', 'Intet går til spilde. Du får både olie og urtesalt.'],
   oever: ['At blanchere og sie.', 'At vælge urter efter smag.', 'At være tålmodig og bruge alt.'],
   koster: ['Et kaffefilter.', 'Et kaffefilter og en citron.', 'En nat på køl.'],
   foer: 'Holder sig højst fire dage på køl og tre måneder i fryseren.',
@@ -225,7 +225,7 @@ loeft('urteolie', {
     { h: 'Tørret til urtesalt', t: [P(['Tør et urtesalt', 'ovn', 2, 47, 'Gnid resterne med [flagesalt@3spsk], bred det tyndt ud på bagepapir, og tør det ved 70 °C i 45 minutter.', 'Det er tørt og knaser mellem fingrene.', 'Saltet trækker det sidste ud af urterne, og ovnen tørrer det. Brug det på æg og kartofler.', 'Er det fugtigt, så giv det 15 minutter mere.'])] }]]],
   an: [['Sæt grønne dråber', 'anret', 0, 1, 'Dryp olien på suppe, fisk eller en hvid sauce med en teske, lige før du serverer.', 'Små, skarpe dråber, der ikke flyder ud.', 'Olie og vand skiller sig. Derfor bliver dråberne liggende, og derfor ser det dyrt ud.', 'Flyder den ud, så er den for varm. Brug den kold.'],
     ['Sæt grønne dråber', 'anret', 0, 1, 'Dryp olien på suppe, fisk eller en hvid sauce med en teske, lige før du serverer.', 'Små, skarpe dråber, der dufter af løg.', 'Purløg smager af løg uden at være rå. Den er bedst på noget cremet.', 'Flyder den ud, så er den for varm. Brug den kold.'],
-    ['Bræk saucen med olie', 'anret', 0, 2, 'Følg tegningen. Hæld en teske olie i en varm, hvid sauce, og rør kun én gang. Drys urtesalt på det, der ligger i midten.', 'Saucen har klare, grønne øjne.', 'Det hedder en brækket sauce. Den må ikke røres sammen, for det er kontrasten, man vil se.', 'Bliver den ensfarvet, så dryp lidt mere ovenpå.']],
+    ['Dryp olie i saucen', 'anret', 0, 2, 'Følg tegningen. Hæld en teske olie i en varm, hvid sauce, og rør kun én gang. Drys urtesalt på det, der ligger i midten.', 'Der ligger klare, grønne dråber i saucen.', 'Det hedder en brækket sauce. Den må ikke røres sammen, for det er kontrasten, man vil se.', 'Bliver den ensfarvet, så dryp lidt mere ovenpå.']],
   pl: [[['suppe', 98, 100, 0, .9, 'Suppe', 'Øse', 'I varm skål.'], ['olie', 98, 98, 0, 1.2, 'Urteolie', 'Teske', 'Små dråber.']],
     [['soe', 98, 106, 0, .9, 'Hvid sauce', 'Ske', 'Nederst.'], ['fisk', 98, 94, 0, 1, 'Bagt fisk', 'Palet', 'I midten.'], ['olie', 98, 132, 0, 1, 'Purløgsolie', 'Teske', 'I saucen.']],
     [['soe', 98, 106, 0, .95, 'Hvid sauce', 'Ske', 'Nederst.'], ['kartofler', 98, 96, 0, .9, 'Nye kartofler', 'Ske', 'I midten.'], ['olie', 98, 134, 0, 1.2, 'Klar urteolie', 'Teske', 'Rørt én gang.'], ['krummer', 98, 90, 0, .6, 'Urtesalt', 'Fingre', 'Til sidst.']]]
@@ -234,7 +234,7 @@ loeft('urteolie', {
 { const over = (v, x, h) => TAG('knas', ['Hæld olien over', 'rør', 0, 11, `Bland ${v} i en varmefast skål. Lad olien køle til ca. 125 °C, og hæld den over i tre omgange.${x}`, 'Den syder roligt, og flagerne er mørkerøde.', h, 'Bliver flagerne sorte, var olien for varm. Begynd igen med nye flager.']);
 loeft('chiliolie', {
   t: ['Sprød chiliolie', 'Chiliolie med stjerneanis, kanel og sesam', 'Chiliolie med sprødt hvidløg, jordnødder og bønnepasta'],
-  s: ['Sprøde løg, varme og dyb soja', 'Duften af et kinesisk køkken', 'Mere knas end olie og salt hele vejen ned'],
+  s: ['Sprøde løg, varme og dyb soja', 'Duften af et kinesisk køkken', 'Mere knas end olie, salt og stærk'],
   faar: ['Et glas, der redder enhver kedelig ret.', 'Tre krydderier, som gør varmen interessant.', 'Den, som folk spiser direkte fra glasset.'],
   oever: ['At stege løg fra kold olie.', 'At trække smag ud af hele krydderier.', 'At styre fire slags knas i samme olie.'],
   koster: ['Et termometer.', 'Tre hele krydderier.', 'Mere at stege og mere at holde øje med.'],
@@ -247,8 +247,8 @@ loeft('chiliolie', {
     { h: 'Løg, hvidløg og jordnødder', t: [GIV('knas', ['Steg løg, og så hvidløg', 'pande', 4, 21, 'Steg [skalotteløg@100g], i tynde ringe, fra kold i [rapsolie@280ml] i 11 minutter. Tag dem op. Steg [hvidløg@6fed], i tynde skiver, i 3 minutter, og derefter [jordnødder@50g] i 2 minutter.', 'Alt er lysegyldent og ligger hver for sig på papir.', 'Tre ting, tre tider. I samme gryde på samme tid ville hvidløget være sort og løget råt.', 'Er hvidløget brunt, så smid det ud. Det gør hele glasset bittert.'])] }]],
   ['Olie og krydderi', [
     { h: 'Chiliflager og paprika', t: [over('[chiliflager@4spsk+paprika@1spsk+salt@1tsk]', '', 'Ved 125 grader trækker olien farve og smag ud. Er den meget varmere, brænder chilien og bliver bitter.'), ['Rør smagen i', 'rør', 0, 3, 'Rør [sojasauce@1spsk+sukker@1tsk] og de sprøde løg i, når olien er lunken.', 'Løgene ligger i lag og er stadig sprøde.', 'Soja i varm olie sprøjter. Vent, til den er lunken.', 'Er løgene bløde, så steg nogle nye.']] },
-    { h: 'Trukket med hele krydderier', t: [TAG('knas', P(['Træk krydderier i olien', 'gryde', 2, 19, 'Læg [stjerneanis@2stk+kanelstang@1stk+laurbær@2stk] i den varme olie, og hold den på ca. 110 °C i 15 minutter. Si krydderierne fra.', 'Små bobler ved krydderierne, og køkkenet dufter.', 'Lav varme og tid. Krydderierne giver duften til olien, og olien giver den videre til alt andet.', 'Bliver de sorte, så er olien for varm.'])), over('[chiliflager@4spsk+paprika@1spsk+salt@1tsk+sesamfrø@2spsk]', '', 'Sesamfrøene rister i den varme olie og fortæller dig, om den er varm nok: De skal syde stille.'), ['Rør smagen i', 'rør', 0, 3, 'Rør [sojasauce@1spsk+sukker@1.5tsk+riseddike@1tsk] og de sprøde løg i, når olien er lunken.', 'Løgene ligger i lag og er stadig sprøde.', 'En teske eddike løfter alt det tunge. Du kan ikke smage den, men du kan smage, når den mangler.', 'Er løgene bløde, så steg nogle nye.']] },
-    { h: 'Med gæret bønnepasta og szechuanpeber', t: [TAG('knas', P(['Træk krydderier i olien', 'gryde', 2, 19, 'Læg [stjerneanis@2stk+kanelstang@1stk+laurbær@2stk] i den varme olie, og hold den på ca. 110 °C i 15 minutter. Si krydderierne fra.', 'Små bobler ved krydderierne, og køkkenet dufter.', 'Lav varme og tid. Krydderierne giver duften til olien, og olien giver den videre til alt andet.', 'Bliver de sorte, så er olien for varm.'])), ['Rist bønnepastaen', 'pande', 4, 5, 'Steg [doubanjiang@1.5spsk] i 2 spsk af olien i 3 minutter.', 'Olien omkring pastaen er blevet rød.', 'Pastaen er gæret i måneder. Varmen gør den dyb og tager det rå.', 'Sprøjter den, så skru ned til 3.'], over('[chiliflager@4spsk+paprika@1spsk+szechuanpeber@1tsk:knust szechuanpeber+salt@0.5tsk]', ' Rør bønnepastaen i.', 'Szechuanpeber giver en let prikken på læberne. Den gør varmen sjovere og ikke stærkere.'), ['Vend alt knaset i', 'rør', 0, 4, 'Rør [sojasauce@1spsk+sukker@2tsk+riseddike@1tsk] i, når olien er lunken. Hak nødderne, og vend alt det sprøde i.', 'Der er næsten mere knas end olie.', 'Knaset skal være koldt og tørt, når det kommer i. Ellers er det blødt i morgen.', 'Er det blødt, så rist det 4 minutter i ovnen ved 150 °C.']] }]]],
+    { h: 'Trukket med hele krydderier', t: [TAG('knas', P(['Giv olien smag af krydderier', 'gryde', 2, 19, 'Læg [stjerneanis@2stk+kanelstang@1stk+laurbær@2stk] i den varme olie, og hold den på ca. 110 °C i 15 minutter. Si krydderierne fra.', 'Små bobler ved krydderierne, og køkkenet dufter.', 'Lav varme og tid. Krydderierne giver duften til olien, og olien giver den videre til alt andet.', 'Bliver de sorte, så er olien for varm.'])), over('[chiliflager@4spsk+paprika@1spsk+salt@1tsk+sesamfrø@2spsk]', '', 'Sesamfrøene rister i den varme olie og fortæller dig, om den er varm nok: De skal syde stille.'), ['Rør smagen i', 'rør', 0, 3, 'Rør [sojasauce@1spsk+sukker@1.5tsk+riseddike@1tsk] og de sprøde løg i, når olien er lunken.', 'Løgene ligger i lag og er stadig sprøde.', 'En teske eddike løfter alt det tunge. Du kan ikke smage den, men du kan smage, når den mangler.', 'Er løgene bløde, så steg nogle nye.']] },
+    { h: 'Med gæret bønnepasta og szechuanpeber', t: [TAG('knas', P(['Giv olien smag af krydderier', 'gryde', 2, 19, 'Læg [stjerneanis@2stk+kanelstang@1stk+laurbær@2stk] i den varme olie, og hold den på ca. 110 °C i 15 minutter. Si krydderierne fra.', 'Små bobler ved krydderierne, og køkkenet dufter.', 'Lav varme og tid. Krydderierne giver duften til olien, og olien giver den videre til alt andet.', 'Bliver de sorte, så er olien for varm.'])), ['Rist bønnepastaen', 'pande', 4, 5, 'Steg [doubanjiang@1.5spsk] i 2 spsk af olien i 3 minutter.', 'Olien omkring pastaen er blevet rød.', 'Pastaen er gæret i måneder. Varmen gør den dyb og tager det rå.', 'Sprøjter den, så skru ned til 3.'], over('[chiliflager@4spsk+paprika@1spsk+szechuanpeber@1tsk:knust szechuanpeber+salt@0.5tsk]', ' Rør bønnepastaen i.', 'Szechuanpeber giver en let prikken på læberne. Den gør varmen sjovere og ikke stærkere.'), ['Vend alt knaset i', 'rør', 0, 4, 'Rør [sojasauce@1spsk+sukker@2tsk+riseddike@1tsk] i, når olien er lunken. Hak nødderne, og vend alt det sprøde i.', 'Der er næsten mere knas end olie.', 'Knaset skal være koldt og tørt, når det kommer i. Ellers er det blødt i morgen.', 'Er det blødt, så rist det 4 minutter i ovnen ved 150 °C.']] }]]],
   an: [['Fyld den på glas', 'anret', 0, 2, 'Hæld olien i et rent glas med låg, stil den på køl, og skriv dato på.', 'Olien står en fingerbredde over knaset.', 'Olien er låget. Det, der stikker op, bliver blødt og dårligt først.', 'Er der for lidt olie, så varm lidt mere, og hæld den på.'],
     ['Fyld den på glas', 'anret', 0, 2, 'Hæld olien i et rent glas med låg, stil den på køl, og skriv dato på.', 'Olien er rød og klar med lyse frø.', 'Bedst dagen efter. Smagen flytter sig fra bunden og op i olien.', 'Er der for lidt olie, så varm lidt mere, og hæld den på.'],
     ['Dryp den til sidst', 'anret', 0, 2, 'Følg tegningen. Læg en skefuld med mest knas på toppen af retten og lidt ren olie rundt om. Resten på køl i et rent glas.', 'Mørkerødt knas i midten og røde perler udenom.', 'Knas ovenpå og olie rundt om. Så er det gæsten, der bestemmer, hvor stærkt det bliver.', 'Er den for stærk, så server lidt creme til.']],
@@ -301,7 +301,7 @@ loeft('kyllingefondop', {
     { h: 'Som den er', t: [] },
     { h: 'Kogt ind med en tredjedel', t: [TAG('fond', P(['Kog fonden ind', 'gryde', 6, 22, 'Løft fedtet af, og kog fonden ved god varme i 20 minutter uden låg.', 'Der er to tredjedele tilbage, og farven er mørkere.', 'Vandet damper væk, og smag og gelatine bliver tilbage. Derfor må der ikke være salt i endnu.', 'Blev den for stærk, så spæd med vand.']))] },
     { h: 'Kogt ind til glace', t: [TAG('fond', P(['Kog ind til glace', 'gryde', 6, 77, 'Løft fedtet af, og kog fonden ind i 75 minutter. Skift til en mindre gryde undervejs, og skru ned, når den tykner.', 'Boblerne er store og langsomme, og skeen får en brun hinde.', 'Næsten alt vandet er væk. En teske rækker langt.', 'Lugter den brændt, så hæld den straks over i en ny gryde uden at skrabe.']))] }]]],
-  an: [['Del den i portioner', 'anret', 0, 3, 'Løft fedtet af, og hæld fonden i små beholdere på 2-3 dl. Skriv dato på, og frys dem, du ikke bruger inden for tre dage.', 'Fonden er klar og skælver som gelé.', 'Små portioner tør hurtigt. En stor klump tør du aldrig op på en tirsdag.', 'Er den blød, så kog den ind med en tredjedel.'],
+  an: [['Del den i portioner', 'anret', 0, 3, 'Løft fedtet af, og hæld fonden i små beholdere på 2-3 dl. Skriv dato på, og frys dem, du ikke bruger inden for tre dage.', 'Fonden er klar og dirrer som gelé.', 'Små portioner tør hurtigt. En stor klump tør du aldrig op på en tirsdag.', 'Er den blød, så kog den ind med en tredjedel.'],
     ['Del den i portioner', 'anret', 0, 3, 'Hæld fonden i små beholdere på 2-3 dl. Skriv dato på, og frys dem, du ikke bruger inden for tre dage.', 'Fonden er brun og fast som gelé.', 'Gem fedtet i et glas. Det er godt til at stege kartofler i.', 'Er den blød, så kog den lidt mere ind.'],
     ['Pensl den på', 'anret', 0, 3, 'Følg tegningen. Hæld glacen i en isterningbakke, og gem en skefuld. Pensl den på stegt kød, eller rør en teske i en sauce, lige før du serverer.', 'Kold er den fast, og varm er den blank som lak.', 'Frys resten i terninger. Den er kogt meget ind og kan være kraftig, så smag, før du salter.', 'Er den for stiv, så varm den med lidt vand.']],
   pl: [[['klarsuppe', 98, 100, 0, .9, 'Klar fond', 'Øse', 'I varm skål.'], ['skiver', 98, 98, 0, .5, 'Gulerod fra fonden', 'Teske', 'Et par stykker.']],

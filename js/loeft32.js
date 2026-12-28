@@ -168,7 +168,7 @@ loeft('rugbroed', {
   nat: true,
   t: ['Saftigt rugbrød uden surdej', 'Rugbrød med øl, malt og skoldede kerner', 'Syrnet rugbrød med ristede kerner og kernetop'],
   s: ['Fugtigt, fuldt af kerner og let syrligt', 'Mørkere, saftigere og med et strejf af malt', 'Rigtig syre og en top, der knaser'],
-  faar: ['Et rugbrød, der er bedre end supermarkedets.', 'Smag af bryggeri og kerner, der er bløde helt ind.', 'Syre som i surdej, men uden krukken i køleskabet.'],
+  faar: ['Et rugbrød, der er bedre end supermarkedets.', 'Smag af bryggeri og kerner, der er bløde helt ind.', 'Syre som i surdej, uden at du skal passe en surdej.'],
   oever: ['At bage efter temperatur.', 'At skolde kerner, så de ikke suger brødet tørt.', 'At syrne rugmel med kærnemælk og tid.'],
   koster: ['En skål og en form.', 'En kedel kogende øl.', 'En syrning, der begynder dagen før.'],
   foer: 'Bedst på dag to og god i en uge. Skær det i skiver, og frys det.',

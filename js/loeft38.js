@@ -4,7 +4,7 @@
 /* ---------- Æbleflæsk ---------- */
 loeft('aebleflaesk', {
   t: ['Æbleflæsk på rugbrød', 'Æbleflæsk med ovnsprødt flæsk og to slags æble', 'Langtidsbagt flæsk med æblepuré, syltet æble og rugchips'],
-  s: ['Salt flæsk i blødt, syrligt æble', 'Sprøde skiver, blød kompot og både med bid', 'Blødt kød, sprød kant og frisk syre'],
+  s: ['Salt flæsk i blødt, syrligt æble', 'Sprøde skiver, blød kompot og stegte æblebåde', 'Blødt kød, sprød kant og frisk syre'],
   faar: ['Den klassiske ret, hvor flæsket bliver ved med at være sprødt.', 'Mere knas og mere æble.', 'En klassiker skåret til som en forret.'],
   oever: ['At stege fra kold pande.', 'At give samme råvare to teksturer.', 'At bage langsomt, presse og stege sprødt.'],
   koster: ['En pande.', 'En pande og en bageplade.', 'Kødet bages dagen før.'],
@@ -101,7 +101,7 @@ loeft('mueslibar', {
   s: ['Seje, ristede og lige søde nok', 'Nøddeagtige med syrlig frugt og mørk bund', 'Sprøde, seje og salte på samme tid'],
   faar: ['Barer, der ikke bliver til drys i tasken.', 'Mere smag fra smørret og syre fra frugten.', 'En bar, der ligner noget fra en god bager.'],
   oever: ['At koge sirup med termometer.', 'At brune smør og dyppe i chokolade.', 'At temperere chokolade, så den knækker.'],
-  koster: ['En gryde og en form.', 'Lidt mere skærearbejde.', 'Et ekstra lag, der skal køle.'],
+  koster: ['En gryde og en form.', 'Lidt mere at skære.', 'Et ekstra lag, der skal køle.'],
   foer: 'Holder sig to uger i en tæt dåse et køligt sted og tre måneder i fryseren.',
   st: [['Smuldrer', 'De blev ikke presset hårdt nok.'], ['Hårde', 'Siruppen kogte for længe.'], ['For søde', 'Mere salt og mørk chokolade.']],
   dele: [

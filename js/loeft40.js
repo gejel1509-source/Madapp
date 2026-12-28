@@ -4,7 +4,7 @@ const B = BYGGESTEN;
 const groenOlie = (urt, g, ord = urt) => ['Blend en hurtig grøn olie', 'blend', 0, 7, `Dyp [${urt}@${g}g] i kogende vand i 10 sekunder, køl i koldt vand, og klem det tørt. Blend med [rapsolie@60ml] i 2 minutter, og hæld olien gennem en si.`, 'Olien er klar og stærkt grøn.', 'Det korte dyp låser den grønne farve. Alt vandet skal ud, ellers bliver olien grumset.', 'Er den grumset, så lad den stå i et glas, og brug kun toppen.'];
 
 /* ---------- Ovnkartofler ---------- */
-const smagsolie = (ml) => GIV('olie', ['Træk smag i olien', 'pande', 3, 7, `Varm [olivenolie@${ml}ml] langsomt med [hvidløg@3fed], hakket, og [rosmarin@4g] i 5 minutter. Si olien, og gem det sprøde.`, 'Hvidløget er lysebrunt og sprødt.', 'Hvidløg kan ikke tåle en time i ovnen. Sådan får du smagen uden det bitre.', 'Er hvidløget mørkebrunt, så begynd igen.']);
+const smagsolie = (ml) => GIV('olie', ['Giv olien smag', 'pande', 3, 7, `Varm [olivenolie@${ml}ml] langsomt med [hvidløg@3fed], hakket, og [rosmarin@4g] i 5 minutter. Si olien, og gem det sprøde.`, 'Hvidløget er lysebrunt og sprødt.', 'Hvidløg kan ikke tåle en time i ovnen. Sådan får du smagen uden det bitre.', 'Er hvidløget mørkebrunt, så begynd igen.']);
 const koegNat = (g) => GIV('kart', P(['Kog dem i natronvand', 'kog', 8, 17, `Skær [kartoffel@${g}g] i stykker på 4 cm. Kog dem i 1 liter vand med [natron@0.25tsk+salt@2tsk] i 12 minutter, og lad dem dampe tørre i gryden i 2 minutter.`, 'Kanten er blød og lidt laset, men midten holder.', 'Natron gør overfladen til en tynd mos. Det er den mos, der bliver til skorpen.', 'Falder de helt ud, så lad dem køle, før du rører dem.']));
 loeft('ovnkartofler', {
   t: ['Ekstra sprøde ovnkartofler', 'Ovnkartofler vendt i stivelse med citronsalt og hvidløgscreme', 'Kartofler i tynde lag, presset og stegt sprøde'],
@@ -51,7 +51,7 @@ loeft('mos', {
     { h: 'Sprødt kartoffelskind og purløgsolie', t: [P(['Bag skrællerne sprøde', 'ovn', 7, 17, 'Skyl en håndfuld kartoffelskræller, tør dem helt, og vend dem med [rapsolie@1spsk+salt@0.25tsk]. Bag dem ved 200 °C i 14 minutter.', 'De er mørkegyldne og stive.', 'Skrællen smager mere af kartoffel end midten. Brug kun pæne skræller uden grønne pletter.', 'Er de seje, så giv dem 3 minutter mere.']), groenOlie('purløg', 20)] }]]],
   an: [['Server den blød', 'anret', 0, 1, 'Kom mosen i en varm skål, lav en fordybning med en ske, læg [smør@10g] i, og drys purløg over.', 'Smørret smelter og bliver til en lille sø.', 'Mos bliver tungere, jo koldere den er. Varm skålen med kogende vand først.', 'Er den blevet stiv, så rør 2 spsk varm mælk i.'],
     ['Løg på toppen', 'anret', 0, 1, 'Kom mosen i en varm skål, og læg de sprøde løg på lige før servering.', 'Løgene ligger tørre på toppen.', 'Damp gør løgene bløde på få minutter. Vent til alle sidder ned.', 'Er mosen blevet stiv, så rør 2 spsk varm mælk i.'],
-    ['Træk en sø på tallerkenen', 'anret', 0, 2, 'Følg tegningen. Læg en stor ske puré på en varm tallerken, tryk en fordybning, hæld olie i, og stik kartoffelskind ned i kanten.', 'Puréen flyder en lille smule ud og er blank.', 'Den skal være så blød, at den lige netop bliver liggende. Det er tegnet på en god puré.', 'Er den for stiv, så rør varm mælk i, en skefuld ad gangen.']],
+    ['Fordel den på tallerkenen', 'anret', 0, 2, 'Følg tegningen. Læg en stor ske puré på en varm tallerken, tryk en fordybning, hæld olie i, og stik kartoffelskind ned i kanten.', 'Puréen flyder en lille smule ud og er blank.', 'Den skal være så blød, at den lige netop bliver liggende. Det er tegnet på en god puré.', 'Er den for stiv, så rør varm mælk i, en skefuld ad gangen.']],
   pl: [[['mos', 98, 100, 0, 1.3, 'Kartoffelmos', 'Ske', 'Med en fordybning.'], ['kod', 98, 98, 0, .3, 'Smør', 'Kniv', 'I fordybningen.'], ['krummer', 98, 92, 0, .7, 'Purløg', 'Fingre', 'Til sidst.']],
     [['mos', 98, 100, 0, 1.3, 'Mos med brunet smør', 'Ske', 'Med en fordybning.'], ['ringe', 98, 92, 0, 1, 'Sprøde løg', 'Fingre', 'Til sidst.']],
     [['pure', 98, 102, 0, 1.4, 'Silkepuré', 'Bagsiden af en ske', 'Bredt ud.'], ['soe', 98, 100, 0, .3, 'Purløgsolie', 'Teske', 'I fordybningen.'], ['flager', 112, 82, 0, .9, 'Sprødt kartoffelskind', 'Fingre', 'Stukket ned i kanten.']]]
@@ -87,7 +87,7 @@ loeft('glaserede', {
 loeft('blomkaal', {
   t: ['Mørkristet blomkål med tahin', 'Blomkål i tykke skiver med brændt citron og mandler', 'Helt blomkålshoved lakeret med brunet smør og miso'],
   s: ['Næsten brændt, med cremet tahin', 'Mørk skorpe, blød midte og sød syre', 'Saftigt indeni, mørkt og blankt udenpå'],
-  faar: ['En kål, der smager af nødder.', 'Mere skorpe på hver bid.', 'En grøntsag, der kan bære midten af bordet.'],
+  faar: ['En kål, der smager af nødder.', 'Mere skorpe på hver bid.', 'En grøntsag, der kan være aftenens hovedret.'],
   oever: ['At turde give den nok varme.', 'At skære og vende store skiver.', 'At dampe, bage og lakere i ét stræk.'],
   koster: ['En bageplade.', 'En pande til mandler og citron.', 'Næsten ingen arbejde, men lang tid i ovnen.'],
   foer: 'Saucen holder sig tre dage på køl. Pisk lidt koldt vand i, før du bruger den.',

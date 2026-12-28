@@ -105,7 +105,7 @@ loeft('arme', {
 { const steg = (n, m, x) => GIV('pk', ['Steg dem roligt', 'pande', 4, 13, `Steg ${n} små pandekager i [smør@${m}g] i 2-3 minutter på hver side${x}.`, 'De er gyldne og faste i kanten.', 'Små er lettere at vende, og midten når at sætte sig.', 'Falder de fra hinanden, så giv dem et minut mere, før du vender.']);
 loeft('hytteostpandekager', {
   t: ['Pandekager af hytteost og havre', 'Syrniki med vaniljehytteost og varm bærkompot', 'Syrniki med citroncreme, honningkaramel og hasselnød'],
-  s: ['Bløde og mættende, med lune bær', 'Tykke, sprøde udenpå og cremede indeni', 'Ukrainske ostepandekager i deres pæneste tøj'],
+  s: ['Bløde og mættende, med lune bær', 'Tykke, sprøde udenpå og cremede indeni', 'Ukrainske ostepandekager som dessert'],
   faar: ['Masser af protein og ingen dårlig samvittighed.', 'Den østeuropæiske udgave, som er tyk som en frikadelle.', 'Sprødt, blødt, surt og nøddeagtigt på én gaffel.'],
   oever: ['At stege blide pandekager ved lav varme.', 'At dræne hytteost og forme en blød dej.', 'At koge en citroncreme og styre karamel.'],
   koster: ['En blender og en pande.', 'Et klæde til at presse osten.', 'En lille gryde mere til creme og karamel.'],
@@ -132,7 +132,7 @@ loeft('hytteostpandekager', {
 loeft('chia', {
   nat: true,
   t: ['Chiagrød med kokos og mango', 'Chiagrød med mangopuré og ristet kokos', 'Kokoschia i lag med mangogelé, limesirup og sprød sesam'],
-  s: ['Cremet kokos med sød mango og lime', 'Glat, sød og syrlig med noget, der knaser', 'Tre lag i et glas, og hver ske går hele vejen ned'],
+  s: ['Cremet kokos med sød mango og lime', 'Glat, sød og syrlig med noget, der knaser', 'Tre lag i et glas: creme, mango og sprød sesam'],
   faar: ['En morgenmad, der er færdig aftenen før.', 'Mango på to måder og en skarpere top.', 'Smager som en dessert fra Bangkok og kan spises klokken syv.'],
   oever: ['At røre på det rigtige tidspunkt.', 'At blende og sigte en puré.', 'At arbejde med husblas og lag.'],
   koster: ['En skål og et piskeris.', 'En blender og en pande.', 'To ting mere om aftenen.'],

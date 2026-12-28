@@ -1,7 +1,7 @@
 /* Kernen: gemte data, navigation, ark, beskeder og backup */
 (() => {
 const NØGLE = 'madapp', STD = () => ({ v: 1, prof: { p: 2, madpakke: 1, tid: 40, weekend: 200, dag: 0, spise: '18.00', styrke: 'mild', fravalg: ['svampe'], butikker: ['REMA 1000', 'Netto', 'Lidl', 'føtex', 'Bilka', 'MENY'], maxb: 2, komfur: 'keramisk', ovn: 'normal', tema: 'auto' },
-  uge: null, kurv: { egne: [], tjek: {}, vaek: {}, start: '' }, hjemme: {}, fav: [], log: [], laert: {}, egne: [], noter: [], valg: {}, ure: [], sidst: [], kok: null, set: {} });
+  uge: null, kurv: { egne: [], tjek: {}, vaek: {}, start: '' }, hjemme: {}, fav: [], log: [], laert: {}, egne: [], noter: [], valg: {}, ure: [], sidst: [], kok: null, set: {}, traener: { start: '', klar: {}, svar: {}, dom: {}, forsoeg: {}, fejl: {}, lavet: {}, stille: false } });
 let hukommelse = null;
 const laes = () => { try { return localStorage.getItem(NØGLE); } catch { return hukommelse; } };
 const ind = (o) => { const s = STD(); if (!o || typeof o !== 'object') return s; Object.keys(s).forEach(k => { if (o[k] !== undefined && o[k] !== null && (Array.isArray(s[k]) === Array.isArray(o[k]))) s[k] = s[k] && typeof s[k] === 'object' && !Array.isArray(s[k]) ? { ...s[k], ...o[k] } : o[k]; }); return s; };
@@ -27,7 +27,7 @@ let bt; window.besked = (t, fortryd) => { $$('.toast').forEach(x => x.remove());
 /* ---------- Ark nedefra ---------- */
 window.ark = (titel, indhold, o = {}) => { const d = document.createElement('dialog'); d.className = 'ark' + (o.fuld ? ' fuld' : ''); d.tabIndex = -1; d.setAttribute('autofocus', ''); d.setAttribute('aria-label', titel || o.navn || ''); d.innerHTML = `${titel ? `<header><h2>${e(titel)}</h2><button data-g="lukArk">Luk</button></header>` : ''}<div class="ind">${indhold}</div>`;
   d.addEventListener('click', ev => { if (ev.target === d) { const b = d.getBoundingClientRect(); if (ev.clientY < b.top || ev.clientY > b.bottom || ev.clientX < b.left || ev.clientX > b.right) d.close(); } }); d.addEventListener('close', () => { d.remove(); o.luk && o.luk(); });
-  let y0 = null, dy = 0; d.addEventListener('touchstart', ev => { y0 = d.scrollTop <= 0 && !ev.target.closest('input,textarea,select,.sa') ? ev.touches[0].clientY : null; dy = 0; }, { passive: true }); d.addEventListener('touchmove', ev => { if (y0 === null) return; dy = ev.touches[0].clientY - y0; if (dy > 0 && d.scrollTop <= 0) { d.style.transform = `translateY(${dy}px)`; d.style.animation = 'none'; } }, { passive: true }); d.addEventListener('touchend', () => { if (y0 === null) return; if (dy > 110) d.close(); else { d.style.transition = 'transform .25s'; d.style.transform = ''; } y0 = null; });
+  let y0 = null, dy = 0; d.addEventListener('touchstart', ev => { y0 = d.scrollTop <= 0 && !ev.target.closest('input,textarea,select,.sa,.spor') ? ev.touches[0].clientY : null; dy = 0; }, { passive: true }); d.addEventListener('touchmove', ev => { if (y0 === null) return; dy = ev.touches[0].clientY - y0; if (dy > 0 && d.scrollTop <= 0) { d.style.transform = `translateY(${dy}px)`; d.style.animation = 'none'; } }, { passive: true }); d.addEventListener('touchend', () => { if (y0 === null) return; if (dy > 110) d.close(); else { d.style.transition = 'transform .25s'; d.style.transform = ''; } y0 = null; });
   document.body.append(d); d.showModal(); d.focus({ preventScroll: true }); return d; };
 window.arkInd = (h) => { const d = $$('dialog.ark').pop(); if (d) { const t = d.scrollTop; $('.ind', d).innerHTML = h; d.scrollTop = t; } };
 window.lukAlle = () => $$('dialog.ark').forEach(d => d.close());
@@ -43,7 +43,7 @@ const mal = () => { const [navn, ...a] = sti(), f = V[navn] || V.uge; let v; try
   $('#app').innerHTML = v.h; document.body.classList.toggle('uden', !!v.uden); document.body.classList.toggle('oppe', !!v.over); document.title = (v.titel ? v.titel + ' · ' : '') + 'Madapp';
   const kurv = window.antalKøb ? antalKøb() : 0; $('#nav').innerHTML = FANER.map(([k, n]) => `<a href="#/${k}" ${k === v.fane ? 'aria-current="page"' : ''}>${n}${k === 'koeb' && kurv ? ` <small aria-label="${kurv} varer mangler">${kurv}</small>` : ''}</a>`).join('');
   const m = $('meta[name=theme-color]'); if (m) m.content = getComputedStyle(document.documentElement).getPropertyValue('--bg'); $$('.sa').forEach(x => { const p = $('[aria-pressed=true]', x); if (p) x.scrollLeft = p.getBoundingClientRect().left - x.getBoundingClientRect().left - 24; }); v.efter && v.efter(); tjekRul(); };
-window.opdater = () => { const y = scrollY; const vr = $$('.sa').map(x => x.scrollLeft); mal(); $$('.sa').forEach((x, i) => x.scrollLeft = vr[i] || 0); scrollTo(0, y); };
+window.opdater = () => { const y = scrollY; const vr = $$('.sa,.spor').map(x => x.scrollLeft); mal(); $$('.sa,.spor').forEach((x, i) => x.scrollLeft = vr[i] || 0); scrollTo(0, y); };
 const tjekRul = () => document.body.classList.toggle('rul', scrollY > 24); addEventListener('scroll', tjekRul, { passive: true });
 let sidste = location.hash;
 const naviger = () => { lukAlle(); rul[sidste] = scrollY; const til = location.hash, st = history.state; let frem = true; if (st && st.n !== undefined) { frem = st.n > nr; nr = st.n; } else { nr++; history.replaceState({ n: nr }, ''); } sidste = til;

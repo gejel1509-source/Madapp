@@ -6,7 +6,7 @@ const braend = (g, x = '') => GIV('peber', P(['Brænd peberfrugterne sorte', 'ov
 loeft('muhammara', {
   t: ['Muhammara med ristet peberfrugt og valnød', 'Grov muhammara med granatæble og mynte', 'Glat peberfrugtcreme med karamelliserede valnødder'],
   s: ['Sød, røget og let stærk', 'Mere bid og små, syrlige kerner', 'Fløjlsblød med salte, sprøde nødder'],
-  faar: ['En dip fra Syrien, der smager af mere, end der er i.', 'Samme dip, men med liv i overfladen.', 'En forret af peberfrugter.'],
+  faar: ['En dip fra Syrien med masser af smag af få ting.', 'Samme dip, men grovere og med mere knas.', 'En forret af peberfrugter.'],
   oever: ['At brænde og pille peberfrugt.', 'At blende groft og bygge bid.', 'At koge saft ind og karamellisere nødder.'],
   koster: ['Ovnen og en stavblender.', 'En morter og en håndfuld friske ting.', 'En lille gryde og en pande mere.'],
   foer: 'Bedst dagen efter. Holder sig tre dage på køl.',
@@ -74,7 +74,7 @@ loeft('squashfritter', {
   dele: [
   ['Fritter', [
     { h: 'Flade klatter stegt på panden', t: [vrid(500), TAG('squash', ['Rør dejen', 'rør', 0, 6, 'Smuldr [feta@80g], og vend den med squash, [æg@1stk+mel@5spsk+forårsløg@50g+mynte@8g+peber@0.25tsk].', 'Dejen hænger lige netop sammen.', 'Steg dem med det samme. Salten i fetaen trækker mere vand ud, så længe dejen står.', 'Er den våd, så rør 1 spsk mel mere i.']), ['Steg fritterne', 'pande', 7, 14, 'Steg flade klatter i [rapsolie@4spsk] i to omgange, 3 minutter på hver side. Læg dem på en rist.', 'De er dybt gyldne med mørke kanter.', 'En rist lader dampen slippe væk. På køkkenrulle bliver bunden blød.', 'Suger de olie, så var panden ikke varm nok.']] },
-    { h: 'Med majsstivelse og citronskal', t: [vrid(500), TAG('squash', ['Rør en let dej', 'rør', 0, 6, 'Smuldr [feta@80g], og vend den med squash, [æg@1stk+mel@3spsk+majsstivelse@2spsk+forårsløg@50g+dild@8g+peber@0.25tsk] og skal af [citron@0.5stk].', 'Dejen hænger lige netop sammen.', 'Majsstivelse danner ikke gluten. Derfor bliver skorpen sprød og ikke sej.', 'Er den våd, så rør 1 spsk stivelse mere i.']), ['Steg fritterne sprøde', 'pande', 7, 14, 'Steg flade klatter i [rapsolie@5spsk] i to omgange, 3 minutter på hver side. Tryk dem flade, når du har vendt dem. Læg dem på en rist.', 'Kanten er næsten som blonder.', 'Flade fritter har mere skorpe. Tryk først efter vending, for så holder de sammen.', 'Suger de olie, så var panden ikke varm nok.']] },
+    { h: 'Med majsstivelse og citronskal', t: [vrid(500), TAG('squash', ['Rør en let dej', 'rør', 0, 6, 'Smuldr [feta@80g], og vend den med squash, [æg@1stk+mel@3spsk+majsstivelse@2spsk+forårsløg@50g+dild@8g+peber@0.25tsk] og skal af [citron@0.5stk].', 'Dejen hænger lige netop sammen.', 'Majsstivelse danner ikke gluten. Derfor bliver skorpen sprød og ikke sej.', 'Er den våd, så rør 1 spsk stivelse mere i.']), ['Steg fritterne sprøde', 'pande', 7, 14, 'Steg flade klatter i [rapsolie@5spsk] i to omgange, 3 minutter på hver side. Tryk dem flade, når du har vendt dem. Læg dem på en rist.', 'Kanten er tynd og sprød.', 'Flade fritter har mere skorpe. Tryk først efter vending, for så holder de sammen.', 'Suger de olie, så var panden ikke varm nok.']] },
     { h: 'Runde med en kerne af feta', t: [vrid(600), TAG('squash', ['Rør og fyld dejen', 'rør', 0, 14, 'Vend squash med [æg@1stk+mel@4spsk+majsstivelse@2spsk+forårsløg@40g+mynte@8g+peber@0.25tsk]. Skær [feta@90g] i otte tern, og form dejen om dem til otte flade kugler. Vend dem i [panko@50g].', 'Fetaen er dækket hele vejen rundt.', 'Kernen bliver varm og blød. Panko giver en skorpe, der bliver ved med at være sprød.', 'Klistrer dejen, så gør hænderne våde.']), ['Steg dem i to omgange', 'pande', 6, 17, 'Steg fritterne i [rapsolie@8spsk] i to hold, 3½ minut på hver side. Læg dem på en rist, og drys med [salt@0.25tsk].', 'De er ens gyldne, også på siden.', 'Tykkere fritter skal have lidt lavere varme. Ellers er de mørke, før midten er varm.', 'Er de kolde i midten, så giv dem 4 minutter i ovnen ved 180 °C.']] }]],
   ['Creme', [
     { h: 'Yoghurt med hvidløg og citron', t: [['Rør yoghurtcremen', 'rør', 0, 3, 'Rør [græsk yoghurt@150g] med [hvidløg@0.5fed], revet, [citron@0.5stk:citronsaft] og [salt@0.13tsk].', 'Den er glat og smager friskt.', 'Kold og syrlig creme er det, der gør noget stegt let at spise.', 'Er hvidløget skarpt, så lad den stå i 10 minutter.']] },
@@ -127,7 +127,7 @@ const bagPN = (g, m) => TAG('plade', P(['Bag dem, og køl dem', 'ovn', 6, m + 17
 loeft('pebernoedder', {
   t: ['Sprøde pebernødder', 'Pebernødder med brunet smør og appelsinskal', 'Pebernødder på rug, dyppet i mørk chokolade'],
   s: ['Smørrige med et strejf af peber', 'Karamel, appelsin og varme krydderier', 'Mørke, sprøde og let bitre'],
-  faar: ['Julens snack uden tilsætning af noget underligt.', 'Den samme småkage, men med mere duft.', 'En pebernød, der passer til kaffe.'],
+  faar: ['Julens småkage af få, almindelige ting.', 'Den samme småkage, men med mere duft.', 'En pebernød, der passer til kaffe.'],
   oever: ['At arbejde koldt med en smørdej.', 'At bruge brunet smør i bagværk.', 'At temperere chokolade.'],
   koster: ['Det tager tid at trille.', 'En pande mere.', 'En skål chokolade og tålmodighed.'],
   foer: 'Holder sig tre uger i en tæt dåse. Dejen kan fryses i stænger i tre måneder.',

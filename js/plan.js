@@ -49,7 +49,7 @@ const portioner = (prof, r, i, start) => { const d = fraDato(plusDage(start, i))
 /* rest i åbnede pakker efter en ret: {vare: {m,u}} */
 const rester = (valgte, prof, hjemme = {}) => { const brug = {}; const bas = BASISVARER();
   valgte.forEach(({ r, p, byt, del, tid, niv, loft }) => byg(r, { p, byt, del, tid, niv, loft, styrke: prof.styrke }).ing.forEach(v => { const [m, u] = fæl(v.vareId, v.m, v.u), k = v.vareId; if (bas.has(k)) return; brug[k] = brug[k] || { m: 0, u, dage: 0 }; if (brug[k].u === u) brug[k].m += m; brug[k].dage++; }));
-  const ud = {}; Object.entries(brug).forEach(([k, b]) => { const P = PAK[k]; if (!P || P[1] !== b.u) return; const har = hjemme[k] && hjemme[k].u === b.u ? hjemme[k].m : 0, mangler = Math.max(0, b.m - har), pk = Math.ceil(mangler / P[0] - 0.08); const rest = har + Math.max(0, pk) * P[0] - b.m; ud[k] = { rest: Math.max(0, rest), u: b.u, pk: Math.max(0, pk), brug: b.m, dage: b.dage, andel: rest / P[0] }; }); return ud; };
+  const ud = {}; Object.entries(brug).forEach(([k, b]) => { const P = PAK[k]; if (!P || P[1] !== b.u) return; const har = hjemme[k] && hjemme[k].u === b.u ? hjemme[k].m : 0, mangler = Math.max(0, b.m - har), pk = Math.max(Math.ceil(mangler / P[0] - 0.08), !har && mangler > 0 ? 1 : 0); /* uden noget hjemme skal der altid købes mindst én */ const rest = har + Math.max(0, pk) * P[0] - b.m; ud[k] = { rest: Math.max(0, rest), u: b.u, pk: Math.max(0, pk), brug: b.m, dage: b.dage, andel: rest / P[0] }; }); return ud; };
 const frisk = (id) => holdbar(id) <= 16;
 /* faste retter på mærkedage: måned-dag */
 const HØJTID = { '11-10': ['and', 'Mortensaften'], '12-24': ['flaeskesteg', 'Juleaften'], '12-31': ['nytaarstorsk', 'Nytårsaften'] };
@@ -117,7 +117,7 @@ const indkoeb = (poster, prof, hjemme = {}, ekstra = []) => {
     const P = PAK[s.id]; const u = P && s.dele[P[1]] ? P[1] : Object.keys(s.dele)[0], har = hjemme[s.id];
     s.m = s.dele[u] || 0; s.u = u; const h = har && har.u === u ? har.m : 0; s.hjemme = h; s.mangler = Math.max(0, s.m - h);
     const andre = Object.entries(s.dele).filter(([x]) => x !== u).map(([x, m]) => MOTOR.maengde(m, x)); s.txt = [s.m ? MOTOR.maengde(s.egen && !s.til.length ? s.m : s.mangler, u) : ''].concat(andre).filter(Boolean).join(' + ');
-    if (P && P[1] === u && s.m) { s.pk = Math.ceil(s.mangler / P[0] - 0.08); s.pakke = MOTOR.maengde(P[0], P[1]); s.rest = Math.max(0, h + s.pk * P[0] - s.m); s.restTxt = s.rest > P[0] * .12 && holdbar(s.id) < 60 ? MOTOR.maengde(s.rest, u) : ''; }
+    if (P && P[1] === u && s.m) { s.pk = Math.max(Math.ceil(s.mangler / P[0] - 0.08), !h && s.mangler > 0 ? 1 : 0); s.pakke = MOTOR.maengde(P[0], P[1]); s.rest = Math.max(0, h + s.pk * P[0] - s.m); s.restTxt = s.rest > P[0] * .12 && holdbar(s.id) < 60 ? MOTOR.maengde(s.rest, u) : ''; }
     if (bas.has(s.id) && !s.egen) tjek.push(s); else if (h && (s.mangler <= s.m * 0.05 || s.pk < 1) && !s.egen) { s.har = true; tjek.push(s); } else koeb.push(s);
   });
   const ord = AFD.map(x => x[0]), nr = (a) => (ord.indexOf(a) + 1 || 50);

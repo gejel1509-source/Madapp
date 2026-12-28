@@ -4,7 +4,7 @@ const B = BYGGESTEN;
 const groenOlie = (urt, g) => ['Blend en hurtig grøn olie', 'blend', 0, 7, `Dyp [${urt}@${g}g] i kogende vand i 10 sekunder, køl i koldt vand, og klem det tørt. Blend med [rapsolie@60ml] i 2 minutter, og hæld olien gennem en si.`, 'Olien er klar og stærkt grøn.', 'Det korte dyp låser den grønne farve. Alt vandet skal ud, ellers bliver olien grumset.', 'Er den grumset, så lad den stå i et glas, og brug kun toppen.'];
 
 /* ---------- Flødekartofler ---------- */
-const traekFl = (fl, mk, x, y) => GIV('floede', ['Træk smag i fløden', 'gryde', 3, 10, `Varm [fløde@${fl}ml+mælk@${mk}ml+hvidløg@2fed+timian@4g+salt@1.75tsk+muskatnød@0.25tsk]${x} i 8 minutter, uden at det koger, og si det.`, 'Det dufter af hvidløg og timian og smager tydeligt salt.', y, 'Koger det op, så tag gryden af, og rør.']);
+const traekFl = (fl, mk, x, y) => GIV('floede', ['Giv fløden smag', 'gryde', 3, 10, `Varm [fløde@${fl}ml+mælk@${mk}ml+hvidløg@2fed+timian@4g+salt@1.75tsk+muskatnød@0.25tsk]${x} i 8 minutter, uden at det koger, og si det.`, 'Det dufter af hvidløg og timian og smager tydeligt salt.', y, 'Koger det op, så tag gryden af, og rør.']);
 const simrKart = TAG('floede', GIV('kart', ['Kog skiverne i fløden', 'simre', 4, 19, 'Skær [kartoffel@1000g] i 3 mm skiver uden at skylle dem. Lad dem simre i fløden i 8 minutter, og vend dem forsigtigt.', 'Fløden er tyknet, og skiverne kan bøjes.', 'Stivelsen på skiverne er det, der jævner saucen. Skyller du dem, bliver den tynd og skiller.', 'Sætter det sig i bunden, så skru ned, og flyt gryden.']));
 loeft('floedekartofler', {
   t: ['Flødekartofler', 'Flødekartofler med karamelliserede løg og sprød top', 'Gratin i lag, skåret i firkanter med flødesauce og purløg'],
@@ -37,7 +37,7 @@ const vendK = (navn, x) => TAG('kart kar', GIV('faerdig', [navn, 'pande', 5, 17,
 loeft('brunede', {
   t: ['Brunede kartofler', 'Brunede kartofler med brunet smør og æblecidereddike', 'Smørstegte kartofler med karamelfond og sprød skræl'],
   s: ['Blank karamel med et strejf af eddike', 'Mørkere, mindre søde og mere nøddeagtige', 'Sprøde kartofler, blank glasur og salt knas'],
-  faar: ['Julens kartofler, uden at karamellen klumper.', 'Dem, som også de voksne tager mere af.', 'En ny måde at spise noget helt kendt på.'],
+  faar: ['Julens kartofler, uden at karamellen klumper.', 'Dem, alle tager to gange af.', 'En ny måde at spise noget helt kendt på.'],
   oever: ['At smelte sukker tørt.', 'At styre sødme med smør og syre.', 'At lave en karamel, der er en sauce.'],
   koster: ['En pande og fuld opmærksomhed.', 'Lidt mere tålmodighed.', 'En gryde og en bageplade mere.'],
   foer: 'Kog og pil kartoflerne dagen før. Brun dem lige før servering.',
@@ -64,7 +64,7 @@ loeft('brunede', {
 
 /* ---------- Rødkål ---------- */
 loeft('roedkaal', {
-  t: ['Hjemmelavet rødkål', 'Rødkål med appelsin, stjerneanis og brunet smør', 'Glaseret rødkål i både med puré og syltet kål'],
+  t: ['Hjemmelavet rødkål', 'Rødkål med appelsin, stjerneanis og brunet smør', 'Glaserede rødkålsbåde med puré og syltet kål'],
   s: ['Sursød, krydret og blank', 'Rundere, mørkere og med frisk frugt', 'Mør og blank, silkeglat og sprød'],
   faar: ['Rødkål, der smager af kål og ikke af glas.', 'Mere dybde til anden og flæskestegen.', 'Rødkål på tre måder på samme tallerken.'],
   oever: ['At styre farve med syre.', 'At bygge krydderi og sødme.', 'At bruge en råvare i tre teksturer.'],
@@ -75,7 +75,7 @@ loeft('roedkaal', {
   ['Rødkål', [
     { h: 'Simret med æble og eddike', t: [GIV('kaal', ['Svits, og kom eddiken i', 'gryde', 5, 14, 'Svits [rødkål@1000g], snittet fint, i [smør@40g] i 8 minutter. Hæld [æblecidereddike@100ml] ved med det samme.', 'Kålen er faldet sammen og klar rød.', 'Syre holder farven rød. Uden den bliver kålen blå.', 'Er den blålig, så kom 1 spsk eddike mere i.']), TAG('kaal', P(['Lad den simre blank', 'simre', 2, 87, 'Kom [æble@200g], i tern, [æblejuice@200ml+sukker@70g+salt@1.5tsk+laurbær@2stk+kanelstang@1stk] i, og lad det simre under låg i 85 minutter. Rør af og til.', 'Kålen er mør og blank, og væsken er næsten væk.', 'Æblet koger ud og bliver til den sauce, der gør kålen blank.', 'Er der meget væske, så kog den væk uden låg.']))] },
     { h: 'Med appelsin og brunet smør', t: [GIV('kaal', ['Brun smør, og svits kålen', 'gryde', 5, 18, 'Brun [smør@50g] i 4 minutter. Svits [rødkål@1000g], snittet fint, i smørret i 8 minutter, og hæld [æblecidereddike@80ml] ved.', 'Kålen er klar rød og dufter af nødder.', 'Det brunede smør giver en tone af karamel, så du kan bruge mindre sukker.', 'Er den blålig, så kom 1 spsk eddike mere i.']), TAG('kaal', P(['Simr den med appelsin', 'simre', 2, 87, 'Kom [æble@200g], i tern, skal og saft af [appelsin@1stk], [æblejuice@150ml+brun farin@50g+salt@1.75tsk+stjerneanis@1stk+kanelstang@1stk+nelliker@3stk] i, og lad det simre under låg i 85 minutter.', 'Kålen er mørk, blank og mør.', 'Appelsin giver både syre, sødme og en let bitterhed fra skallen.', 'Er der meget væske, så kog den væk uden låg.']))] },
-    { h: 'Både bagt i æblejuice og eddike', t: [P(['Bag bådene i lage', 'ovn', 6, 92, 'Skær [rødkål@700g] i seks både gennem stokken. Læg dem i et fad med [æblejuice@300ml+æblecidereddike@80ml+brun farin@40g+smør@30g+salt@1.25tsk+laurbær@2stk]. Dæk med folie, og bag ved 180 °C i 90 minutter.', 'Bådene er møre helt ind til stokken.', 'Stokken holder bladene sammen, så kålen beholder formen.', 'Er de faste, så giv dem 15 minutter mere.']), ['Glasér bådene', 'pande', 6, 12, 'Hæld lagen over på en bred pande, og kog den ind i 7 minutter. Læg bådene i, og øs i 3 minutter, til de er blanke.', 'Lagen er sirup og hænger på bladene.', 'Al smagen fra fadet ender som en lak på kålen.', 'Er den for tyk, så rør 1 spsk vand i.']] }]],
+    { h: 'Både bagt i æblejuice og eddike', t: [P(['Bag bådene i lage', 'ovn', 6, 92, 'Skær [rødkål@700g] i seks både gennem stokken. Læg dem i et fad med [æblejuice@300ml+æblecidereddike@80ml+brun farin@40g+smør@30g+salt@1.25tsk+laurbær@2stk]. Dæk med folie, og bag ved 180 °C i 90 minutter.', 'Bådene er møre helt ind til stokken.', 'Stokken holder bladene sammen, så kålen beholder formen.', 'Er de faste, så giv dem 15 minutter mere.']), ['Glasér bådene', 'pande', 6, 12, 'Hæld lagen over på en bred pande, og kog den ind i 7 minutter. Læg bådene i, og øs i 3 minutter, til de er blanke.', 'Lagen er tyk som sirup og hænger på bladene.', 'Al smagen fra fadet ender som en lak på kålen.', 'Er den for tyk, så rør 1 spsk vand i.']] }]],
   ['Til', [
     { h: 'Som den er', t: [] },
     { h: 'Ristede valnødder', t: [P(['Rist valnødderne', 'pande', 5, 7, 'Rist [valnødder@50g] på en tør pande i 5 minutter, og hak dem groft med [salt@0.13tsk].', 'De dufter varmt og er lidt mørkere i kanten.', 'Den bløde kål mangler knas. Nødder klæder både sødt og surt.', 'Er nogle brændte, så smid dem ud.'])] },
@@ -90,7 +90,7 @@ loeft('roedkaal', {
 
 /* ---------- Rosenkål ---------- */
 loeft('rosenkaal', {
-  t: ['Sprøde rosenkål med bacon og æble', 'Rosenkål brændt i baconfedt med sennep og hasselnød', 'Rosenkål i blade og halve med æblecreme og sprød bacon'],
+  t: ['Sprøde rosenkål med bacon og æble', 'Rosenkål brændt i baconfedt med sennep og hasselnød', 'Rosenkål på to måder med æblecreme og sprød bacon'],
   s: ['Sprøde blade, salt bacon og syrligt æble', 'Mørk skorpe med skarp og sød glasur', 'Sprødt, cremet og friskt på samme tallerken'],
   faar: ['Rosenkål til dem, der siger, de ikke kan lide rosenkål.', 'Mere skorpe og en rigtig sauce.', 'Den mest oversete kål som en ret.'],
   oever: ['At lade være med at røre.', 'At bygge en hurtig glasur på panden.', 'At bruge samme grøntsag på to måder.'],

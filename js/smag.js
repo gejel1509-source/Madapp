@@ -3,7 +3,7 @@ window.SMAG = Object.fromEntries(`
 frikadeller|Saftige med sprød kant, mod kold og sursød agurk
 svinekaeber|Mørkt, sødt og så mørt, at gaflen er nok
 laks|Sprødt skind, smør og frisk dild
-flaesk|Salt og knasende, rundet af cremet persille
+flaesk|Salt og knasende flæsk med cremet persillesauce
 kartoffelsuppe|Fløjlsblød og mild, med salt bacon på toppen
 heltkylling|Gyldent skind, timian og søde rodfrugter
 aglio|Hvidløg, chili og citron i blank olie
@@ -15,7 +15,7 @@ carbonara|Æg, parmesan og salt bacon, helt uden fløde
 ratatouille|Solmodent og sødt, med et strejf af eddike
 krapow|Stærkt, salt og fuldt af basilikum
 stegteris|Sprøde kanter, soja og frisk ingefær
-roedkarry|Kokos, lime og en rolig varme
+roedkarry|Kokos, lime og mild varme
 ramen|Kraftig miso, marineret æg og sesam
 mapo|Silkeblød tofu i varm, salt sauce
 butterchicken|Mild, smørblød tomat med varme krydderier
@@ -32,7 +32,7 @@ torsk|Blank smørsauce, syre og salte kapers
 groedbroed|Mørk skorpe og en sej, saftig krumme
 aeblekage|Syrlige æbler, knuste makroner og kold fløde
 mousse|Tæt, mørk og let på samme tid
-vinaigrette|Skarp, blank og lige i balance
+vinaigrette|Skarp og blank, med syre og olie i balance
 misodressing|Salt, sød og fuld af ingefær
 yoghurtdressing|Kølig og syrlig med mynte
 tahindressing|Nøddeagtig og blød, med citron
@@ -126,7 +126,7 @@ pannacotta|Dirrende vanilje og syrlige bær
 tiramisu|Kraftig kaffe, luftig creme og kakao
 cremebrulee|Kold vanilje under knækkende karamel
 remoulade|Sprød, syrlig og mild af karry
-hollandaise|Varmt smør med citron og et pift
+hollandaise|Varmt smør med frisk citron
 salsaverde|Skarp, salt og dybt grøn
 tzatziki|Kold agurk, hvidløg og dild
 karrypasta|Duftende citrongræs og tør chilivarme
@@ -150,7 +150,7 @@ kungpao|Prikkende peber, sødt og syrligt
 yakiudon|Tykke, seje nudler i mørk soja
 pho|Stjerneanis og klar suppe over tyndt oksekød
 banhmi|Sprødt brød, sødsalt kød og syltet grønt
-larb|Lime, mynte og sprød, ristet ris
+larb|Lime, mynte og sprøde, ristede ris
 aloogobi|Ristet blomkål, gurkemeje og tomat
 jambalaya|Røget pølse, paprika og langsom varme
 shepherds|Dyb lammesauce under gylden mos

@@ -69,7 +69,7 @@ loeft('rabarbertrifli', {
 /* ---------- Bærcrumble ---------- */
 loeft('baercrumble', {
   t: ['Sommerbær med sprød havrecrumble', 'Bærcrumble med brunet smør og kold vaniljecreme', 'Varme bær, saltet havreknas og frossen yoghurt'],
-  s: ['Varme, syrlige bær under sprød havre', 'Knas i store klumper og creme ved siden af', 'Bærrene damper, yoghurten er frossen, og knaset er salt'],
+  s: ['Varme, syrlige bær under sprød havre', 'Knas i store klumper og creme ved siden af', 'Bærrene damper, yoghurten er frossen, og drysset er salt'],
   faar: ['En dessert, der næsten ikke kan gå galt.', 'Et låg, der er sprødt hele vejen ned.', 'Varmt og iskoldt i samme skefuld.'],
   oever: ['At smuldre koldt smør.', 'At bage låg og fyld hver for sig.', 'At fryse en creme uden maskine.'],
   koster: ['Et fad.', 'En bageplade og en creme mere.', 'Yoghurten fryses dagen før.'],
@@ -101,7 +101,7 @@ loeft('jordbaertaerte', {
   t: ['Jordbærtærte med vaniljecreme og chokolade', 'Jordbærtærte med mandelbund og luftig vaniljecreme', 'Jordbær, sprøde tærteflager, vaniljecreme og bærsirup'],
   s: ['Modne bær, kold vanilje og sprød bund', 'Ristet mandel i bunden og skum i cremen', 'En tærte, der er taget fra hinanden og samlet smukkere'],
   faar: ['Den klassiske sommertærte med en bund, der bliver ved med at være sprød.', 'Mere smag i bunden og en lettere creme.', 'Bunden er tynd som et blad og knaser i hver mundfuld.'],
-  oever: ['At blindbage og koge vaniljecreme.', 'At riste mandler til dej og løfte en creme.', 'At bage papirtyndt og bygge i højden.'],
+  oever: ['At forbage en bund og koge vaniljecreme.', 'At riste mandler til dej og løfte en creme.', 'At bage papirtyndt og bygge i højden.'],
   koster: ['En form og en gryde.', 'En blender til mandlerne.', 'En sirup mere og lidt tålmodighed.'],
   foer: 'Bund og creme kan laves dagen før. Saml højst to timer før.',
   st: [['Blød bund', 'Chokoladen dækkede ikke helt.'], ['Tynd creme', 'Den kogte ikke i et helt minut.'], ['Sure bær', 'Vend dem med lidt sukker i 10 minutter.']],
@@ -116,7 +116,7 @@ loeft('jordbaertaerte', {
     { h: 'Creme løftet med fløde og syre', t: [vanilje(300, 3, 50, 3), GIV('creme', luft(150, ' Vend [cremefraiche@50g] i til sidst.'))] }]],
   ['Jordbær', [
     { h: 'Friske jordbær', t: [GIV('baer', ['Gør bærrene klar', 'skær', 0, 6, 'Skyl [jordbær@600g] kort, dup dem helt tørre, og nip stilken af. Halvér de store.', 'De er tørre og blanke.', 'Skyl med stilken på, ellers suger de vand. Våde bær får cremen til at græde.', 'Er de sure, så vend dem med 1 spsk sukker i 10 minutter.'])] }, 0,
-    { h: 'Friske bær og klar jordbærsirup', t: [P(['Træk en jordbærsirup', 'gryde', 2, 39, 'Kom [jordbær@250g], halveret, og [sukker@40g] i en skål med film over en gryde med simrende vand i 30 minutter. Si saften fra uden at presse, og rør [citron@0.25stk:citronsaft] i.', 'Saften er klar, rød og dufter af marmelade.', 'Varme uden vand trækker ren saft ud. Den smager mere af jordbær end jordbærret selv.', 'Er den tynd, så kog den ind i 3 minutter.']), GIV('baer', ['Skær og lak bærrene', 'skær', 0, 9, 'Skær [jordbær@450g] i kvarter, og vend dem i 2 spsk af siruppen med [basilikum@5g], skåret fint.', 'De er spejlblanke med små grønne striber.', 'Basilikum får jordbær til at smage mere modne. Brug lidt, så man ikke kan gætte, hvad det er.', 'Er bærrene bløde, så skær dem i halve i stedet.'])] }]]],
+    { h: 'Friske bær og klar jordbærsirup', t: [P(['Lav jordbærsirup', 'gryde', 2, 39, 'Kom [jordbær@250g], halveret, og [sukker@40g] i en skål med film over en gryde med simrende vand i 30 minutter. Si saften fra uden at presse, og rør [citron@0.25stk:citronsaft] i.', 'Saften er klar, rød og dufter af marmelade.', 'Varme uden vand trækker ren saft ud. Den smager mere af jordbær end jordbærret selv.', 'Er den tynd, så kog den ind i 3 minutter.']), GIV('baer', ['Skær og lak bærrene', 'skær', 0, 9, 'Skær [jordbær@450g] i kvarter, og vend dem i 2 spsk af siruppen med [basilikum@5g], skåret fint.', 'De er spejlblanke med små grønne striber.', 'Basilikum får jordbær til at smage mere modne. Brug lidt, så man ikke kan gætte, hvad det er.', 'Er bærrene bløde, så skær dem i halve i stedet.'])] }]]],
   an: [['Fyld tærten', 'anret', 0, 9, 'Pisk cremen glat, fyld den i bunden, og sæt jordbærrene tæt med spidsen opad. Skær den i 6 stykker.', 'Der er ingen gul creme mellem bærrene.', 'Højst to timer før I spiser. Bærrene slipper saft fra det øjeblik, de bliver skåret.', 'Er cremen tynd, så stil tærten på køl i 30 minutter, før du skærer.'],
     ['Fyld tærten', 'anret', 0, 9, 'Fyld cremen i bunden, og sæt jordbærrene tæt med spidsen opad. Riv [citron@0.25stk:citronskal] over, og skær den i 6 stykker.', 'Skiven står med tre skarpe lag.', 'En luftig creme er blødere at skære. Brug en lang kniv, dyppet i varmt vand.', 'Flyder cremen, så stil tærten på køl i 30 minutter, før du skærer.'],
     ['Byg i højden', 'anret', 0, 9, 'Følg tegningen. Sæt en klat creme på tallerkenen, så intet glider, og læg en flage på. Læg creme og bær på, og gentag med endnu en flage.|Dryp sirup rundt om, og slut med hele blade [basilikum@3g].', 'Et lille, luftigt tårn med bær i kanten.', 'Saml i sidste øjeblik. Efter ti minutter er flagen blød, og så er det en almindelig tærte.', 'Vælter tårnet, så læg flagen skråt op ad cremen.']],
@@ -191,7 +191,7 @@ const steg = (x, y, m) => TAG('dej', ['Vend dem en kvart ad gangen', 'pande', 5,
 loeft('aebleskiver', {
   t: ['Luftige æbleskiver', 'Æbleskiver med brunet smør, æble og rørte bær', 'Æbleskiver med smeltet æblekaramel og syrlig bærsauce'],
   s: ['Sprøde, lette og fulde af kardemomme', 'Et stykke rigtigt æble i midten af hver', 'Bid igennem skorpen, og karamellen løber ud'],
-  faar: ['Æbleskiver, som de smager uden for pakken.', 'Der er æble i æbleskiverne igen.', 'Den bedste overraskelse i hele december.'],
+  faar: ['Langt bedre end dem fra posen.', 'Der er æble i æbleskiverne igen.', 'Den bedste overraskelse i hele december.'],
   oever: ['At vende kvarte omgange.', 'At skjule et fyld og styre varmen.', 'At koge en karamel, der er fast kold og flydende varm.'],
   koster: ['En æbleskivepande.', 'Et æble og en pande mere.', 'Karamellen laves dagen før.'],
   foer: 'Færdige æbleskiver kan fryses. Varm dem i 8 minutter ved 180 °C.',

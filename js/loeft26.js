@@ -5,7 +5,7 @@ const B = BYGGESTEN;
 /* ---------- Ratatouille ---------- */
 { const steg = (a) => ['Steg grøntsagerne hver for sig', 'pande', 7, 24, `Skær [aubergine@${a}g+squash@300g+rød peberfrugt@250g] i tern på 2 cm.|Steg dem i hver sit hold i [olivenolie@4spsk] med [salt@1tsk], til de er gyldne.`, 'Hver slags har farve og er lige blevet mør.', 'Hver grøntsag har sin egen tid. Steges de sammen, koger de, og alt smager ens.', 'Suger auberginen al olien, så kom en skefuld vand på i stedet for mere olie.'];
 loeft('ratatouille', {
-  t: ['Ratatouille stegt i lag', 'Ratatouille med bagt peberfrugt og sprød polenta af brød', 'Ratatouille i tynde skiver over peberfrugtsauce'],
+  t: ['Ratatouille stegt i lag', 'Ratatouille med bagt peberfrugt og sprøde brødstave', 'Ratatouille i tynde skiver over peberfrugtsauce'],
   s: ['Solmodent og sødt, med et strejf af eddike', 'Røget peberfrugt og noget, der knaser til', 'Skiver så tynde som mønter i en spiral'],
   faar: ['Hver grøntsag kan smages.', 'Mere røg, mere sødme og en sauce, der er kogt helt ind.', 'Den fra filmen. Den er opfundet af en rigtig kok, og den er sjov at lave.'],
   oever: ['At stege i hold.', 'At flå peberfrugt og bygge en tyk tomatbund.', 'At skære helt ens og bage under låg af papir.'],
@@ -49,7 +49,7 @@ loeft('karrykylling', {
     { h: 'Pocheret bryst', t: [GIV('kyl', poch(300))] },
     { h: 'Lår, og skindet bagt til chips', t: [P(['Bag kyllingelårene', 'ovn', 7, 47, 'Dup [kyllingelår@600g] tørre, og krydr med [salt@0.75tsk]. Bag dem ved 200 °C i 45 minutter til mindst 75 °C ved benet, gerne 85 °C.', 'Skindet er gyldent, og kødet slipper benet.', 'Lår har mere fedt og mere smag. I en kold salat er det forskellen på tør og saftig.', 'Er kødet sejt ved benet, så giv det 10 minutter mere.']), GIV('kyl', ['Pluk kødet, og bag skindet', 'ovn', 6, 13, 'Træk skindet af, læg det fladt mellem to stykker bagepapir, og bag det ved 180 °C i 10 minutter.|Pluk kødet i mundrette stykker, og køl det.', 'Skindet er stift og gyldent.', 'Smid aldrig skindet ud. Det er kyllingens bedste chips.', 'Er skindet blødt, når det er koldt, så giv det 4 minutter mere.'])] }, 1]],
   ['Karrycreme', [
-    { h: 'Karry varmet i olie', t: [['Væk karryen', 'pande', 4, 2, 'Varm [karry@2tsk] i [rapsolie@1spsk] i 40 sekunder, og lad den køle.', 'Den dufter kraftigt og er mørkere.', 'Rå karry i mayonnaise smager støvet. Fedt og varme vækker den.', 'Er den brændt, så begynd igen.'], TAG('kyl', ['Rør karrysalaten', 'rør', 0, 6, 'Rør karryolien med [mayonnaise@50g+cremefraiche@75g+citron@0.33stk:citronsaft+salt@0.25tsk].|Vend kylling i tern, [æble@100g] og [selleri@60g], i helt små tern, i.', 'Den er gul og holder sammen.', 'Æble og selleri er der for knasets skyld. Skær dem ens og småt.', 'Er den tynd, så stil den på køl i 10 minutter.'])] },
+    { h: 'Karry varmet i olie', t: [['Rist karryen', 'pande', 4, 2, 'Varm [karry@2tsk] i [rapsolie@1spsk] i 40 sekunder, og lad den køle.', 'Den dufter kraftigt og er mørkere.', 'Rå karry i mayonnaise smager støvet. Fedt og varme vækker den.', 'Er den brændt, så begynd igen.'], TAG('kyl', ['Rør karrysalaten', 'rør', 0, 6, 'Rør karryolien med [mayonnaise@50g+cremefraiche@75g+citron@0.33stk:citronsaft+salt@0.25tsk].|Vend kylling i tern, [æble@100g] og [selleri@60g], i helt små tern, i.', 'Den er gul og holder sammen.', 'Æble og selleri er der for knasets skyld. Skær dem ens og småt.', 'Er den tynd, så stil den på køl i 10 minutter.'])] },
     { h: 'Svitset løg, karry og et strejf af æble', t: [['Svits løg og karry', 'pande', 4, 7, 'Svits [skalotteløg@40g], finthakket, i [rapsolie@1spsk] i 4 minutter. Rør [karry@1spsk] i, og svits i 40 sekunder. Lad det køle.', 'Løget er blankt og helt gult.', 'Løget giver sødme og krop. Uden det er karry kun et krydderi.', 'Er det brændt på, så begynd igen.'], TAG('kyl', ['Rør karrysalaten', 'rør', 0, 7, 'Rør løget med [mayonnaise@50g+cremefraiche@75g+æblejuice@1spsk+citron@0.33stk:citronsaft+salt@0.25tsk].|Vend kylling, [æble@120g+selleri@60g], i helt små tern, i.', 'Den er gul og holder sammen.', 'Æblejuice giver den sødme, som mango chutney ellers står for. Den gør karryen rund.', 'Er den tynd, så stil den på køl i 10 minutter.'])] }, 1]],
   ['Brød og top', [
     { h: 'Rugbrød og purløg', t: [] },
@@ -66,7 +66,7 @@ loeft('karrykylling', {
 /* ---------- Æggemuffins ---------- */
 loeft('aeggemuffins', {
   t: ['Æggemuffins med spinat og feta', 'Æggemuffins med bacon, spinat og sprød kartoffelbund', 'Æggecremer med spinat, røget ost og tomatkompot'],
-  s: ['Luftigt æg med spinat og salt feta', 'En hel morgenmad i hånden', 'Bagt i vandbad, så de ryster som en crème'],
+  s: ['Luftigt æg med spinat og salt feta', 'En hel morgenmad i hånden', 'Bagt i vandbad, så de er bløde og dirrer let'],
   faar: ['Morgenmad til tre dage på én plade.', 'Bunden er sprød, og baconen er med.', 'Den samme muffin, bagt som en crème brûlée.'],
   oever: ['At tørre fyld, så æg ikke bliver vandet.', 'At bygge bund, fyld og æg i lag.', 'At bage i vandbad.'],
   koster: ['En muffinform og en pande.', 'Kartoflerne skal rives og forbages.', 'Et vandbad og lidt tålmodighed.'],
@@ -104,7 +104,7 @@ const nu = (t) => { const [a, ...r] = t; return F([a, ...r]); };
 loeft('pulledpork', {
   t: ['Pulled pork i ovn med coleslaw', 'Pulled pork med sprøde kanter, egen bbq og æbleslaw', 'Presset og lakeret nakke med majscreme og syltet kål'],
   s: ['Sødt, røget og langsomt mørt', 'Revet, vendt i sky og ristet en gang til', 'Skåret i blokke, stegt sprød og glaseret'],
-  faar: ['Ti minutters arbejde og en ovn, der gør resten.', 'Sprøde kanter i hver mundfuld og en sauce uden flaske.', 'Gæstemad af den billigste udskæring.'],
+  faar: ['Ti minutters arbejde og en ovn, der gør resten.', 'Sprøde kanter i hver mundfuld og en sauce, du selv har lavet.', 'Gæstemad af den billigste udskæring.'],
   oever: ['At vente på den rigtige temperatur.', 'At koge en bbq-sauce fra bunden.', 'At presse kød koldt, stege det igen og lakere det.'],
   koster: ['Et fad og en hel dag derhjemme.', 'En gryde mere.', 'Kødet steges og presses dagen før.'],
   foer: 'Revet kød holder sig tre dage på køl og tre måneder i fryseren, helst i sin egen sky.',
@@ -127,7 +127,7 @@ loeft('pulledpork', {
     { h: 'Majscreme og brændt majs', t: [['Blend en majscreme', 'blend', 4, 13, 'Kog [majs@500g+fløde@150ml+smør@30g+salt@0.75tsk] i 8 minutter.|Blend det i 2 minutter, og pres cremen gennem en si.', 'Den er lysegul og helt glat.', 'Majs har stivelse nok til at tykne selv. Skallerne skal blive i sien.', 'Er den tynd, så kog den ind i 2 minutter.'], ['Brænd majsen', 'pande', 9, 6, 'Dup [majs@200g] tør, og rist den på en glohed pande med [rapsolie@1tsk]. Lad den ligge stille i 1 minut ad gangen.', 'Den har sorte pletter og popper lidt.', 'Sukkeret i majsen brænder let. De sorte pletter er pointen.', 'Damper den, var panden for kold. Skru op.']] }]]],
   an: [['Saml', 'anret', 0, 3, 'Læg kød på bollerne, så bbq og slaw. Server resten af slawen til.', 'Bollen er høj, og saucen løber lidt.', 'Slaw oven på kødet, så bunden ikke bliver våd.', 'Er kødet køligt, så varm det i skyen.'],
     ['Saml', 'anret', 0, 3, 'Læg syltet agurk på bollerne, så det sprøde kød, bbq og æbleslaw.', 'Du kan se de mørke, sprøde stykker i siden.', 'Agurken nederst er syre, som ingen ser komme.', 'Er kødet blevet blødt, så giv det 2 minutter mere i ovnen.'],
-    ['Anret', 'anret', 0, 4, 'Følg tegningen. Læg en skefuld majscreme på varme tallerkener, og stil den lakerede blok på.|Læg syltet rødkål i en tot op ad den, drys med brændt majs, og sæt tre prikker bbq. Slut med [forårsløg@30g] i skrå ringe.', 'Blokken er blank, og kålen lyser pink.', 'Gult, pink og næsten sort. Den laver sin egen pynt.', 'Er lakken stivnet, så pensl den med en dråbe varmt vand.']],
+    ['Anret', 'anret', 0, 4, 'Følg tegningen. Læg en skefuld majscreme på varme tallerkener, og stil den lakerede blok på.|Læg syltet rødkål i en tot op ad den, drys med brændt majs, og sæt tre prikker bbq. Slut med [forårsløg@30g] i skrå ringe.', 'Blokken er blank, og kålen er knaldpink.', 'Gult, pink og næsten sort. Den laver sin egen pynt.', 'Er lakken stivnet, så pensl den med en dråbe varmt vand.']],
   pl: [[['burger', 90, 98, 0, 1.15, 'Pulled pork-bolle', 'Hænder', 'Til venstre.'], ['tot', 144, 116, 0, .8, 'Coleslaw', 'Tang', 'Til højre.']],
     [['burger', 88, 96, 0, 1.15, 'Pulled pork-bolle', 'Hænder', 'Til venstre.'], ['tot', 142, 104, 0, .8, 'Æbleslaw', 'Tang', 'Til højre.'], ['rundskiver', 126, 144, 0, .7, 'Syltet agurk', 'Fingre', 'Foran.']],
     [['pure', 76, 98, 0, 1, 'Majscreme', 'Ske', 'Ét træk.'], ['firkant', 108, 98, -6, .85, 'Lakeret nakke', 'Palet', 'På cremen.'], ['tot', 140, 78, 0, .65, 'Syltet rødkål', 'Pincet', 'Op ad kødet.'], ['aerter', 132, 128, 0, .6, 'Brændt majs', 'Ske', 'Foran.'], ['prikker', 92, 146, 0, .8, 'Bbq', 'Sprøjteflaske', 'Tre prikker.'], ['ringe', 104, 74, 0, .6, 'Forårsløg', 'Pincet', 'Til sidst.']]]

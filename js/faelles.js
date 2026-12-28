@@ -26,9 +26,22 @@ const medOvn = (r, b) => { if (LUFT() && !r.egen) { b.steps = b.steps.map(ovnTri
 window.bygR = (r, v, ren) => medOvn(r, MOTOR.byg(r, { p: v.p, tid: v.tid, niv: v.niv, loft: v.loft, byt: v.byt, del: v.del, styrke: v.styrke || S.prof.styrke }, ren ? undefined : b));
 /* en ret som på et menukort: navn, én linje om smagen, tid */
 window.smagslinje = (r, v) => r.niv && v && v.niv !== undefined && v.niv !== null ? r.niv.s[+v.niv] : SMAG[r.id] || String(r.why || '').split(/(?<=[.!?]) /)[0].replace(/\.$/, '');
-const retInd = (r, x) => `<span class="n">${e(navnAf(r, x.v || PLAN.tilpas(r, S.prof)))}</span><span class="t">${r.niv && !x.v ? 'fra ' : ''}${MOTOR.tidstekst(x.v ? PLAN.tidAf(r, x.v) : r.min)}</span><span class="s">${e(smagslinje(r, x.v))}</span>${x.mk ? `<span class="s mk">${e(x.mk)}</span>` : ''}`;
-window.ret = (r, x = {}) => x.g ? `<button class="ret" data-g="${x.g}" data-a="${e(x.a)}">${retInd(r, x)}</button>` : `<a class="ret" href="${x.h || '#/opskrift/' + r.id}">${retInd(r, x)}</a>`;
-window.retter = (rs, x = {}) => `<div>${rs.map(r => ret(r, typeof x === 'function' ? x(r) : x)).join('')}</div>`;
+const retInd = (r, x) => `<span class="n">${e(navnAf(r, x.v || PLAN.tilpas(r, S.prof)))}</span><span class="t">${r.niv && !x.v ? 'fra ' : ''}${MOTOR.tidstekst(x.v ? PLAN.tidAf(r, x.v) : r.min)}</span>${x.mk ? `<span class="s mk">${e(x.mk)}</span>` : ''}`;
+const mini = (r) => `<span class="kb">${billede(retfoto(r))}</span>`;
+window.ret = (r, x = {}) => x.g ? `<button class="ret th" data-g="${x.g}" data-a="${e(x.a)}">${mini(r) + retInd(r, x)}</button>` : `<a class="ret th" href="${x.h || '#/opskrift/' + r.id}">${mini(r) + retInd(r, x)}</a>`;
+/* fotokort. Fotoet viser en råvare fra retten, ikke retten selv */
+const kortInd = (f, t, u, mk) => `<span class="kb">${billede(f)}${mk ? `<i>${e(mk)}</i>` : ''}</span><b>${delbar(t)}</b>${u ? `<small>${e(u)}</small>` : ''}`;
+window.kort = (h, f, t, u = '', mk = '') => h[0] === '!' ? (([g, a = '']) => `<button class="kort" data-g="${g}" data-a="${e(a)}">${kortInd(f, t, u, mk)}</button>`)(h.slice(1).split('|')) : `<a class="kort" href="${e(h)}">${kortInd(f, t, u, mk)}</a>`;
+window.retkort = (r, x = {}) => kort(x.h || '#/opskrift/' + r.id, retfoto(r), navnAf(r, x.v || PLAN.tilpas(r, S.prof)), (r.niv && !x.v ? 'fra ' : '') + MOTOR.tidstekst(x.v ? PLAN.tidAf(r, x.v) : r.min), x.mk || '');
+/* naboer i et gitter får ikke samme foto, hvis rækkefølgen kan undgå det */
+const spred = (rs) => { const ud = [], ko = rs.slice(); while (ko.length) { const nær = ud.slice(-3).map(retfoto), i = ko.findIndex(r => !nær.includes(retfoto(r))); ud.push(ko.splice(i < 0 ? 0 : i, 1)[0]); } return ud; };
+window.retter = (rs, x = {}) => `<div class="gitter">${spred(rs).map(r => retkort(r, typeof x === 'function' ? x(r) : x)).join('')}</div>`;
+window.retspor = (rs) => `<div class="spor">${spred(rs).map(r => retkort(r)).join('')}</div>`;
+window.retrk = (rs) => `<div>${rs.map(r => ret(r)).join('')}</div>`;
+window.flise = (h, f, t, u = '', kl = '') => `<a class="flise ${kl}" href="${e(h)}">${f ? billede(f) : ''}<b>${e(t)}</b>${u ? `<small>${e(u)}</small>` : ''}</a>`;
+window.vej = (h, t, u = '') => `<a class="vej" href="${e(h)}"><b>${e(t)}</b>${u ? `<small>${e(u)}</small>` : ''}</a>`;
+window.fakta = (xs) => { const l = xs.filter(x => x && x[1]); return `<div class="fakta ${l.length === 2 ? 'to' : ''}">${l.map(([a, b]) => `<div><span>${a}</span><b>${e(b)}</b></div>`).join('')}</div>`; };
+window.top1 = (f) => f ? `<div class="top">${billede(f).replace('loading="lazy" ', '')}</div>` : '';
 /* rækker, der fører et sted hen. "!navn|a" kalder en handling */
 window.raekke = (h, t, u = '', r = '') => { const ind = `<span class="g"><b>${e(t)}</b>${u ? `<span class="sub">${e(u)}</span>` : ''}</span>${r ? `<span class="r">${e(r)}</span>` : ''}`; if (!h) return `<div class="rae">${ind}</div>`; if (h[0] === '!') { const [g, a = ''] = h.slice(1).split('|'); return `<button class="rae" data-g="${g}" data-a="${e(a)}">${ind}</button>`; } return `<a class="rae" href="${e(h)}"${h.startsWith('http') ? ' target="_blank" rel="noopener noreferrer"' : ''}>${ind}</a>`; };
 /* ord og forklaring i to spalter */
@@ -76,14 +89,17 @@ window.kortNavn = (id) => ingOf(id).n.replace(/^friske? /, '');
 /* ord i løbende tekst, man kan trykke på. Kommaet følger ordet */
 window.remse = (xs, sidst = '.') => `<p class="ordene">${xs.map((x, i) => `<span>${x}${i < xs.length - 1 ? ',' : sidst}</span>`).join(' ')}</p>`;
 window.ordene = (ids, sidst = '.') => remse(ids.map(id => `<button data-g="raavare" data-a="${e(id)}">${e(kortNavn(id))}</button>`), sidst);
+window.raaspor = (ids) => { const x = ids.filter(raafoto); return `<div class="spor smal">${x.map(i => kort('#/raavare/' + encodeURIComponent(i), raafoto(i), stort(kortNavn(i)))).join('')}</div>`; };
+/* ét stykke viden om dagen, det samme hele dagen */
+window.dagensViden = () => { const d = new Date(); return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2026, 0, 1)) / 864e5) % INDSIGT.length; };
 window.saesonvalg = () => { const nu = MOTOR.saesonNu(); return `<div class="sa" role="group" aria-label="Årstid">${MOTOR.SAES.map(s => `<button data-g="saeson" data-a="${s}" aria-pressed="${SA() === s}">${AARSTID[s].navn}${s === nu && SA() !== nu ? '<small>nu</small>' : ''}</button>`).join('')}</div>`; };
-G.saeson = (s) => { S.nuSaeson = s === MOTOR.saesonNu() ? null : s; if (document.startViewTransition) document.startViewTransition(opdater); else opdater(); };
+G.saeson = (s) => { S.nuSaeson = s === MOTOR.saesonNu() ? null : s; if (document.startViewTransition && !matchMedia('(prefers-reduced-motion:reduce)').matches) { const t = document.startViewTransition(opdater); [t.finished, t.ready, t.updateCallbackDone].forEach(l => l.catch(() => {})); } else opdater(); };
 /* øverste linje er tekst. Den store overskrift står i siden, den lille kommer frem, når man ruller */
 window.hoved = (t, x = '') => `<header class="bar"><span class="navn">${e(t)}</span>${x}<button data-g="søg">Søg</button></header><div class="sek"><h1>${e(t)}</h1></div>`;
 /* lange sammensatte ord må kun deles, hvor delene mødes */
-window.delbar = (t) => e(t).replace(/(chokolade|hytteost|rabarber|jordbær|granatæble)(mousse|cookies|pandekager|lemonade|kerner)/gi, '$1\u00ad$2');
+window.delbar = (t) => e(t).replace(/(chokolade|hytteost|rabarber|jordbær|granatæble|hokkaido|hasselnødde|hvidløgs|peberrods|smørdampede|blomkåls|jordskokke|kartoffel)(mousse|cookies|pandekager|lemonade|kerner|græskar|olie|mayo|suppe|salat|puré)/gi, '$1\u00ad$2');
 /* "45 min, heraf 20 min med hænderne", men ikke når det er det samme */
 window.tidMed = (min, act, ved = 'med hænderne') => act >= min - 2 ? `${MOTOR.tidstekst(min)}, og du er i gang hele tiden` : `${MOTOR.tidstekst(min)}, heraf ${MOTOR.tidstekst(act)} ${ved}`;
-window.under = (t, x = '', o = {}) => `<header class="bar"><button data-g="tilbage">Tilbage</button><span class="navn">${e(t)}</span>${x}</header>${o.uden ? '' : `<div class="sek"><h1 class="under">${delbar(t)}</h1>${o.led ? `<p class="led">${e(o.led)}</p>` : ''}</div>`}`;
+window.under = (t, x = '', o = {}) => `<header class="bar"><button data-g="tilbage">Tilbage</button><span class="navn">${e(t)}</span>${x}</header>${top1(o.foto)}${o.uden ? '' : `<div class="sek"><h1 class="under">${delbar(t)}</h1>${o.led ? `<p class="led">${e(o.led)}</p>` : ''}</div>`}`;
 G.fav = (id, el) => { const i = S.fav.indexOf(id); i < 0 ? S.fav.unshift(id) : S.fav.splice(i, 1); gem(); $$(`[data-g=fav][data-a="${id}"]`).forEach(x => { x.setAttribute('aria-pressed', i < 0); x.textContent = i < 0 ? 'Gemt' : 'Gem'; }); besked(i < 0 ? 'Gemt som favorit' : 'Fjernet fra favoritter'); };
 })();

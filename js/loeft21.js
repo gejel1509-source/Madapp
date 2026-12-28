@@ -3,7 +3,7 @@
 const B = BYGGESTEN;
 
 /* ---------- Smashburger ---------- */
-{ const smash = (lag) => TAG('sovs bolle', ['Smash bøfferne', 'pande', 9, 7, `Læg [løg@80g], i papirtynde ringe, på en glohed pande, og sæt kuglerne oven på. Pres dem helt flade i de første 30 sekunder.|Krydr med [salt@0.75tsk+peber@0.5tsk]. Vend efter 2 minutter, læg [cheddar@${lag}g] på, og steg til 75 °C.`, 'Kanten er tynd og sprød som blonde, og osten løber.', 'Mere brun overflade er mere smag. Presser du efter 30 sekunder, presser du kun saften ud.', 'Klæber bøffen, så skrab den fri med en stiv spartel. Skorpen skal med.']);
+{ const smash = (lag) => TAG('sovs bolle', ['Smash bøfferne', 'pande', 9, 7, `Læg [løg@80g], i papirtynde ringe, på en glohed pande, og sæt kuglerne oven på. Pres dem helt flade i de første 30 sekunder.|Krydr med [salt@0.75tsk+peber@0.5tsk]. Vend efter 2 minutter, læg [cheddar@${lag}g] på, og steg til 75 °C.`, 'Kanten er papirtynd og sprød, og osten løber.', 'Mere brun overflade er mere smag. Presser du efter 30 sekunder, presser du kun saften ud.', 'Klæber bøffen, så skrab den fri med en stiv spartel. Skorpen skal med.']);
 loeft('smash', {
   t: ['Smashburger', 'Smashburger med karamelliseret løg og burgersauce', 'Smashburger i hjemmebagt kartoffelbolle med sprøde løg'],
   s: ['Papirtynde, sprøde kanter og smeltet ost', 'To kugler ad gangen, sødt løg og syrlige agurker', 'Blød, lun bolle bagt samme dag og røget sauce'],
@@ -40,7 +40,7 @@ loeft('smash', {
 loeft('maccheese', {
   t: ['Mac and cheese med sprød top', 'Mac and cheese med røget bacon og karamelliseret løg', 'Mac and cheese stegt i skiver med tomatkompot og ostechips'],
   s: ['Cremet cheddar under en sprød top', 'Tre oste, røg og dybt sødt løg', 'Sprød skorpe, flydende midte og syrlig tomat'],
-  faar: ['Mild og cremet mad til en kold aften.', 'En rundere ostesauce og noget, der bider igen.', 'Børnemaden som forret på en restaurant.'],
+  faar: ['Mild og cremet mad til en kold aften.', 'En rundere ostesauce med røget bacon og søde løg.', 'Børnemaden som forret på en restaurant.'],
   oever: ['At smelte ost uden at den skiller.', 'At blande oste efter smag og smelt.', 'At størkne en sauce, skære den og stege den.'],
   koster: ['En gryde og et fad.', 'En pande mere og tålmodighed med løget.', 'Den laves dagen før og steges kold.'],
   foer: 'Kan samles om morgenen og bages om aftenen. Giv den så 10 minutter mere.',

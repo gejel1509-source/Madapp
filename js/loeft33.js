@@ -137,7 +137,7 @@ const koel = P(['Køl cremen helt', 'køl', 0, 242, 'Tag formene op af vandet, o
 loeft('cremebrulee', {
   t: ['Crème brûlée', 'Crème brûlée med appelsin og tynd karamel under grillen', 'Vaniljecreme med karamelflager, syrlige bær og smørknas'],
   s: ['Kold vanilje under knækkende karamel', 'Tyndere skorpe og et strejf af appelsin', 'Karamellen er blevet til glas, og bærrene giver syre'],
-  faar: ['Knækket, som man sidder og venter på, uden gasbrænder.', 'En skorpe, der er så tynd som på restaurant.', 'De samme smage, men lettere og smukkere.'],
+  faar: ['Den sprøde skorpe, man knækker med skeen, helt uden gasbrænder.', 'En skorpe, der er så tynd som på restaurant.', 'De samme smage, men lettere og smukkere.'],
   oever: ['At bage creme i vandbad.', 'At lave karamelstøv og bruge grillen.', 'At vende en klassiker til en tallerken.'],
   koster: ['En gryde og fire små forme.', 'En blender til karamellen.', 'Cremen bages dagen før.'],
   foer: 'Cremen kan stå to dage på køl. Karamellen skal på i sidste øjeblik.',
