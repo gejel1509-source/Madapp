@@ -19,12 +19,15 @@ const ov2 = D.filter(s => s.ovn); ov2.forEach((s, i) => { const n = ov2[i + 1]; 
 /* laksen: to døgn i salt */
 nej((new Date('2026-12-31T09:00') - new Date('2026-12-29T09:00')) / 36e5 === 48, 'to døgn');
 /* indkøb mod brug */
+const br = (id, v) => (alle.find(s => s.id === id).brug.find(b => b[0] === v) || [])[1];
 const K = Object.fromEntries(N.koeb.flatMap(([, xs]) => xs).map(x => [x[0], x])), SUM = {}, FAST = { ribeye: 6, striploin: 350 }, EJ = { korn: 1, kviste: 1 };
 alle.forEach(s => (s.brug || []).forEach(([v, m, u]) => { nej(K[v] || FAST[v], `${s.id}: ${v} står ikke på indkøbslisten`); nej(m > 0, s.id + ' ' + v + ' uden mængde'); if (!EJ[u] && K[v] && K[v][2]) { nej(K[v][3] === u || ['spsk', 'tsk'].includes(u), `${v}: ${u} mod ${K[v][3]}`); if (K[v][3] === u) SUM[v] = (SUM[v] || 0) + m; } if (FAST[v]) nej(FAST[v] === m, v + ' mængde'); }));
+/* det ene bundt dild og purløget købes onsdag og må først bruges torsdag */
+nej(N.dage.slice(0, 3).flatMap(d => d.trin).every(s => !(s.brug || []).some(b => b[0] === 'purløg')), 'purløg før onsdag'); nej(br('grav', 'dild') <= K.dild[2] && SUM.dild - br('grav', 'dild') <= K.dild2[2], 'dild'); K.dild[2] += K.dild2[2]; delete K.dild2;
 Object.entries(SUM).forEach(([v, m]) => { nej(m <= K[v][2], `${v}: bruger ${m} ${K[v][3]}, men listen har ${K[v][2]}`); }); nej(SUM['æg'] === 9, 'æg ' + SUM['æg']); nej(SUM['smør'] === 720, 'smør ' + SUM['smør']);
 Object.keys(K).forEach(v => { if (!['is', 'poser', 'rulle', 'papir', 'æblemost', 'danskvand', 'grøn te', 'rødbedesaft', 'druesaft', 'sort te'].includes(v)) nej(alle.some(s => (s.brug || []).some(b => b[0] === v)), v + ' købes, men bruges ikke'); });
 /* salt: laks 5 %, bøf 1 %, kartofler omkring 1 % */
-const br = (id, v) => (alle.find(s => s.id === id).brug.find(b => b[0] === v) || [])[1]; nej(br('grav', 'fint salt') / 500 === .05, 'laksens salt'); nej(br('saltboef', 'fint salt') / 2100 === .01, 'bøffernes salt');
+nej(br('grav', 'fint salt') / 500 === .05, 'laksens salt'); nej(br('saltboef', 'fint salt') / 2100 === .01, 'bøffernes salt');
 /* sprog: korte sætninger, ingen fremmede tegn, ingen fravalgte varer nævnt */
 nej(alle.filter(s => /isvand/.test(s.g.join())).length === 2 && K.is, 'isvand uden is på listen'); nej(N.udsolgt.length >= 8, 'erstatninger');
 const tekst = [...N.udsolgt.flat(), N.led, N.hent, N.sikker, ...N.dage.flatMap(d => [d.tale, d.dom, d.t, d.u]), ...N.retter.flatMap(r => [r.t, r.s, r.hv, ...r.an]), ...alle.flatMap(s => [s.t, ...s.g, s.se, s.hv, s.galt, s.ord, s.krav])]; let saet = 0;
