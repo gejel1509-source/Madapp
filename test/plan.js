@@ -16,6 +16,12 @@ for (let u = 0; u < 52; u++) {
   if (process.argv[2] === '-v' && u % 13 < 1) { console.log('\n' + start + ' ' + sa); uge.forEach((v, i) => console.log(' ' + ugedag[i] + ' ' + PLAN.find(v.id).t + ' (' + PLAN.tidAf(PLAN.find(v.id), v.tid) + ' min, ' + v.p + ' pers) ' + v.grunde.join(' · '))); console.log(' Køb: ' + L.koeb.map(s => s.navn + ' ' + s.txt + (s.pk ? ' [' + s.pk + '×' + s.pakke + (s.restTxt ? ', rest ' + s.restTxt : '') + ']' : '')).join(', ')); console.log(' Tjek: ' + L.tjek.map(s => s.navn).join(', ')); console.log(' Frys: ' + PLAN.frysNu(L).map(s => s.navn + ' (tø dag ' + s.optø + ')').join(', ')); }
   const alt = PLAN.alternativer({ prof, start, uge, seed: u }, 2, 3); nej(alt.length === 3 && new Set(alt.map(a => a.id)).size === 3 && !alt.some(a => uge.some(v => v.id === a.id)), 'alternativer'); sidst = uge.map(v => v.id).concat(sidst).slice(0, 84);
 }
+/* kort tid og mange fravalg: ingen tomme aftener, næsten ingen gentagelser, og højst ti minutter over den valgte tid */
+for (const fravalg of [['svampe'], Object.keys(PLAN.GRUPPER)]) { let sid = [], gen = 0; const q = { ...prof, tid: 25, fravalg };
+  for (let u = 0; u < 8; u++) { const st = PLAN.plusDage('2027-01-03', u * 7 + 91), uge = PLAN.lavUge({ prof: q, start: st, seed: u, sidst: sid });
+    uge.forEach((v, i) => { nej(v, st + ' tom aften ' + i + ' ved 25 min og fravalg ' + fravalg.length); if (!v || i < 1 || i > 4) return; const r = PLAN.find(v.id), m = v.tid === 'fast' ? r.fast.min : r.min; nej(m <= 40, st + ' ' + v.id + ' tager ' + m + ' min ved 25 min'); if (sid.slice(0, 21).includes(v.id)) gen++; });
+    sid = uge.filter(Boolean).map(v => v.id).concat(sid).slice(0, 84); }
+  if (fravalg.length === 1) nej(gen <= 2, gen + ' gentagelser inden for tre uger ved 25 min'); }
 /* alle retter: arbejdsplan og tidsplan */
 /* samme deling som i appen: varer og trin for i dag og for aftenen før, på alle niveauer */
 (0, eval)(fs.readFileSync(path.join(__dirname, '../js/faelles.js'), 'utf8').split('\n').filter(l => /^(const kunTrin|window\.iDag|window\.iGaar) = /.test(l)).join('\n').replace('const kunTrin', 'var kunTrin'));

@@ -64,10 +64,11 @@ const lavUge = ({ prof, start, seed = 0, laast = {}, hjemme = {}, sidst = [], fa
     const ug = fraDato(plusDage(start, i)).getDay(), weekend = ug === 0 || ug === 6 || ug === 5, max = ug === 5 ? prof.tid + 20 : weekend ? prof.weekend || 200 : prof.tid + 5;
     const nu = valgt.filter(Boolean), nuR = rester(nu, prof, hjemme);
     let bedst = null;
-    for (const { r, t } of kand) {
+    /* er der ikke flere hurtige retter, så hellere ti minutter mere end det samme igen, og hellere en længere ret end en tom aften */
+    for (const ekstra of [0, 10, 25, 200]) { if (bedst && (ekstra > 10 || !sidst.slice(0, 28).includes(bedst.id))) break; for (const { r, t } of kand) {
       if (valgt.some(v => v && v.id === r.id) || undgaa.includes(r.id) || (KUN_HØJTID[r.id] && !KUN_HØJTID[r.id].includes(plusDage(start, i).slice(5)))) continue;
-      let tid = 'normal'; const niv = niveauFor(r, ug, false, prof); if (r.min > max) { if (r.fast && r.fast.min <= max) tid = 'fast'; else continue; }
-      const pr = protein(r), kk = køkken(r), s = rettensSaeson(r), grunde = []; let x = slump(seed + r.id + i) * 5;
+      let tid = 'normal'; const niv = niveauFor(r, ug, false, prof); if (r.min > max + ekstra) { if (r.fast && r.fast.min <= max + ekstra) tid = 'fast'; else continue; }
+      const pr = protein(r), kk = køkken(r), s = rettensSaeson(r), grunde = ekstra ? ['Tager lidt længere, så du ikke får det samme igen'] : []; let x = slump(seed + r.id + i) * 5;
       if (!s.hele && s.liste.includes(sa)) { x += 5; grunde.push('I sæson'); } if (!s.liste.includes(sa)) continue;
       x += { nordisk: 2.5, fransk: 2.5, asiatisk: 2.5, andre: 0 }[kk];
       if (pr === 'fisk' && i > 2) continue; const antalP = nu.filter(v => protein(v.r) === pr).length; x -= antalP * antalP * 2.2 + (antalP ? 1 : 0); x -= nu.filter(v => køkken(v.r) === kk).length * 1.6; if (nu.some(v => v.r.k === r.k)) x -= 1.5;
@@ -85,7 +86,7 @@ const lavUge = ({ prof, start, seed = 0, laast = {}, hjemme = {}, sidst = [], fa
       x += sp; if (deler.length) grunde.push('Bruger resten af ' + og(deler.slice(0, 2).map(k => ingOf(k).n))); if (hj.length) grunde.unshift('Bruger ' + ingOf(hj[0][0]).n + ', før det bliver for gammelt');
       if (m) grunde.push('Træner ' + m.t.toLowerCase());
       if (!bedst || x > bedst.x) bedst = { x, r, id: r.id, p, tid, ...t, niv, grunde };
-    }
+    } }
     if (bedst) { delete bedst.x; valgt[i] = bedst; }
   }
   /* frisk først: byt hverdagsretter, så det mest sarte ligger tidligst */

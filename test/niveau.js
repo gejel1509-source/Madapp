@@ -34,6 +34,10 @@ for (const r of retter) {
     st.forEach(s => { if (s.tag) st.forEach(z => { if (z.giv && s.tag.split(' ').includes(z.giv) && z.del !== s.del) nej(z.slut >= s.fra, navn + ' "' + s[0] + '" før "' + z[0] + '"'); }); });
     nej(u.act <= u.min && u.min % 5 === 0, navn + ' tid ' + u.min + '/' + u.act);
     const max = Math.max(...st.map(s => s.fra)); for (let t = 0; t < max; t++) { const pl = st.filter(s => BLUS.has(s[1]) && s[2] > 0 && s.slut <= t && s.fra > t).length; (ren ? nej : obs)(pl <= 4, navn + ' ' + pl + ' blus på én gang'); const ovn = new Set(st.filter(s => s[1] === 'ovn' && s.slut <= t && s.fra > t).map(s => s[4].match(/(\d{2,3}) °C/)[1])); (ren ? nej : obs)(ovn.size <= 1, navn + ' ovnen skal have to temperaturer: ' + [...ovn]); }
+    if (ren) { /* kartofler, der lægges i saltet vand i en gryde, skal også koges. Og nudelvand findes først, når nudlerne er kogt */
+      st.forEach((s, i) => { if (/Læg dem i en gryde, dæk dem med koldt vand/.test(s[4])) nej(st.some(z => z.del === s.del && z.slut < s.slut && /Bring vandet i kog|[Kk]og (dem|kartoflerne)/.test(z[4])), navn + ' "' + s[0] + '" men de bliver ikke kogt');
+        if (/spsk varmt nudelvand/.test(s[4])) nej(st.some(z => z.slut >= s.fra && /[Kk]og [^.]*nudler/.test(z[4])), navn + ' "' + s[0] + '" bruger nudelvand, før der er kogt'); });
+    }
     if (ren) { /* tiden i teksten skal passe med trinnets tid. Undtaget: lange ventetider aftenen før, alternativer med sous vide og "ti minutter før" */
       u.steps.forEach(s => { const t = s[4].replace(KLAMME, '').split(/(?<=[.!?|])/).filter(x => !/sous vide|minutter før\b|time før\b/.test(x)).join(' '); let m = 0; for (const q of t.matchAll(/(\d+)(?:-\d+)?½? (minutter|minut|timer|time)\b/g)) m = Math.max(m, +q[1] * (/^t/.test(q[2]) ? 60 : 1)); if (/\ben time\b/.test(t)) m = Math.max(m, 60); if (/\ben halv time\b/.test(t)) m = Math.max(m, 30); if (/\bet kvarter\b/.test(t)) m = Math.max(m, 15); nej(m <= s[3] + 1 || s.foer && m > 120, navn + ' "' + s[0] + '" har ' + s[3] + ' min, men teksten siger ' + m); });
       /* noget varmt må ikke stå og vente længe */

@@ -171,9 +171,9 @@ nyret({ id: 'nakke', k: 'Dansk', c: ['weekend', 'simremad', 'billig', 'gæster',
   ['Sky', [
     { h: 'Skyen fra fadet', t: [TAG('nakke', ['Smag skyen til', 'gryde', 6, 7, 'Skum fedtet af skyen, og kog den ind i 5 minutter med løgene. Smag til med [æblecidereddike@1tsk+sojasauce@1tsk].', 'Den er blank og smager tydeligt.', 'Fedt på toppen lægger sig på tungen og lukker for smagen. Tag det meste af.', 'Er den for salt, så spæd med vand.'])] },
     { h: 'Æble og sennep', t: [TAG('nakke', ['Blend skyen med æble', 'blend', 5, 8, 'Skum fedtet af skyen, og blend den med æble og løg fra fadet, til den er glat. Kog den op, og smag til med [sennep@1tsk+æblecidereddike@1tsk].', 'Saucen er tyk og helt glat.', 'Løg og æble gør den tyk. Du behøver hverken mel eller fløde.', 'Er den for tyk, så spæd med lidt fond.'])] },
-    { h: 'Æblesky', t: [TAG('nakke', ['Kog en æblesky', 'gryde', 6, 14, 'Kog resten af skyen ind til det halve med [æblejuice@100ml]. Pisk [smør@20g], kold, i uden at koge.', 'Den er blank og hænger let på skeen.', 'Æblejuicen giver syre og sødme, og smørret gør skyen rund.', 'Skiller smørret, så pisk 1 spsk koldt vand i.'])] }]],
+    { h: 'Æblesky', t: [TAG('nakke', ['Kog en æblesky', 'gryde', 6, 14, 'Kog resten af skyen ind til det halve med [æblejuice@100ml]. Pisk [smør@20g], koldt, i uden at koge.', 'Den er blank og hænger let på skeen.', 'Æblejuicen giver syre og sødme, og smørret gør skyen rund.', 'Skiller smørret, så pisk 1 spsk koldt vand i.'])] }]],
   ['Kartofler og rødder', [
-    { h: 'Kartofler bagt i samme ovn', t: [B.skrub(800), B.kog(), B.smoerKart(25, 'persille', 8)] },
+    { h: 'Kogte med smør og persille', t: [B.skrub(800), B.kog(), B.smoerKart(25, 'persille', 8)] },
     { h: 'Bagte rødder', t: [TAG('nakke', P(['Bag rødderne', 'ovn', 7, 37, 'Skær [kartoffel@600g+gulerod@300g+pastinak@200g] i store stykker, og vend dem med [rapsolie@2spsk+salt@0.75tsk].|Bag dem ved 210 °C i 35 minutter, mens kødet hviler under låg.', 'De er brune i kanten og møre i midten.', 'Kødet har godt af at hvile så længe. Under låg er det stadig varmt.', 'Er de blege, så giv dem 5 minutter mere.']))] },
     { h: 'Silkepuré', t: [...B.MOS(800)[2].t] }]],
   ['Surt', [
