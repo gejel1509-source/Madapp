@@ -84,8 +84,8 @@ kirsebær|kirsebær (frost eller glas)|frost|syre sødme||kirsebær|bær~1~Hindb
 kondenseret mælk|kondenseret, sødet mælk|kolonial|sødme fylde|||kokoskondenseret mælk~1~Uden mælk.;dulce de leche~1~Karamelis.
 havregryn, grove|grove havregryn|kolonial|fylde|||havregryn~1~Blødere.;rugflager~1~Mere bid.;speltflager~1~Samme bid og lidt mere sødme.;byggryn, valsede~1~Lidt kortere tid.
 rødbede|rødbeder|grønt|sødme|120|rødbeder|gulerod~1~Mindre jordet.;pastinak~1~Lysere og nøddeagtig.;knoldselleri~1~Jordet og sød, men uden farven.;sød kartoffel~1~Sødere og blødere.
-jordbær|jordbær|grønt|syre sødme friskhed||jordbær|bær~1~Hindbær eller blåbær.;æble~1~I små tern.
-rabarber|rabarber|grønt|syre||rabarber|æble~1~Sødere. Skru ned for sukkeret.;bær~1~Solbær har samme syre.
+jordbær|jordbær|grønt|syre sødme friskhed||jordbær|hindbær~1~Mere syrlige. Lad dem være hele.;hindbær~1~Mere syrlige. Lad dem være hele.;bær~1~Hindbær eller blåbær.;æble~1~I små tern.
+rabarber|rabarber|grønt|syre||rabarber|stikkelsbær~1~Samme syre. Nip stilk og blomst af.;æble~1~Sødere. Skru ned for sukkeret.;bær~1~Solbær har samme syre.
 skyr|skyr|mejeri|syre protein||skyr|græsk yoghurt~1~Federe.;hytteost~1~Blend den.;cremefraiche~0.8~Federe og mildere.;tykmælk~1~Tyndere. Lad den dryppe af først.
 `);
 /* Den enhed, som mængdeforholdet i en erstatning regnes ud fra, når enheden skifter */
@@ -124,7 +124,7 @@ nori|noritang i plader|kolonial|umami|3|nori|rispapir~1~Fugt det først. Uden sm
 wasabi|wasabi|kolonial|stærk||wasabi|peberrod~2~Samme skarphed i næsen. Riv den fint.;sennep~1~Rundere. Brug den stærkeste, du har.
 flødeost|flødeost naturel|mejeri|fedt syre||flødeost naturel|mascarpone~1~Sødere og federe. Kom lidt citron i.;ricotta~1~Lettere og mere grynet.;skyr~1~Magrere og mere syrlig. Dræn den først.
 ricotta|ricotta|mejeri|fylde||ricotta|hytteost~1~Blend den helt glat, og dræn den.;mascarpone~0.8~Federe og sødere.;græsk yoghurt~1~Mere syre. Dræn den natten over.
-marcipan|marcipan|kolonial|sødme||marcipan|mandler~0.7~Blend dem fint med samme mængde flormelis og lidt æggehvide.;hasselnødder~0.7~Blend dem med samme mængde flormelis. Mørkere smag.
+marcipan|marcipan|kolonial|sødme||marcipan|mandler~0.7~Blend dem fint med samme mængde flormelis og lidt æggehvide.;hasselnødder~0.7~Blend dem med samme mængde flormelis. Mørkere smag.;græskarkerner~0.7~Uden nødder. Blend dem med samme mængde flormelis.
 butterdej|butterdej|frost|sprød fedt||butterdej|filodej~0.6~Læg fem lag med smeltet smør imellem.;tærtedej~1~Mere sprød og uden lag.
 grøn karrypasta|grøn karrypasta|kolonial|aroma stærk||grøn karrypasta|rød karrypasta~1~Varmere og mindre frisk. Kom ekstra koriander i.;gul karrypasta~1~Mildere og sødere.
 pak choi|pak choi|grønt|friskhed sprød|150|pak choi|spidskål~1~Sødere. I brede strimler, samme tid.;broccoli~1~I små buketter. Giv dem 2 minutter mere.;spinat~1~Skal kun lige falde sammen.
