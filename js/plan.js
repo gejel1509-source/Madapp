@@ -45,7 +45,7 @@ const ugeStart = (dag = 0, nu = new Date()) => { const d = new Date(nu); d.setDa
 /* ---------- Ugens plan ---------- */
 const TRÆN = ['smag', 'saucer', 'pandesauce', 'fond', 'bruning', 'stegetid', 'fisk', 'smagstraening', 'umami', 'braisering', 'udenopskrift'];
 const træner = (r, ønsker = TRÆN) => MOD.filter(m => m.ops.includes(r.id)).sort((a, b) => (ønsker.indexOf(a.id) + 1 || 99) - (ønsker.indexOf(b.id) + 1 || 99));
-const portioner = (prof, r, i, start) => { const d = fraDato(plusDage(start, i)).getDay(), arbejde = d !== 5 && d !== 6; return prof.p + (prof.madpakke && arbejde && madpakkeEgnet(r) ? prof.madpakke : 0); };
+const portioner = (prof, r, i, start) => { const d = fraDato(plusDage(start, i)).getDay(), arbejde = d !== 5 && d !== 6; return Math.max(prof.p, r.hel ? r.p : 0) + (prof.madpakke && arbejde && madpakkeEgnet(r) ? prof.madpakke : 0); };
 /* rest i åbnede pakker efter en ret: {vare: {m,u}} */
 const rester = (valgte, prof, hjemme = {}) => { const brug = {}; const bas = BASISVARER();
   valgte.forEach(({ r, p, byt, del, tid, niv, loft }) => byg(r, { p, byt, del, tid, niv, loft, styrke: prof.styrke }).ing.forEach(v => { const [m, u] = fæl(v.vareId, v.m, v.u), k = v.vareId; if (bas.has(k)) return; brug[k] = brug[k] || { m: 0, u, dage: 0 }; if (brug[k].u === u) brug[k].m += m; brug[k].dage++; }));
@@ -77,7 +77,7 @@ const lavUge = ({ prof, start, seed = 0, laast = {}, hjemme = {}, sidst = [], fa
       if (weekend && ug !== 5) { if (r.min >= 60) { x += 5; grunde.push('Weekendprojekt'); } if (r.min >= 150) x += 1; } else if (r.act <= 25) x += 1.5;
       if (r.c.includes('gæster') && weekend) x += 1; if (prof.madpakke && ug !== 5 && ug !== 6 && madpakkeEgnet(r)) { x += 3; }
       const m = træner(r)[0]; if (m && !(laert[m.id] || {}).klar) { x += TRÆN.includes(m.id) ? 2.2 : 0.8; }
-      if (favoritter.includes(r.id)) x += 2; const sd = sidst.indexOf(r.id); if (sd >= 0) x -= Math.max(2, 13 - sd * 0.3); if (r.c.includes('rester') && r.id === 'biksemad') x -= 4;
+      if (favoritter.includes(r.id)) x += 2; const sd = sidst.indexOf(r.id); /* aldrig igen inden for fire uger, og helst først efter en tolv ugers tid */ if (sd >= 0) x -= sd < 28 ? 40 : 18 - (sd - 28) * 0.2; if (r.c.includes('rester') && r.id === 'biksemad') x -= 4;
       /* spild: point for at bruge åbnede pakker, minus for nye friske rester */
       const p = portioner(prof, r, i, start), efter = rester(nu.concat([{ r, p, ...t, tid, niv }]), prof, hjemme); let sp = 0; const deler = [];
       Object.entries(efter).forEach(([k, v]) => { if (!frisk(k)) return; const f = nuR[k]; if (f && f.dage < v.dage) { if (v.rest < f.rest || f.andel > 0.2) { sp += 4 * Math.min(1, f.andel); deler.push(k); } } else if (!f) sp -= 2 * Math.min(1, v.andel); });
