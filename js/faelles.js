@@ -62,6 +62,7 @@ G.fagord = (k) => { const f = FAGORD[k]; ark(f[0], `<p class="led" style="margin
 window.nivTid = (r, n) => MOTOR.tidstekst(PLAN.tidAf(r, { niv: n })) + (UDGAVE(r, { niv: n }).steps.some(s => s.foer) ? ' og dagen før' : '');
 /* kun det, der skal bruges i dag, eller kun det, der hører til dagen før */
 const kunTrin = (b, st) => ({ ...b, ing: b.ing.filter(v => st.some(s => s.brugt.includes(v.id))).map(v => { const m = st.flatMap(s => (s.maal || []).filter(x => x[0] === v.id).map(x => x[1].replace(/ stk$/, '').replace(/ /g, '\u00a0'))); return m.length ? { ...v, txt: m.join(' + ') } : v; }) });
+window.kunTrin = kunTrin;
 window.iDag = (b) => b.foer && b.foer.length ? kunTrin(b, b.steps) : b;
 window.iGaar = (b) => { const t = Math.max(...b.foer.map(s => s.fra)); return { ...kunTrin(b, b.foer), steps: b.foer, foer: [], frem: 5, min: t + 5, act: b.foer.filter(s => !PLAN.erPassiv(s)).reduce((a, s) => a + s.min, 5) }; };
 window.nivvalg = (g, r, v, pre = '') => { const eget = Object.values(v.loft || {}).some(x => x !== +v.niv); return niv(g, NIVEAU.map((n, i) => [pre + i, n, nivTid(r, i)]), k => +String(k).split(',').pop() === +v.niv, 'Niveau') + (eget ? `<p class="sub mt">Dit eget mix: ${e(MOTOR.og(Object.entries(v.loft).filter(([, x]) => x !== +v.niv).map(([i, x]) => r.niv.dele[i][0].toLowerCase() + ' på ' + NIVEAU[x])))}.</p>` : ''); };
@@ -97,7 +98,7 @@ G.saeson = (s) => { S.nuSaeson = s === MOTOR.saesonNu() ? null : s; if (document
 /* øverste linje er tekst. Den store overskrift står i siden, den lille kommer frem, når man ruller */
 window.hoved = (t, x = '') => `<header class="bar"><span class="navn">${e(t)}</span>${x}<button data-g="søg">Søg</button></header><div class="sek"><h1>${e(t)}</h1></div>`;
 /* lange sammensatte ord må kun deles, hvor delene mødes */
-window.delbar = (t) => e(t).replace(/(chokolade|hytteost|rabarber|jordbær|granatæble|hokkaido|hasselnødde|hvidløgs|peberrods|smørdampede|blomkåls|jordskokke|kartoffel)(mousse|cookies|pandekager|lemonade|kerner|græskar|olie|mayo|suppe|salat|puré)/gi, '$1\u00ad$2');
+window.delbar = (t) => e(t).replace(/(chokolade|hytteost|rabarber|jordbær|granatæble|hokkaido|hasselnødde|hvidløgs|peberrods|smørdampede|blomkåls|jordskokke|kartoffel|lamme|fiske)(mousse|cookies|pandekager|lemonade|kerner|græskar|olie|mayo|suppe|salat|puré|frikadeller)/gi, '$1\u00ad$2');
 /* "45 min, heraf 20 min med hænderne", men ikke når det er det samme */
 window.tidMed = (min, act, ved = 'med hænderne') => act >= min - 2 ? `${MOTOR.tidstekst(min)}, og du er i gang hele tiden` : `${MOTOR.tidstekst(min)}, heraf ${MOTOR.tidstekst(act)} ${ved}`;
 window.under = (t, x = '', o = {}) => `<header class="bar"><button data-g="tilbage">Tilbage</button><span class="navn">${e(t)}</span>${x}</header>${top1(o.foto)}${o.uden ? '' : `<div class="sek"><h1 class="under">${delbar(t)}</h1>${o.led ? `<p class="led">${e(o.led)}</p>` : ''}</div>`}`;

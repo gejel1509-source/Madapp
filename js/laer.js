@@ -199,7 +199,7 @@ window.TEK = [
 window.DRI = [
 ['Hyldeblomst med lime og danskvand','#e9ecb0','Blomstret, let sød, frisk',{fisk:3,syrlig:2,urter:3,cremet:1,stærk:1},'Den blomstrede duft løfter lyse retter uden at overdøve dem.','4 cl hyldeblomstsaft, saft af ½ lime, 3 dl danskvand, is. Et blad mynte.'],
 ['Danskvand med citronskal','#dff1f5','Neutral, bobler',{fed:2,salt:2,umami:1,neutral:3,fisk:1},'Bobler renser munden for fedt mellem bidderne.','Vrid citronskal over glasset, så olien sprøjter ud. Fyld med iskold danskvand.'],
-['Tør æblemost med timian','#e2b04a','Syrlig, frugtig, rund',{fed:3,umami:2,salt:3,sød:1,mørk:1},'Syre og frugt gør for svinekød, hvad æblemos altid har gjort.','3 dl syrlig æblemost, 1 dl danskvand, 1 kvist timian. Server kold.'],
+['Tør æblemost med timian','#e2b04a','Syrlig, frugtig, rund',{fed:3,umami:2,salt:3,sød:1,mørk:1},'Syre og frugt letter det fede, ligesom æblemos gør til flæsk.','3 dl syrlig æblemost, 1 dl danskvand, 1 kvist timian. Server kold.'],
 ['Mørk bærdrik med sort te','#6a1f3d','Tør, garvesyre, mørk frugt',{mørk:3,umami:3,fed:2,bitter:1},'Garvesyren i teen tørrer munden let og matcher stegt kød, ligesom rødvin gør for andre.','Træk 1 brev sort te i 2 dl varmt vand i 5 minutter. Køl, og rør med 1,5 dl usødet solbærsaft og 1 tsk balsamico.'],
 ['Granatæble-spritz','#c0304a','Syrlig, let bitter, festlig',{fed:2,urter:1,mørk:2,umami:1,sød:1},'Syre og let bitterhed skærer gennem stegt og grillet mad.','1,5 dl granatæblejuice, 1,5 dl tonic, appelsinskal og is.'],
 ['Hvid druesaft med citron','#dfe08f','Sød-syrlig, let',{fisk:3,cremet:3,syrlig:1,urter:1},'Giver den runde frugt og syre, der klæder smørsaucer.','2,5 dl hvid druesaft, 2 spsk citronsaft, en knivspids salt, 1 dl danskvand.'],

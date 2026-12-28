@@ -110,7 +110,7 @@ const alternativer = (arg, i, n = 4) => { const ud = [], und = (arg.uge || []).f
 /* poster = [{id,p,tid,byt,del,dag}]  hjemme = {vare:{m,u,til}}  */
 const indkoeb = (poster, prof, hjemme = {}, ekstra = []) => {
   const bas = BASISVARER(), sum = {};
-  poster.forEach(q => { const r = find(q.id); if (!r) return; byg(r, { ...q, styrke: prof.styrke }).ing.forEach(v => { if (v.vareId === 'vand' || v.vareId === 'is' && r.id !== 'x' && ingOf('is').n === 'isterninger') return; const [m, u] = fæl(v.vareId, v.m, v.u), k = v.vareId; const s = sum[k] = sum[k] || { id: k, navn: v.navn, a: ingOf(k).a, dele: {}, til: [] }; s.dele[u] = (s.dele[u] || 0) + m; const tt = titelAf(r, q); if (!s.til.includes(tt)) s.til.push(tt); if (q.dag !== undefined) s.dag = Math.min(s.dag ?? 9, q.dag), s.sidst = Math.max(s.sidst ?? 0, q.dag); }); });
+  poster.forEach(q => { const r = find(q.id); if (!r) return; byg(r, { ...q, styrke: prof.styrke }).ing.forEach(v => { if (v.vareId === 'vand' || v.vareId === 'is' && r.id !== 'x' && ingOf('is').n === 'isterninger') return; const [m, u] = fæl(v.vareId, v.m, v.u), k = v.vareId; const s = sum[k] = sum[k] || { id: k, navn: v.navn, a: ingOf(k).a, dele: {}, til: [] }; s.dele[u] = (s.dele[u] || 0) + m; const tt = titelAf(r, q); if (!s.til.includes(tt)) s.til.push(tt); if (q.dag !== undefined) s.dag = Math.min(s.dag ?? 99, q.dag), s.sidst = Math.max(s.sidst ?? 0, q.dag); }); });
   ekstra.forEach(e => { const k = e.id || e.navn; const s = sum[k] = sum[k] || { id: k, navn: e.navn, a: e.id ? ingOf(e.id).a : 'andet', dele: {}, til: [], egen: true }; s.egen = true; if (e.m) s.dele[e.u] = (s.dele[e.u] || 0) + e.m; });
   const koeb = [], tjek = [];
   Object.values(sum).forEach(s => {

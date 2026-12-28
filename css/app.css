@@ -116,7 +116,7 @@ dialog{border:0;color:inherit;background:none;max-width:none;max-height:none}
 .midt{overflow:auto;padding:28px var(--gut) 32px;overscroll-behavior:contain;scrollbar-width:none}.midt h2{font-weight:400;font-size:clamp(36px,10vw,60px);line-height:1.03;letter-spacing:-.03em}.midt h3{font-size:17px;font-weight:500;letter-spacing:0;margin:30px 0 10px}
 .stort{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-top:20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--lin);padding:12px 0 10px}.stort span{font-size:15px;color:var(--sub);display:block}.stort b{font-weight:400;font-size:clamp(32px,9vw,46px);letter-spacing:-.025em;line-height:1.2;display:block}
 .gør{font-weight:500;font-size:clamp(24px,6.3vw,38px);line-height:1.32;letter-spacing:-.012em;margin-top:18px}.gør b{font-weight:700}.midt .f{font-size:19px;line-height:1.42}.midt .f dt{font-size:16px}.midt .vare{font-size:20px;padding:15px 0;grid-template-columns:104px 1fr}.midt .vare small{font-size:16px}.midt .tip{font-size:19px}
-.kok .bund{position:static;grid-auto-flow:row;grid-template-columns:104px 1fr}.kok .bund.en{grid-template-columns:1fr}.kok .bund .kn{min-height:70px;font-size:20px}.kok .bund .kn.a{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}.kok .bund .kn.a{padding-block:10px;white-space:normal;text-align:left}.kok .bund .kn.a>span+span{font-size:16px;line-height:1.25;max-width:100%}.kok .bund .kn:first-child{padding:0;font-size:17px;white-space:nowrap}
+.kok .bund{position:static;grid-auto-flow:row;grid-template-columns:104px 1fr}.kok .bund.en{grid-template-columns:1fr}.kok .bund .kn{min-height:70px;font-size:20px}.kok .bund .kn.a{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}.kok .bund .kn.a{padding-block:10px;white-space:normal;text-align:left}.kok .bund .kn.a>span+span{font-size:16px;line-height:1.25;max-width:100%}.kok .bund:not(.en) .kn:first-child{padding:0;font-size:17px;white-space:nowrap}
 .ur{display:grid;grid-template-columns:1fr auto auto;gap:0 18px;align-items:center;margin-inline:var(--gut);min-height:56px;border-bottom:1px solid var(--lin)}.ur b{font-size:30px;font-weight:400;letter-spacing:-.02em}.ur button{min-height:52px;font-size:15px;min-width:44px;text-align:right}.ur.slut{background:var(--kn);color:var(--knt);margin-inline:0;padding-inline:var(--gut)}
 .stem{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stem.to{grid-template-columns:1fr 1fr}.stem button{min-height:62px;border:1px solid var(--lin);text-align:center;font-weight:500;font-size:17px;line-height:1.2;padding:6px}.stem [aria-pressed=true]{background:var(--kn);border-color:var(--kn);color:var(--knt)}
 /* ---------- lær ---------- */
@@ -146,3 +146,11 @@ details>summary{cursor:pointer;list-style:none;padding:15px 0;border-top:1px sol
 .form{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:baseline;padding:13px 0 14px;border-top:1px solid var(--lin)}
 .form .gang{grid-column:1/-1;display:block;height:3px;background:var(--lin)}.form .gang i{display:block;height:3px;background:var(--ink)}
 .felt.dyb .stem button{border-color:rgba(255,255,255,.4);color:#fff}.felt .stem button{border-color:var(--sub)}.felt.dyb p:last-child{margin-bottom:0}
+
+/* månedens mesterret: afkrydsning og vejen derhen på samme linje */
+.mester{display:grid;grid-template-columns:1fr auto;gap:0 14px;border-top:1px solid var(--lin);align-items:start}
+.mester .kan{border-top:0}
+.mester>.ord{min-height:48px;min-width:44px;text-align:right;padding:14px 0;font-size:15px}
+.kan small{line-height:1.4}
+.vej{overflow:hidden}@media(max-width:350px){.vej{padding-left:12px;padding-right:12px}}
+button[data-g=lagerVaelg]{min-width:48px;text-align:right}

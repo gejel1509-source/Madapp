@@ -205,7 +205,7 @@ const byg = (r0, st = {}, mrk = (n) => n) => {
     const noter = brugt.filter(id => vis[id].byttet && vis[id].note && !notevist.has(id)).map(id => { notevist.add(id); return vis[id].navn[0].toUpperCase() + vis[id].navn.slice(1) + ': ' + vis[id].note; });
     if (dele.some(d => d.slettet)) noter.push('Noget af teksten nævner en ingrediens, du har slettet. Spring den del over.');
     const let1 = (q) => (q || '').split(/(?<=[.!?])\s+/).map(x => loese(r, x, vis, n => n)).filter(x => !x.slettet).map(x => x.t).join(' '), tipUd = let1(tip);
-    steps.push({ titel: loese(r, titel, vis, n => n).t, tek, varme, min, s: dele.map(d => d.t), tip: tipUd, brugt, noter, nr: i, rettet: dele.some(d => d.rettet) || dele.length < tekst.split('|').length, ...(ny8 ? { se: let1(s[5]), hv: let1(s[6]), galt: let1(s[7]), del: s.del, fra: s.fra, slut: s.slut, foer: s.foer, pas: s.pas, ny: s.ny, maal: dele.flatMap(d => d.maal) } : {}) });
+    steps.push({ titel: loese(r, titel, vis, n => n).t, tek, varme, min, s: dele.map(d => d.t), tip: tipUd, brugt, noter, nr: i, rettet: dele.some(d => d.rettet) || dele.length < tekst.split('|').length, ...(ny8 ? { se: let1(s[5]), hv: let1(s[6]), galt: let1(s[7]), del: s.del, fra: s.fra, slut: s.slut, k: s.k, giv: s.giv, tag: s.tag, straks: s.straks, foer: s.foer, pas: s.pas, ny: s.ny, maal: dele.flatMap(d => d.maal) } : {}) });
   });
   /* noget kan være blevet overflødigt, fordi det hørte til det slettede */
   const iBrug = new Set(steps.flatMap(s => s.brugt)); ing.forEach(v => v.ledig = !iBrug.has(v.id));

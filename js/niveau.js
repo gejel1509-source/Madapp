@@ -69,7 +69,7 @@ const byg = (r, nv) => {
   const nogle = (s) => s[4].replace(/@[\d.]+ ?[a-z]+/g, ''), gammel = new Set(), gvarer = new Set();
   N.dele.forEach((d, i) => { const L = nv.dele[i]; for (let q = 0; q < L; q++) delAf(d, q).t.forEach(s => gammel.add(nogle(s))); if (!L) dele[i].t.forEach(s => gammel.add(nogle(s))); });
   const under = Math.max(...nv.dele, n0) - 1; if (under >= 0) N.dele.forEach(d => delAf(d, under).t.forEach(s => varerI(s[4]).forEach(x => gvarer.add(x[0])))); if (under >= 0) varerI(N.an[under][4]).forEach(x => gvarer.add(x[0]));
-  const trin = foer.concat(plan).map(({ s, del, fra, slut }) => Object.assign(s.slice(), { del, fra, slut, foer: !!s.foer, pas: !!s.pas, ny: del >= 0 && !gammel.has(nogle(s)) }));
+  const trin = foer.concat(plan).map(({ s, del, fra, slut }) => Object.assign(s.slice(), { del, fra, slut, k: del >= 0 ? dele[del].k || 0 : 0, giv: s.giv, tag: s.tag, straks: !!s.straks, foer: !!s.foer, pas: !!s.pas, ny: del >= 0 && !gammel.has(nogle(s)) }));
   return { ...r, _u: undefined, _ord: undefined, _sa: undefined, t: N.t[n0], ing, steps: trin, min: i_alt + frem, act: Math.min(i_alt + frem, frem + plan.filter(x => !passer(x.s)).reduce((a, x) => a + x.s[3], 0)), frem, fast: undefined, slow: undefined, brug, nyvare: under >= 0 ? new Set(ing.map(x => x[0]).filter(id => !gvarer.has(id))) : new Set(), valgt: nv.dele, valgtNiv: n0 };
 };
 /* retten på et valgt niveau, som en helt almindelig opskrift */
