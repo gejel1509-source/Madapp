@@ -39,9 +39,9 @@ window.METODER = {
 /* [vare, kort, trin, minutter] */
 window.GRØNTVALG = [
 ['porre', 'smørdamp', 'Skær porrer i 2 cm skiver, og skyl dem. Damp dem i 1 spsk smør og 2 spsk vand under låg ved lav varme, til de er bløde og stadig grønne.', 10],
-['grønkål', 'svits med hvidløg', 'Rib grønkålen af stokken, og riv den groft. Svits den i olie ved høj varme, til kanten er sprød, og slut med lidt citron.', 5],
+['grønkål', 'svits med hvidløg', 'Rib grønkålen af stokken, og riv den groft. Svits den i olie ved høj varme i 4-5 minutter, til kanten er sprød, og slut med lidt citron.', 5],
 ['rosenkål', 'snitfladen ned på panden', 'Halvér rosenkål, og læg snitfladen ned på en varm pande med olie. Rør ikke i 5 minutter. Tilsæt 2 spsk vand og låg i 3 minutter.', 9],
-['gulerod', 'glasér', 'Skær gulerødder i skrå 1 cm skiver. Kog dem i 1 dl vand med 1 spsk smør og lidt salt uden låg, til vandet er væk, og de er blanke.', 14],
+['gulerod', 'glasér', 'Skær gulerødder i skrå 1 cm skiver. Kog dem i 1 dl vand med 1 spsk smør og lidt salt uden låg i 8-10 minutter, til vandet er væk, og de er blanke.', 14],
 ['knoldselleri', 'rist i tern', 'Skær knoldselleri i 2 cm tern, vend dem i olie og salt, og bag ved 220 °C, til kanterne er mørke. Vend én gang.', 28],
 ['rødbede', 'bag og vend i eddike', 'Skær rødbeder i tynde både, vend dem i olie og salt, og bag ved 210 °C. Vend dem i 1 tsk eddike, mens de er varme.', 35],
 ['spidskål', 'hård stegning i både', 'Skær spidskål i både med stokken på. Steg dem i olie ved høj varme, 4 minutter på hver snitflade, til de er næsten sorte i kanten.', 9],
@@ -55,11 +55,11 @@ window.GRØNTVALG = [
 ['squash', 'hård pande, salt til sidst', 'Skær squash i 1 cm skiver. Steg dem på meget varm pande i ét lag, 3 minutter pr. side. Salt først, når de er af panden.', 7],
 ['aubergine', 'ovn ved 220 °C', 'Skær aubergine i 3 cm tern, vend dem i rigeligt olie og salt, og bag ved 220 °C, til de er cremede indeni.', 28],
 ['grønne bønner', 'kog og ryst i smør', 'Kog bønnerne i saltet vand i 4 minutter, hæld vandet fra, og ryst dem i smør på en varm pande.', 7],
-['rød peberfrugt', 'steg sød', 'Skær peberfrugt i brede strimler. Steg dem i olie ved middel varme, til de er bløde og søde med lidt sort i skindet.', 12],
+['rød peberfrugt', 'steg sød', 'Skær peberfrugt i brede strimler. Steg dem i olie ved middel varme i 10-12 minutter, til de er bløde og søde med lidt sort i skindet.', 12],
 ['græskar', 'rist i både', 'Skær græskar i 2 cm både, vend dem i olie og salt, og bag ved 210 °C. Hokkaido behøver du ikke at skrælle.', 28],
 ['æble', 'stegt', 'Skær æbler i både, og steg dem i smør ved god varme, 2 minutter pr. side. De skal stadig have bid.', 5],
 ['fennikel', 'rå og høvlet', 'Høvl fennikel papirtyndt på mandolin med fingerbeskytter. Vend med citron og salt 10 minutter før servering.', 10],
-['majskolber', 'grill', 'Steg majskolber på meget varm pande i lidt olie, og drej dem, til de har mørke pletter hele vejen rundt.', 12],
+['majskolber', 'grill', 'Steg majskolber på meget varm pande i lidt olie, og drej dem i 8-10 minutter, til de har mørke pletter hele vejen rundt.', 12],
 ['salat', 'rå', 'Skyl og slyng salaten helt tør. Vend den med lidt olie, citron og salt, lige før I spiser.', 4],
 ['agurk', 'knus og salt', 'Knus agurken med siden af kniven, bryd den i bidder, og salt den. Hæld væden fra efter 10 minutter.', 10]];
 window.BASER = [['kartoffel', 200, 'g'], ['ris', 70, 'g'], ['basmatiris', 70, 'g'], ['spaghetti', 90, 'g'], ['nudler', 80, 'g'], ['risnudler', 80, 'g'], ['udonnudler', 200, 'g'], ['bulgur', 65, 'g'], ['couscous', 65, 'g'], ['perlebyg', 70, 'g'], ['risottoris', 80, 'g'], ['tortillas', 3, 'stk'], ['pitabrød', 1.5, 'stk'], ['brød', 1.5, 'stk'], ['baguette', 0.5, 'stk']];

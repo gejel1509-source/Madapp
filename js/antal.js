@@ -163,7 +163,7 @@ const navn = (n, f, maengde) => maal(n, f, maengde)
 const skaler = (id, t, f, maengde) => { if (!t || Math.abs(f - 1) < 0.001) return t; const A = window.HELE.has(id) ? [] : window.ANTAL[id] || [], gemt = [];
   A.slice().sort((x, y) => y[0].length - x[0].length).forEach(p => { t = t.replace(new RegExp('(?<![\\p{L}\\d½¼¾@])' + esc(p[0]) + '(?!\\p{L}| bagepapir| ad gangen)', 'giu'), (h, pos) => { const n = led(p, f); gemt.push(/^\p{Lu}/u.test(h) ? stort(n) : n); return '\u0001' + (gemt.length - 1) + '\u0002'; }); });
   t = t.split(/(\[[^\]]*\])/).map((d, i, D) => i % 2 ? /^ i hver/.test(D[i + 1] || '') ? d : '[' + d.slice(1, -1).split('+').map(x => { const k = x.indexOf(':'); return k < 0 ? x : x.slice(0, k + 1) + navn(x.slice(k + 1), f, maengde); }).join('+') + ']' : maal(d, f, maengde)).join('');
-  return t.replace(/\u0001(\d+)\u0002/g, (_, i) => gemt[i]).replace(/ ,/g, ','); };
+  return t.replace(/\u0001(\d+)\u0002/g, (_, i) => gemt[i]).replace(/ ,/g, ',').replace(/((?:ét hold|én omgang)[^.|]*?), (\d+(?:-\d+)? minutter) pr\. (?:hold|omgang)/g, '$1 i $2'); };
 /* hvor mange portioner man reelt laver */
 const portioner = (r, p) => window.HELE.has(r.id) ? Math.max(1, Math.ceil(p / r.p - 0.01)) * r.p : window.STEGE.has(r.id) ? Math.max(r.p, p) : p;
 const valg = (r) => window.HELE.has(r.id) ? [1, 2, 3, 4].map(n => n * r.p) : window.STEGE.has(r.id) ? [r.p, r.p + 1, r.p + 2, r.p * 2] : null;

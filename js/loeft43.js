@@ -1,7 +1,7 @@
 /* Løftede retter, hold 15: tilbehør, sidste del. Formatet står i niveau.js, de fælles trin i byggesten.js */
 (() => {
 const B = BYGGESTEN;
-const groenOlie = (urt, g) => ['Blend en hurtig grøn olie', 'blend', 0, 7, `Dyp [${urt}@${g}g] i kogende vand i 10 sekunder, køl i koldt vand, og klem det tørt. Blend med [rapsolie@60ml] i 2 minutter, og hæld olien gennem en si.`, 'Olien er klar og stærkt grøn.', 'Det korte dyp låser den grønne farve. Alt vandet skal ud, ellers bliver olien grumset.', 'Er den grumset, så lad den stå i et glas, og brug kun toppen.'];
+const groenOlie = (urt, g) => ['Blend en hurtig grøn olie', 'blend', 0, 7, `Dyp [${urt}@${g}g] i 1 liter kogende vand i 10 sekunder, køl i koldt vand, og klem det tørt. Blend med [rapsolie@60ml] i 2 minutter, og hæld olien gennem en si.`, 'Olien er klar og stærkt grøn.', 'Det korte dyp låser den grønne farve. Alt vandet skal ud, ellers bliver olien grumset.', 'Er den grumset, så lad den stå i et glas, og brug kun toppen.'];
 
 /* ---------- Radisesalat ---------- */
 loeft('radisesalat', {
