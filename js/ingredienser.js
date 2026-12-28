@@ -8,8 +8,8 @@ window.laesIng = (txt) => txt.trim().split('\n').forEach(l => {
     subs: (s || '').split(';').filter(Boolean).map(x => { const [i, f, w, u] = x.split('~'); return { i, f: +f, w, u }; }) };
 });
 laesIng(`
-løg|løg|grønt|aroma sødme|110|løg|skalotteløg~1~Mildere og sødere. Bliver hurtigere brune.;porre~1~Brug mest det hvide. Skru lidt ned, porre brænder let på.;forårsløg~0.8~Mildere. Kom dem i de sidste 2-3 minutter.
-rødløg|rødløg|grønt|aroma sprød|100|rødløg|skalotteløg~1~Finere og mildere smag.;løg~1~Skarpere rå. Skyl skiverne i koldt vand i 5 minutter.;forårsløg~0.8~Friskere og mildere.
+løg|løg|grønt|aroma sødme|110|løg|skalotteløg~1~Mildere og sødere. Bliver hurtigere brune.;porre~1~Brug mest det hvide. Skru lidt ned, porre brænder let på.;forårsløg~0.8~Mildere. Kom dem i de sidste 2-3 minutter.;rødløg~1~Næsten det samme. Farver saucen lidt mørkere.
+rødløg|rødløg|grønt|aroma sprød|100|rødløg|skalotteløg~1~Finere og mildere smag.;løg~1~Skarpere rå. Skyl skiverne i koldt vand i 5 minutter.;forårsløg~0.8~Friskere og mildere.;hvidkål~1~Snittet helt fint. Mildere og mere sprødt.
 skalotteløg|skalotteløg|grønt|aroma sødme|30|skalotteløg|løg~1~Hak det ekstra fint, og giv det 2 minutter mere.;rødløg~1~Lidt skarpere og farver retten.;porre~1~Brug kun det hvide, fint hakket.
 forårsløg|forårsløg|grønt|friskhed aroma|15|forårsløg|purløg~0.5~Mere delikat. Kom det på til allersidst.;rødløg~0.5~Skarpere. Skær meget tyndt.;porre~0.7~Skær den fint og steg den kort.
 porre|porre|grønt|aroma sødme|200|porre|løg~0.8~Sødere og kraftigere. Giv det 3 minutter mere.;forårsløg~1~Mildere og hurtigere mørt.;skalotteløg~0.8~Rund og sød smag.

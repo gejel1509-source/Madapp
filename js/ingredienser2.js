@@ -104,7 +104,7 @@ laesIng(`
 lammeskank|lammeskank|kød|umami gelé||lammeskank|kalveskank~1~Mildere smag. Samme tid.;oksebov~0.8~I store stykker. Samme tid.;svinekæber~0.7~Færdige en halv time før.
 leverpostej|leverpostej|kød|umami fedt salt||leverpostej|kyllingeleverpostej~1~Mildere.;hummus~1~Uden kød. Kom lidt soja i.;smør~0.5~Fedt uden dybden. Kom et drys salt på.
 tørret skinke|lufttørret skinke|kød|umami salt||lufttørret skinke|kogt skinke~1.3~Mildere og blødere.;bacon~1~Steg den sprød først.;hamburgerryg~1.3~Mere saft, mindre salt.
-worcestersauce|worcestersauce|kolonial|umami syre salt||worcestersauce|sojasauce~0.7~Uden syren. Kom en teske eddike i.;fiskesauce~0.4~Meget kraftigere. Smag dig frem.;østerssauce~0.7~Sødere og tykkere.
+worcestersauce|worcestersauce|kolonial|umami syre salt||worcestersauce|sojasauce~0.7~Uden syren. Kom en teske eddike i.;fiskesauce~0.4~Meget kraftigere. Smag dig frem.;østerssauce~0.7~Sødere og tykkere.;balsamico~0.7~Med et nip salt i. Sødere.;ansjos~0.5~Hakket helt fint og rørt ud i lidt eddike.
 burrata|burrata|mejeri|fylde||burrata|mozzarella~1~Riv den, og vend den i 2 spsk fløde.;mascarpone~0.7~Blødere og sødere. Kom salt i.;feta~0.7~Mere salt og mindre fløde.
 røget makrel|røget makrel|fisk|røg umami fedt||røget makrel|makrel på dåse~1~Uden røg. Kom lidt røget paprika i.;røget laks~1~Mildere og mere salt.;tun på dåse~1~Magrere. Kom en skefuld olie i.
 naanbrød|naanbrød|brød|fylde||naanbrød|pitabrød~1~Tyndere. Varm det i halv tid.;store tortillas~1~Tynde og bløde.
