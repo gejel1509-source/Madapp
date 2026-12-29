@@ -14,7 +14,7 @@ const varer = () => N.koeb.flatMap(([, xs]) => xs), mangler = () => varer().filt
 const naer = () => { const n = PLAN.dageTil(N.dato); return n >= 0 && n <= 4; };
 window.nytaarI = (j) => !!S.uge && !St().ude && PLAN.plusDage(S.uge.start, +j) === N.dato;
 const maengde = ([v, m, u]) => { const t = u === 'korn' || u === 'kviste' || u === 'stængler' ? `${m} ${u}` : u === 'ml' && m < 15 ? `${m / 5} tsk` : u === 'ml' && m < 60 && m % 15 === 0 ? `${m / 15} spsk` : u === 'g' && m >= 1000 ? String(m / 1000).replace('.', ',') + ' kg' : u === 'g' ? String(m).replace('.', ',') + ' g' : MOTOR.maengde(m, u); return t.replace(/ stk$/, ''); };
-const brugH = (s) => (s.brug || []).map(b => `${maengde(b)} ${e(b[0])}`).join('<br>');
+const NAVN = { okseben: 'oksekraftben', okseskank: 'osso buco' }, brugH = (s) => (s.brug || []).map(b => `${maengde(b)} ${e(NAVN[b[0]] || b[0])}`).join('<br>');
 
 /* ---------- det, der peger herhen ---------- */
 window.nytaarFlise = () => `<section class="sek"><div class="fliser">${flise('#/nytaar', 'okse', N.t, N.u, 'bred')}</div></section>`;
