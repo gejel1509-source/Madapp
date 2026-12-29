@@ -126,7 +126,7 @@ loeft('quiche', {
     ['Anret', 'anret', 0, 9, 'Følg tegningen. Skær den kolde tærte med en varm, tynd kniv, og lun skiverne i 6 minutter ved 160 °C.|Stil skiven op, læg urtesalaten ved foden, og stik en skinkechip ned i toppen.', 'Snittet er glat som marmor.', 'Den skal være kold, når du skærer, og lun, når du spiser.', 'Revner den, så var den for varm, da du skar.']],
   pl: [[['trekant', 86, 100, -10, 1.15, 'Quiche', 'Tærtespartel', 'Til venstre.'], ['salatblad', 140, 112, 0, .8, 'Grøn salat', 'Fingre', 'Til højre.']],
     [['trekant', 86, 100, -10, 1.15, 'Quiche', 'Tærtespartel', 'Til venstre.'], ['salatblad', 138, 108, 0, .85, 'Salat med æble', 'Fingre', 'Op ad tærten.'], ['strimler', 142, 92, 0, .6, 'Æble', 'Fingre', 'På toppen.']],
-    [['trekant', 92, 96, -14, 1.2, 'Høj quiche', 'Palet', 'I midten.'], ['flager', 116, 76, 20, 1.1, 'Skinkechips', 'Fingre', 'I toppen.'], ['blade', 124, 122, 0, 1.3, 'Urtesalat', 'Pincet', 'Ved foden.']]]
+    [['trekant', 92, 96, -14, 1.2, 'Høj quiche', 'Paletkniv', 'I midten.'], ['flager', 116, 76, 20, 1.1, 'Skinkechips', 'Fingre', 'I toppen.'], ['blade', 124, 122, 0, 1.3, 'Urtesalat', 'Pincet', 'Ved foden.']]]
 }); }
 
 /* ---------- Spansk tortilla ---------- */

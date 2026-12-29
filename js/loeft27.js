@@ -35,7 +35,7 @@ loeft('caesar', {
     ['Anret', 'anret', 0, 4, 'Følg tegningen. Læg en skefuld varm parmesancreme på tallerkenerne og et halvt salathoved på med snitfladen opad.|Læg kyllingen i skiver ned langs siden, drys ansjoskrummer mellem bladene, stik skindchips ned, og riv [parmesan@20g] over.', 'Hovedet er helt, og krummerne ligger i lagene.', 'Den skal skæres med kniv. Det får en salat til at smage af mere.', 'Er cremen stivnet, så varm den med 1 spsk fløde.']],
   pl: [[['salat', 94, 102, 0, 1.4, 'Romainesalat i dressing', 'Hænder', 'I midten.'], ['skiver', 112, 94, -10, .75, 'Kylling', 'Tang', 'På salaten.'], ['tern', 82, 122, 0, .8, 'Croutoner', 'Fingre', 'Til sidst.']],
     [['salatblad', 80, 96, -10, 1.2, 'Ristet romaine', 'Tang', 'Til venstre.'], ['skiver', 118, 102, -10, .8, 'Citronkylling', 'Tang', 'Op ad salaten.'], ['tern', 92, 134, 0, .8, 'Croutoner', 'Fingre', 'Drysset.'], ['flager', 112, 74, 0, .8, 'Parmesan', 'Rivejern', 'Til sidst.']],
-    [['soe', 98, 108, 0, .8, 'Parmesancreme', 'Ske', 'I midten.'], ['salatblad', 86, 98, 0, 1.35, 'Halvt salathoved', 'Palet', 'Snitfladen opad.'], ['skiver', 132, 106, 70, .7, 'Kylling', 'Tang', 'Langs siden.'], ['krummer', 88, 98, 0, 1, 'Ansjoskrummer', 'Fingre', 'Mellem bladene.'], ['flager', 112, 70, 20, 1, 'Skindchips', 'Fingre', 'Stukket ned.']]]
+    [['soe', 98, 108, 0, .8, 'Parmesancreme', 'Ske', 'I midten.'], ['salatblad', 86, 98, 0, 1.35, 'Halvt salathoved', 'Paletkniv', 'Snitfladen opad.'], ['skiver', 132, 106, 70, .7, 'Kylling', 'Tang', 'Langs siden.'], ['krummer', 88, 98, 0, 1, 'Ansjoskrummer', 'Fingre', 'Mellem bladene.'], ['flager', 112, 70, 20, 1, 'Skindchips', 'Fingre', 'Stukket ned.']]]
 }); }
 
 /* ---------- Falafel ---------- */

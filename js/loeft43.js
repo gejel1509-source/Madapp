@@ -114,6 +114,6 @@ loeft('caponata', {
     TAG('aub sauce', ['Sauce ned i ridserne', 'anret', 0, 4, 'Følg tegningen. Læg en halv aubergine på en varm tallerken, hæld saucen ned i ridserne, og drys med kapers, pinjekerner og [basilikum@6g].', 'Saucen løber ned mellem ternene.', 'Man spiser den med ske, lige fra skindet.', 'Glider den, så læg en skefuld sauce under.'])],
   pl: [[['stykker', 98, 100, 0, 1, 'Caponata', 'Ske', 'I en bunke.'], ['krummer', 98, 94, 0, 1, 'Pinjekerner', 'Fingre', 'Til sidst.'], ['blade', 106, 88, 0, .9, 'Basilikum', 'Fingre', 'Til sidst.']],
     [['stykker', 98, 100, 0, 1, 'Mørk caponata', 'Ske', 'I en bunke.'], ['krummer', 98, 94, 0, 1, 'Mandler', 'Fingre', 'Til sidst.'], ['blade', 106, 88, 0, .9, 'Basilikum', 'Fingre', 'Til sidst.']],
-    [['halvfrugt', 98, 100, 0, 1.9, 'Halv aubergine', 'Palet', 'I midten.'], ['sauce', 98, 98, 0, .8, 'Sursød sauce', 'Ske', 'Ned i ridserne.'], ['krummer', 98, 92, 0, 1, 'Sprøde kapers', 'Fingre', 'Til sidst.'], ['blade', 108, 86, 0, .8, 'Basilikum', 'Fingre', 'Til sidst.']]]
+    [['halvfrugt', 98, 100, 0, 1.9, 'Halv aubergine', 'Paletkniv', 'I midten.'], ['sauce', 98, 98, 0, .8, 'Sursød sauce', 'Ske', 'Ned i ridserne.'], ['krummer', 98, 92, 0, 1, 'Sprøde kapers', 'Fingre', 'Til sidst.'], ['blade', 108, 86, 0, .8, 'Basilikum', 'Fingre', 'Til sidst.']]]
 });
 })();

@@ -48,7 +48,7 @@ loeft('syltedeloeg', {
     ['Læg løgene som skåle', 'anret', 0, 2, 'Følg tegningen. Dup skallerne tørre, og læg dem med hulningen opad. Fyld dem med en dråbe urteolie, creme eller sky.', 'Små, mørkerøde skåle, der står selv.', 'De holder på saucen, så gæsten får syre og sauce i samme bid.', 'Vælter de, så skær en tynd flade under dem.']],
   pl: [[['broed', 98, 100, -8, .95, 'Rugbrød', 'Kniv', 'I midten.'], ['ringe', 98, 96, 0, .9, 'Syltede rødløg', 'Gaffel', 'Afdryppet.']],
     [['skiver', 94, 98, 0, 1.1, 'Koldt kød', 'Tang', 'I midten.'], ['ringe', 104, 90, 0, .9, 'Krydrede rødløg', 'Gaffel', 'Ovenpå.']],
-    [['fisk', 96, 100, 0, 1.1, 'Fisk', 'Palet', 'I midten.'], ['skaale', 100, 90, 0, 1, 'Løgskaller', 'Pincet', 'Hulningen opad.'], ['olie', 100, 126, 0, .7, 'Urteolie', 'Teske', 'I skallerne.']]]
+    [['fisk', 96, 100, 0, 1.1, 'Fisk', 'Paletkniv', 'I midten.'], ['skaale', 100, 90, 0, 1, 'Løgskaller', 'Pincet', 'Hulningen opad.'], ['olie', 100, 126, 0, .7, 'Urteolie', 'Teske', 'I skallerne.']]]
 }); }
 
 loeft('remoulade', {
@@ -70,9 +70,9 @@ loeft('remoulade', {
   an: [TAG('groent creme', ['Rør remouladen sammen', 'rør', 0, 2, 'Vend grøntsagerne i cremen, og lad den gerne trække på køl, mens du laver resten.', 'Den er tyk, gul og fuld af små stykker.', 'Efter en time har grøntsagerne givet syre til cremen, og cremen har givet krydderi til dem.', 'Er den blevet tynd, så rør 1 spsk mayonnaise i.']),
     TAG('groent creme', ['Rør remouladen sammen', 'rør', 0, 2, 'Vend grøntsagerne i cremen, og smag til med [salt@0.13tsk].', 'Den er tyk, varm gul og fuld af små stykker.', 'Den behøver ikke at trække. Det syltede har allerede smag.', 'Er den blevet tynd, så rør 1 spsk mayonnaise i.']),
     TAG('groent creme', ['Læg remouladen i lag', 'anret', 0, 4, 'Følg tegningen. Læg fisken på tallerkenen, sæt prikker af karrycreme ved siden af, og læg det syltede grønt på toppen. Drys med sprøde kapers og [dild@4g].', 'Gult, grønt og sprødt, og alle dele kan ses.', 'Alt er remoulade, men du smager hver ting for sig. Sådan arbejder moderne køkkener med gamle retter.', 'Løber cremen ud, så er den for tynd. Rør mayonnaise i.'])],
-  pl: [[['fisk', 88, 96, 0, 1.1, 'Stegt fisk', 'Palet', 'Lidt til venstre.'], ['klat', 132, 114, 0, 1, 'Remoulade', 'Ske', 'Ved siden af.']],
-    [['fisk', 88, 96, 0, 1.1, 'Stegt fisk', 'Palet', 'Lidt til venstre.'], ['klat', 132, 114, 0, 1, 'Remoulade', 'Ske', 'Ved siden af.'], ['tern', 132, 110, 0, .5, 'Syltet grønt', 'Ske', 'På toppen.']],
-    [['fisk', 90, 98, 0, 1.1, 'Stegt fisk', 'Palet', 'Lidt til venstre.'], ['prikker', 126, 124, 0, 1.1, 'Karrycreme', 'Sprøjteflaske', 'I tre størrelser.'], ['tern', 92, 90, 0, .6, 'Syltet grønt', 'Ske', 'På fisken.'], ['krummer', 116, 88, 0, .7, 'Sprøde kapers', 'Fingre', 'Til sidst.'], ['kvist', 88, 80, 0, .6, 'Dild', 'Pincet', 'Til sidst.']]]
+  pl: [[['fisk', 88, 96, 0, 1.1, 'Stegt fisk', 'Paletkniv', 'Lidt til venstre.'], ['klat', 132, 114, 0, 1, 'Remoulade', 'Ske', 'Ved siden af.']],
+    [['fisk', 88, 96, 0, 1.1, 'Stegt fisk', 'Paletkniv', 'Lidt til venstre.'], ['klat', 132, 114, 0, 1, 'Remoulade', 'Ske', 'Ved siden af.'], ['tern', 132, 110, 0, .5, 'Syltet grønt', 'Ske', 'På toppen.']],
+    [['fisk', 90, 98, 0, 1.1, 'Stegt fisk', 'Paletkniv', 'Lidt til venstre.'], ['prikker', 126, 124, 0, 1.1, 'Karrycreme', 'Sprøjteflaske', 'I tre størrelser.'], ['tern', 92, 90, 0, .6, 'Syltet grønt', 'Ske', 'På fisken.'], ['krummer', 116, 88, 0, .7, 'Sprøde kapers', 'Fingre', 'Til sidst.'], ['kvist', 88, 80, 0, .6, 'Dild', 'Pincet', 'Til sidst.']]]
 });
 
 { const WARN = 'Blommerne bliver kun 65-70 °C varme. Brug pasteuriserede æggeblommer til gravide, små børn, ældre og svækkede.';
@@ -243,7 +243,7 @@ loeft('bechamel', {
     ['Brug saucen straks', 'anret', 0, 1, 'Brug saucen varm, eller læg film direkte på overfladen, så der ikke kommer skind.', 'Den er blank og dufter svagt af nellike.', 'Prøv den til kogt torsk med hakket æg. Så forstår du, hvad mælken har fået.', 'Er der skind på, så si den.'],
     ['Læg saucen over', 'anret', 0, 2, 'Følg tegningen. Hæld saucen over dampet grønt, så halvdelen er dækket, og drys med [hasselnødder@15g], ristet og hakket.', 'Blank sauce, der løber langsomt ned ad siden.', 'Lad noget af det grønne stikke op. Dækker du det hele, ser man kun sauce.', 'Er den tyk, så blend 2 spsk varm mælk i.']],
   pl: [[['buketter', 88, 92, 0, 1.2, 'Dampet grønt', 'Hulske', 'I midten.'], ['soe', 120, 116, 0, .42, 'Bechamel', 'Ske', 'Over den ene side.']],
-    [['fisk', 92, 92, 0, 1.1, 'Kogt torsk', 'Palet', 'I midten.'], ['soe', 122, 112, 0, .42, 'Bechamel', 'Ske', 'Over den ene side.']],
+    [['fisk', 92, 92, 0, 1.1, 'Kogt torsk', 'Paletkniv', 'I midten.'], ['soe', 122, 112, 0, .42, 'Bechamel', 'Ske', 'Over den ene side.']],
     [['buketter', 88, 92, 0, 1.2, 'Dampet grønt', 'Hulske', 'I midten.'], ['soe', 120, 116, 0, .42, 'Let ostesauce', 'Ske', 'Over den ene side.'], ['krummer', 120, 112, 0, .7, 'Hasselnødder', 'Fingre', 'Til sidst.']]]
 });
 

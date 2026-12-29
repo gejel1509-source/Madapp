@@ -145,7 +145,7 @@ loeft('bananbroed', {
     ['Steg skiverne, og anret', 'pande', 5, 7, 'Følg tegningen. Steg tykke skiver i [smør@30g] i 2 minutter på hver side. Læg karamel i bunden, brødet på, en ske [cremefraiche@120g] ved siden af, og drys med [flagesalt@0.25tsk].', 'Brødet har en sprød, mørk skorpe og er varmt i midten.', 'Varmt, koldt, sødt, salt og surt på én gaffel. Derfor er syrlig creme bedre end is.', 'Falder skiven fra hinanden, så er brødet for frisk. Skær den tykkere.']],
   pl: [[['broed', 98, 100, -8, .95, 'Bananbrød', 'Savkniv', 'I en tyk skive.'], ['krummer', 118, 118, 0, .6, 'Valnød', 'Fingre', 'Ved siden af.']],
     [['broed', 90, 98, -8, .95, 'Bananbrød', 'Savkniv', 'I en tyk skive.'], ['klat', 136, 118, 0, .7, 'Cremefraiche', 'Ske', 'Ved siden af.']],
-    [['soe', 98, 106, 0, .8, 'Misokaramel', 'Ske', 'Nederst.'], ['broed', 92, 98, -8, .85, 'Stegt bananbrød', 'Palet', 'På saucen.'], ['quenelle', 128, 92, 30, .9, 'Cremefraiche', 'To skeer', 'Ved siden af.'], ['krummer', 92, 86, 0, .6, 'Flagesalt', 'Fingre', 'Til sidst.']]]
+    [['soe', 98, 106, 0, .8, 'Misokaramel', 'Ske', 'Nederst.'], ['broed', 92, 98, -8, .85, 'Stegt bananbrød', 'Paletkniv', 'På saucen.'], ['quenelle', 128, 92, 30, .9, 'Cremefraiche', 'To skeer', 'Ved siden af.'], ['krummer', 92, 86, 0, .6, 'Flagesalt', 'Fingre', 'Til sidst.']]]
 });
 
 loeft('gambas', {
@@ -199,7 +199,7 @@ loeft('gyoza', {
   an: [TAG('gyoza', ['Server med bunden op', 'anret', 0, 2, 'Læg en tallerken over panden, og vend. Server med det samme med dippen ved siden af.', 'Den gyldne side vender op.', 'Bunden er det sprøde, og det bliver blødt, hvis den ligger nedad. Derfor vender man dem.', 'Tør du ikke vende panden, så tag dem op med en palet.']),
     TAG('gyoza', ['Vend gyozaerne i ét stykke', 'anret', 0, 2, 'Løsn kanten med en palet, læg en flad tallerken over panden, og vend i én bevægelse. Server med det samme med dippen ved siden af.', 'Én hel, gylden skive med ti gyoza i.', 'Knæk den ved bordet. Lyden er halvdelen af fornøjelsen.', 'Knækker den, så læg stykkerne ovenpå. Den er lige sprød.']),
     TAG('gyoza', ['Vend gyozaerne i ét stykke', 'anret', 0, 3, 'Følg tegningen. Vend dem ud på en tallerken i én bevægelse, og stil dippen ved siden af. Sig til gæsterne, at de skal bide et lille hul først.', 'Den sprøde bund er hel, og der løber ingen suppe ud.', 'Suppen er meget varm. Bid, sug og dyp er rækkefølgen.', 'Løber der suppe ud på panden, så er den stegt ind i bunden. Det smager også godt.'])],
-  pl: [[['taco', 80, 92, 0, .6, 'Gyoza', 'Palet', 'Bunden opad.'], ['taco', 80, 116, 0, .6, 'Gyoza', 'Palet', 'Bunden opad.'], ['dyppe', 134, 104, 0, .9, 'Dip', 'Lille skål', 'Ved siden af.']],
+  pl: [[['taco', 80, 92, 0, .6, 'Gyoza', 'Paletkniv', 'Bunden opad.'], ['taco', 80, 116, 0, .6, 'Gyoza', 'Paletkniv', 'Bunden opad.'], ['dyppe', 134, 104, 0, .9, 'Dip', 'Lille skål', 'Ved siden af.']],
     [['pandekager', 88, 104, 0, .9, 'Sprød bund', 'Tallerken', 'Vendt i ét stykke.'], ['taco', 88, 96, 0, .6, 'Gyoza', 'Tallerken', 'Med bunden opad.'], ['dyppe', 142, 104, 0, .8, 'Dip', 'Lille skål', 'Ved siden af.']],
     [['pandekager', 88, 104, 0, .9, 'Sprød bund', 'Tallerken', 'Vendt i ét stykke.'], ['taco', 88, 96, 0, .6, 'Gyoza med suppe', 'Tallerken', 'Med bunden opad.'], ['dyppe', 142, 104, 0, .8, 'Eddike og ingefær', 'Lille skål', 'Ved siden af.'], ['strimler', 142, 100, 0, .4, 'Ingefær', 'Pincet', 'I dippen.']]]
 }); }

@@ -99,8 +99,8 @@ loeft('kanelsnegle', {
   an: [P(['Lad sneglene køle lidt', 'anret', 0, 12, 'Lad sneglene stå i 10 minutter på en rist under et klæde.', 'De er lune, og fyldet er samlet.', 'Klædet holder på dampen. Så er de også bløde i morgen.', 'Er de blevet tørre, så giv dem 15 sekunder i mikroovnen.']),
     P(['Glasér sneglene lune', 'anret', 0, 13, 'Lad sneglene stå i 10 minutter, og smør glasuren på med bagsiden af en ske.', 'Halvdelen er smeltet ind, og halvdelen ligger ovenpå.', 'Lune og ikke varme. På en varm snegl løber det hele af.', 'Løber den af, så vent 5 minutter med resten.']),
     ['Pensl og drys', 'anret', 0, 3, 'Følg tegningen. Pensl knuderne med sirup, i det øjeblik de kommer ud af ovnen, og drys med kardemommesukker.|Læg tre på en tallerken, så snoningen kan ses.', 'De er spejlblanke med små korn på.', 'Varm dej drikker sirup. Venter du, bliver de klistrede.', 'Falder sukkeret af, så pensl et ekstra lag.']],
-  pl: [[['cylindre', 98, 100, 0, 1.3, 'Kanelsnegle', 'Palet', 'I midten.'], ['krummer', 98, 142, 0, .6, 'Kanel', 'Si', 'Et drys.']],
-    [['cylindre', 98, 100, 0, 1.3, 'Kanelsnegle', 'Palet', 'I midten.'], ['klat', 98, 92, 0, 1, 'Glasur', 'Bagsiden af en ske', 'På de lune snegle.']],
+  pl: [[['cylindre', 98, 100, 0, 1.3, 'Kanelsnegle', 'Paletkniv', 'I midten.'], ['krummer', 98, 142, 0, .6, 'Kanel', 'Si', 'Et drys.']],
+    [['cylindre', 98, 100, 0, 1.3, 'Kanelsnegle', 'Paletkniv', 'I midten.'], ['klat', 98, 92, 0, 1, 'Glasur', 'Bagsiden af en ske', 'På de lune snegle.']],
     [['knude', 98, 100, 0, 1.15, 'Kardemommeknuder', 'Fingre', 'Snoningen opad.'], ['krummer', 98, 98, 0, 1.3, 'Kardemommesukker', 'Fingre', 'Drysset.']]]
 }); }
 
@@ -129,9 +129,9 @@ loeft('cookies', {
   an: [P(['Drys og køl', 'anret', 0, 11, 'Drys med [flagesalt@0.5tsk], og lad dem stå på pladen i 10 minutter.', 'De kan løftes uden at knække.', 'Salt på toppen rammer tungen først og gør chokoladen mørkere.', 'Knækker de, så vent 5 minutter mere.']),
     P(['Drys og køl', 'anret', 0, 11, 'Drys med [flagesalt@0.75tsk], og lad dem stå på pladen i 10 minutter.', 'De kan løftes uden at knække.', 'Salt, nød og chokolade. Det er tre grunde til at tage en til.', 'Knækker de, så vent 5 minutter mere.']),
     P(['Drys og server lune', 'anret', 0, 10, 'Følg tegningen. Drys med [flagesalt@0.75tsk], og lad dem stå på pladen i 8 minutter. Bræk den øverste over, så karamellen kan ses.', 'Karamellen trækker i lange tråde.', 'Lune i ti minutter og derefter kun meget gode. Vælg øjeblikket.', 'Er karamellen stivnet, så giv dem 2 minutter ved 160 °C.'])],
-  pl: [[['kugle', 80, 92, 0, 1.3, 'Cookie', 'Palet', 'Let overlap.'], ['kugle', 114, 108, 0, 1.3, 'Cookie', 'Palet', 'Let overlap.'], ['tern', 98, 100, 0, .8, 'Chokolade', 'Bagt i', 'Store lommer.']],
-    [['kugle', 80, 92, 0, 1.3, 'Cookie', 'Palet', 'Let overlap.'], ['kugle', 114, 108, 0, 1.3, 'Cookie', 'Palet', 'Let overlap.'], ['tern', 98, 100, 0, .8, 'Chokolade', 'Bagt i', 'Store lommer.'], ['krummer', 100, 96, 0, 1.1, 'Hasselnød og salt', 'Fingre', 'Til sidst.']],
-    [['kugle', 80, 92, 0, 1.3, 'Cookie', 'Palet', 'Hel.'], ['kugle', 114, 108, 0, 1.3, 'Cookie', 'Hænder', 'Brækket over.'], ['soe', 114, 108, 0, .22, 'Karamel', 'Indeni', 'Trækker tråde.'], ['krummer', 90, 90, 0, 1, 'Flagesalt', 'Fingre', 'Til sidst.']]]
+  pl: [[['kugle', 80, 92, 0, 1.3, 'Cookie', 'Paletkniv', 'Let overlap.'], ['kugle', 114, 108, 0, 1.3, 'Cookie', 'Paletkniv', 'Let overlap.'], ['tern', 98, 100, 0, .8, 'Chokolade', 'Bagt i', 'Store lommer.']],
+    [['kugle', 80, 92, 0, 1.3, 'Cookie', 'Paletkniv', 'Let overlap.'], ['kugle', 114, 108, 0, 1.3, 'Cookie', 'Paletkniv', 'Let overlap.'], ['tern', 98, 100, 0, .8, 'Chokolade', 'Bagt i', 'Store lommer.'], ['krummer', 100, 96, 0, 1.1, 'Hasselnød og salt', 'Fingre', 'Til sidst.']],
+    [['kugle', 80, 92, 0, 1.3, 'Cookie', 'Paletkniv', 'Hel.'], ['kugle', 114, 108, 0, 1.3, 'Cookie', 'Hænder', 'Brækket over.'], ['soe', 114, 108, 0, .22, 'Karamel', 'Indeni', 'Trækker tråde.'], ['krummer', 90, 90, 0, 1, 'Flagesalt', 'Fingre', 'Til sidst.']]]
 }); }
 
 /* ---------- Focaccia ---------- */
@@ -219,9 +219,9 @@ loeft('hindbaersnitter', {
   an: [P(['Saml og skær', 'anret', 0, 29, 'Smør marmelade på den ene plade, læg den anden på, og hæld glasuren over. Lad den sætte sig i 20 minutter, og skær 16 snitter.', 'Lagene er lige tykke, og kanten er ren.', 'Skær kanterne af først. De er kokkens løn, og snitterne bliver skarpe.', 'Knækker den, så skær med en varm kniv.']),
     P(['Saml og skær', 'anret', 0, 29, 'Smør kompotten på den ene plade, læg den anden på, og hæld glasuren over. Drys med [mandler@20g], hakkede. Lad den sætte sig i 20 minutter, og skær 16 snitter.', 'Lagene er lige tykke, og kanten er ren.', 'Skær kanterne af først. De er kokkens løn, og snitterne bliver skarpe.', 'Knækker den, så skær med en varm kniv.']),
     P(['Saml og skær', 'anret', 0, 44, 'Følg tegningen. Smør kompot på den ene plade, citroncreme ovenpå, og læg den anden plade på. Hæld et tyndt lag glasur over, og stil den på køl i 30 minutter.|Skær med en varm, tør kniv, og læg [hindbær@60g], halve, på.', 'Du kan se brunt, rødt, gult, brunt og pink i kanten.', 'Tør kniven af efter hvert snit. Fem lag kan kun ses, hvis kanten er ren.', 'Skrider lagene, så giv den en halv time mere på køl.'])],
-  pl: [[['firkant', 82, 94, -8, .75, 'Hindbærsnitte', 'Palet', 'Let overlap.'], ['firkant', 114, 108, 6, .75, 'Hindbærsnitte', 'Palet', 'Let overlap.'], ['krummer', 98, 98, 0, .7, 'Drys', 'Fingre', 'Hvis du vil.']],
-    [['firkant', 82, 94, -8, .75, 'Hindbærsnitte', 'Palet', 'Let overlap.'], ['firkant', 114, 108, 6, .75, 'Hindbærsnitte', 'Palet', 'Let overlap.'], ['krummer', 98, 98, 0, .9, 'Mandler', 'Fingre', 'Til sidst.']],
-    [['firkant', 98, 100, -8, .95, 'Hindbærsnitte i fem lag', 'Palet', 'Kanten mod gæsten.'], ['aerter', 98, 98, 0, .7, 'Halve hindbær', 'Pincet', 'På række.'], ['prikker', 98, 146, 0, .8, 'Hindbær', 'Teske', 'Foran.']]]
+  pl: [[['firkant', 82, 94, -8, .75, 'Hindbærsnitte', 'Paletkniv', 'Let overlap.'], ['firkant', 114, 108, 6, .75, 'Hindbærsnitte', 'Paletkniv', 'Let overlap.'], ['krummer', 98, 98, 0, .7, 'Drys', 'Fingre', 'Hvis du vil.']],
+    [['firkant', 82, 94, -8, .75, 'Hindbærsnitte', 'Paletkniv', 'Let overlap.'], ['firkant', 114, 108, 6, .75, 'Hindbærsnitte', 'Paletkniv', 'Let overlap.'], ['krummer', 98, 98, 0, .9, 'Mandler', 'Fingre', 'Til sidst.']],
+    [['firkant', 98, 100, -8, .95, 'Hindbærsnitte i fem lag', 'Paletkniv', 'Kanten mod gæsten.'], ['aerter', 98, 98, 0, .7, 'Halve hindbær', 'Pincet', 'På række.'], ['prikker', 98, 146, 0, .8, 'Hindbær', 'Teske', 'Foran.']]]
 }); }
 
 /* ---------- Citronkage ---------- */
@@ -245,8 +245,8 @@ loeft('citronkage', {
   an: [['Glasér og skær', 'anret', 0, 2, 'Hæld glasuren over den kolde kage, og skær den i 10 skiver.', 'Glasuren løber ned ad siden og stopper.', 'Kold kage, ellers forsvinder glasuren ned i den.', 'Løber den af, så vent 10 minutter med resten.'],
     ['Glasér og skær', 'anret', 0, 2, 'Hæld glasuren over den kolde kage, riv lidt citronskal på toppen, og skær den i 10 skiver.', 'Gule prikker på hvidt.', 'Skal som det sidste. Meget af citronsmagen er duft.', 'Løber den af, så vent 10 minutter med resten.'],
     ['Anret', 'anret', 0, 4, 'Følg tegningen. Smør en skefuld kold citroncreme ud på en tallerken, og læg en skive kage på, lunet i 4 minutter ved 150 °C.|Sæt en marengs ved siden af, og slut med kandiseret skal og [mynte@4g].', 'Gult, gyldent og hvidt med blanke strimler.', 'Citron på fire måder: bagt, kogt, kandiseret og rå. Det er hele idéen.', 'Er kagen kold, så giv den 4 minutter ved 150 °C.']],
-  pl: [[['firkant', 98, 100, -6, 1, 'Citronkage', 'Palet', 'En tyk skive.'], ['klat', 98, 84, 0, .7, 'Citronglasur', 'Ske', 'Løber ned.']],
-    [['firkant', 98, 100, -6, 1, 'Citronkage', 'Palet', 'En tyk skive.'], ['klat', 98, 84, 0, .7, 'Syrlig glasur', 'Ske', 'Løber ned.'], ['strimler', 100, 82, 0, .6, 'Citronskal', 'Rivejern', 'Til sidst.']],
-    [['pure', 78, 102, 0, 1, 'Citroncreme', 'Bagsiden af en ske', 'Ét træk.'], ['firkant', 106, 98, -8, .85, 'Lun citronkage', 'Palet', 'På cremen.'], ['kugle', 140, 122, 0, .7, 'Marengs', 'Palet', 'Ved siden af.'], ['strimler', 106, 90, 0, .7, 'Kandiseret skal', 'Pincet', 'På kagen.'], ['blade', 132, 78, 0, .6, 'Mynte', 'Pincet', 'Til sidst.']]]
+  pl: [[['firkant', 98, 100, -6, 1, 'Citronkage', 'Paletkniv', 'En tyk skive.'], ['klat', 98, 84, 0, .7, 'Citronglasur', 'Ske', 'Løber ned.']],
+    [['firkant', 98, 100, -6, 1, 'Citronkage', 'Paletkniv', 'En tyk skive.'], ['klat', 98, 84, 0, .7, 'Syrlig glasur', 'Ske', 'Løber ned.'], ['strimler', 100, 82, 0, .6, 'Citronskal', 'Rivejern', 'Til sidst.']],
+    [['pure', 78, 102, 0, 1, 'Citroncreme', 'Bagsiden af en ske', 'Ét træk.'], ['firkant', 106, 98, -8, .85, 'Lun citronkage', 'Paletkniv', 'På cremen.'], ['kugle', 140, 122, 0, .7, 'Marengs', 'Paletkniv', 'Ved siden af.'], ['strimler', 106, 90, 0, .7, 'Kandiseret skal', 'Pincet', 'På kagen.'], ['blade', 132, 78, 0, .6, 'Mynte', 'Pincet', 'Til sidst.']]]
 }); }
 })();

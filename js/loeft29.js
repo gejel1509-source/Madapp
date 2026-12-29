@@ -117,9 +117,9 @@ loeft('pizzasnegle', {
   an: [P(['Køl og server', 'anret', 0, 12, 'Lad sneglene køle på en rist i 10 minutter, før du spiser eller pakker.', 'De er lune, og osten er samlet.', 'På pladen bliver bunden våd af damp. En rist er grunden til en sprød bund.', 'Er de kolde, så giv dem 4 minutter ved 180 °C.']),
     ['Køl og server', 'anret', 0, 2, 'Løft sneglene af med en paletkniv, og lad dem køle på en rist med ostesiden opad.', 'Ostekanten er stiv og knaser.', 'Vend dem, så den sprøde side vender op. Det er den, folk skal se.', 'Hænger de fast, så lad dem køle et minut mere.'],
     ['Server lune', 'anret', 0, 2, 'Følg tegningen. Tag sneglene ud af formen, og stil dem på en rist. Riv [parmesan@10g] over, og læg [basilikum@4g] på.', 'De er høje, blanke og spiralen er tydelig.', 'Riv ost over noget varmt og blankt. Så hænger den fast som sne.', 'Er de kolde, så giv dem 4 minutter ved 160 °C.']],
-  pl: [[['cylindre', 98, 104, 0, 1.2, 'Pizzasnegle', 'Palet', 'I midten.'], ['krummer', 100, 100, 0, .8, 'Smeltet ost', 'Bagt på', 'Gylden.']],
-    [['cylindre', 98, 100, 0, 1.2, 'Pizzasnegle', 'Palet', 'Ostesiden opad.'], ['krummer', 100, 100, 0, 1.1, 'Parmesankant', 'Bagt fast', 'Knaser.']],
-    [['cylindre', 98, 100, 0, 1.25, 'Briochesnegle', 'Palet', 'I midten.'], ['krummer', 100, 98, 0, .9, 'Parmesan', 'Rivejern', 'Som sne.'], ['blade', 98, 78, 0, .9, 'Basilikum', 'Fingre', 'Til sidst.']]]
+  pl: [[['cylindre', 98, 104, 0, 1.2, 'Pizzasnegle', 'Paletkniv', 'I midten.'], ['krummer', 100, 100, 0, .8, 'Smeltet ost', 'Bagt på', 'Gylden.']],
+    [['cylindre', 98, 100, 0, 1.2, 'Pizzasnegle', 'Paletkniv', 'Ostesiden opad.'], ['krummer', 100, 100, 0, 1.1, 'Parmesankant', 'Bagt fast', 'Knaser.']],
+    [['cylindre', 98, 100, 0, 1.25, 'Briochesnegle', 'Paletkniv', 'I midten.'], ['krummer', 100, 98, 0, .9, 'Parmesan', 'Rivejern', 'Som sne.'], ['blade', 98, 78, 0, .9, 'Basilikum', 'Fingre', 'Til sidst.']]]
 }); }
 
 /* ---------- Kold agurkesuppe ---------- */
@@ -211,8 +211,8 @@ loeft('tomattaerte', {
   an: [['Skær og server', 'anret', 0, 7, 'Lad tærten stå i 5 minutter, skær den i fire, og server med salat.', 'Stykket holder sig vandret, når du løfter det.', 'Et stykke, der holder sig vandret, har en rigtig bund. Vær stolt.', 'Knækker det, så spis det med gaffel.'],
     ['Skær og server', 'anret', 0, 7, 'Lad tærten stå i 5 minutter, skær den i fire, og server med rucola og [flagesalt@0.25tsk] på tomaterne.', 'Du kan se det mørke løglag i snittet.', 'Flagesalt på bagt tomat er det sidste knæk. Det skal på efter ovnen.', 'Knækker det, så spis det med gaffel.'],
     ['Anret', 'anret', 0, 3, 'Følg tegningen. Skær tærten i kiler med en savkniv, og læg en kile på en lun tallerken.|Læg en skefuld ostecreme ved siden af, dryp karamel fra panden over, og slut med [basilikum@6g+flagesalt@0.25tsk].', 'Tomaterne skinner, og dejen har lag.', 'Varm tærte og kold creme. Server med det samme.', 'Er karamellen stivnet, så varm panden med 1 spsk vand.']],
-  pl: [[['trekant', 92, 98, 0, 1.35, 'Tomattærte', 'Palet', 'I midten.'], ['tot', 144, 118, 0, .75, 'Grøn salat', 'Tang', 'Til højre.']],
-    [['trekant', 92, 98, 0, 1.35, 'Tomattærte med løg', 'Palet', 'I midten.'], ['blade', 142, 114, 0, 1.4, 'Rucola', 'Tang', 'Til højre.']],
-    [['trekant', 90, 98, 0, 1.35, 'Tomat-tarte tatin', 'Palet', 'I midten.'], ['quenelle', 140, 108, 20, .9, 'Ostecreme', 'To skeer', 'Til højre.'], ['prikker', 104, 146, 0, .9, 'Balsamicokaramel', 'Ske', 'Dryppet.'], ['blade', 94, 80, 0, .9, 'Basilikum', 'Pincet', 'Til sidst.']]]
+  pl: [[['trekant', 92, 98, 0, 1.35, 'Tomattærte', 'Paletkniv', 'I midten.'], ['tot', 144, 118, 0, .75, 'Grøn salat', 'Tang', 'Til højre.']],
+    [['trekant', 92, 98, 0, 1.35, 'Tomattærte med løg', 'Paletkniv', 'I midten.'], ['blade', 142, 114, 0, 1.4, 'Rucola', 'Tang', 'Til højre.']],
+    [['trekant', 90, 98, 0, 1.35, 'Tomat-tarte tatin', 'Paletkniv', 'I midten.'], ['quenelle', 140, 108, 20, .9, 'Ostecreme', 'To skeer', 'Til højre.'], ['prikker', 104, 146, 0, .9, 'Balsamicokaramel', 'Ske', 'Dryppet.'], ['blade', 94, 80, 0, .9, 'Basilikum', 'Pincet', 'Til sidst.']]]
 }); }
 })();

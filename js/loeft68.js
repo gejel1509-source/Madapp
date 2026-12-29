@@ -27,7 +27,7 @@ nyret({ id: 'estragonolie', k: 'Grund', c: ['grund', 'olie'], l: 2, p: 6, tr: ['
     ['Dryp olien på', 'anret', 0, 1, 'Dryp olien ud i en hvid sauce eller hen over fisken med en teske, lige før du serverer.', 'Den ligger i små, grønne dråber.', 'Olien er bedst på noget mildt. Steg ikke i den, for så forsvinder smagen.', 'Har du frosset den, så lad en terning tø op på køl først.'],
     ['Saml de to glas i saucen', 'anret', 0, 3, 'Følg tegningen. Smag en varm, hvid sauce til med en teske af estragoneddiken, og læg den på en varm tallerken med maden på.|Dryp en teske olie i saucen, og rør kun én gang.', 'Der ligger klare, grønne dråber i den hvide sauce.', 'Syre og estragon er det, du kender fra bearnaise. Her er det bare meget lettere.', 'Bliver saucen ensfarvet, så dryp lidt mere olie ovenpå.']],
   pl: [[['kartofler', 98, 100, 0, 1, 'Nye kartofler', 'Ske', 'I midten.'], ['olie', 98, 128, 0, 1, 'Estragonolie', 'Teske', 'Små dråber til sidst.']],
-    [['soe', 98, 106, 0, .9, 'Hvid sauce', 'Ske', 'Nederst.'], ['fisk', 98, 94, 0, 1, 'Bagt fisk', 'Palet', 'I midten.'], ['olie', 98, 132, 0, 1, 'Estragonolie', 'Teske', 'I saucen.']],
-    [['soe', 98, 106, 0, .95, 'Hvid sauce med estragoneddike', 'Ske', 'Nederst.'], ['skiver', 98, 94, 0, .9, 'Stegt kylling i skiver', 'Palet', 'I midten.'], ['olie', 98, 134, 0, 1.2, 'Klar estragonolie', 'Teske', 'Rørt én gang.'], ['krummer', 98, 90, 0, .6, 'Flagesalt', 'Fingre', 'Til sidst.']]]
+    [['soe', 98, 106, 0, .9, 'Hvid sauce', 'Ske', 'Nederst.'], ['fisk', 98, 94, 0, 1, 'Bagt fisk', 'Paletkniv', 'I midten.'], ['olie', 98, 132, 0, 1, 'Estragonolie', 'Teske', 'I saucen.']],
+    [['soe', 98, 106, 0, .95, 'Hvid sauce med estragoneddike', 'Ske', 'Nederst.'], ['skiver', 98, 94, 0, .9, 'Stegt kylling i skiver', 'Paletkniv', 'I midten.'], ['olie', 98, 134, 0, 1.2, 'Klar estragonolie', 'Teske', 'Rørt én gang.'], ['krummer', 98, 90, 0, .6, 'Flagesalt', 'Fingre', 'Til sidst.']]]
 });
 })();

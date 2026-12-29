@@ -33,9 +33,9 @@ nyret({ id: 'lagkage', k: 'Bagning', c: ['bagværk', 'dessert', 'klassiker', 'g�
   an: [P(['Læg kagen sammen', 'anret', 0, 73, 'Skær bunden i tre lag med en takket kniv. Læg creme og bær mellem lagene.|Smør flødeskum på toppen og siden, og stil kagen på køl i 1 time, før du skærer den.', 'Kagen står lige og føles fast, når du rører ved fadet.', 'Timen på køl samler lagene. Skærer du før, skrider det hele.', 'Er den skæv, så ret den til med hænderne, før flødeskummet kommer på.']),
     P(['Læg kagen sammen', 'anret', 0, 75, 'Skær bunden i tre lag med en takket kniv. Læg creme og bær mellem lagene.|Smør flødeskum på toppen og siden, og tryk mandlerne fast på siden. Stil kagen på køl i 1 time, før du skærer den.', 'Kagen står lige, og siden er dækket af mandler.', 'Timen på køl samler lagene. Skærer du før, skrider det hele.', 'Er den skæv, så ret den til med hænderne, før flødeskummet kommer på.']),
     P(['Læg sammen, og anret', 'anret', 0, 76, 'Skær bunden i tre lag. Læg to tredjedele af cremen og kompotten mellem lagene, og smør resten af cremen tyndt på. Stil den på køl i 1 time.|Følg tegningen. Skær med en varm, tør kniv, og læg sauce og chokoladespåner ved.', 'Lagene er lige høje, og snittet er helt rent.', 'Dyp kniven i varmt vand, og tør den mellem hvert snit. Det er hele hemmeligheden.', 'Tværer cremen ud, så giv kagen 15 minutter i fryseren.'])],
-  pl: [[['pandekager', 98, 100, 0, 1.2, 'Lagkage', 'Palet', 'I midten.'], ['klat', 98, 84, 0, .9, 'Flødeskum', 'Palet', 'Øverst.'], ['prikker', 98, 78, 0, .9, 'Bær', 'Ske', 'På toppen.']],
-    [['pandekager', 98, 100, 0, 1.2, 'Lagkage', 'Palet', 'I midten.'], ['klat', 98, 84, 0, .9, 'Flødeskum', 'Palet', 'Øverst.'], ['krummer', 98, 128, 0, .9, 'Ristede mandler', 'Fingre', 'På siden.']],
-    [['trekant', 92, 94, 0, 1.1, 'Lagkage', 'Palet', 'Ét rent snit.'], ['bue', 104, 132, 0, .7, 'Bærsauce', 'Ske', 'Foran kagen.'], ['strimler', 92, 84, 0, .5, 'Chokoladespåner', 'Pincet', 'På toppen.']]]
+  pl: [[['pandekager', 98, 100, 0, 1.2, 'Lagkage', 'Paletkniv', 'I midten.'], ['klat', 98, 84, 0, .9, 'Flødeskum', 'Paletkniv', 'Øverst.'], ['prikker', 98, 78, 0, .9, 'Bær', 'Ske', 'På toppen.']],
+    [['pandekager', 98, 100, 0, 1.2, 'Lagkage', 'Paletkniv', 'I midten.'], ['klat', 98, 84, 0, .9, 'Flødeskum', 'Paletkniv', 'Øverst.'], ['krummer', 98, 128, 0, .9, 'Ristede mandler', 'Fingre', 'På siden.']],
+    [['trekant', 92, 94, 0, 1.1, 'Lagkage', 'Paletkniv', 'Ét rent snit.'], ['bue', 104, 132, 0, .7, 'Bærsauce', 'Ske', 'Foran kagen.'], ['strimler', 92, 84, 0, .5, 'Chokoladespåner', 'Pincet', 'På toppen.']]]
 }); }
 
 /* ---------- Gærdej til kanelstang og fastelavnsboller ---------- */
@@ -68,9 +68,9 @@ nyret({ id: 'kanelstang', k: 'Bagning', c: ['bagværk', 'weekend', 'klassiker', 
   an: [P(['Glasér og server', 'anret', 0, 13, 'Lad stængerne stå i 10 minutter, og træk glasuren over i striber med en ske. Skær dem i brede stykker.', 'Glasuren er stivnet i kanten og blød i midten.', 'På en varm stang løber glasuren af. På en lun bliver den liggende.', 'Løber den af, så vent 5 minutter med resten.']),
     P(['Glasér og server', 'anret', 0, 13, 'Lad stængerne stå i 10 minutter, og træk glasuren over i tynde striber med en ske. Skær dem i brede stykker.', 'Mandlerne er gyldne og stikker op mellem striberne.', 'På en varm stang løber glasuren af. På en lun bliver den liggende.', 'Løber den af, så vent 5 minutter med resten.']),
     ['Pensl, og anret', 'anret', 0, 6, 'Pensl stængerne med sirup, så snart de er ude, og drys med [flagesalt@0.5tsk].|Følg tegningen. Skær skrå stykker, og læg to op ad hinanden.', 'De er spejlblanke, og fyldet kan ses i snittet.', 'Varm dej drikker sirup. Venter du, bliver stangen klistret i stedet.', 'Er den for klistret, så lad den stå 5 minutter mere.']],
-  pl: [[['skiver', 98, 100, 0, 1.2, 'Kanelstang', 'Palet', 'I midten.'], ['strimler', 98, 98, 0, 1, 'Kakaoglasur', 'Ske', 'I striber.']],
-    [['skiver', 98, 100, 0, 1.2, 'Kanelstang', 'Palet', 'I midten.'], ['strimler', 98, 98, 0, 1, 'Kakaoglasur', 'Ske', 'I striber.'], ['krummer', 98, 104, 0, .8, 'Mandler', 'Fingre', 'Følger med.']],
-    [['skiver', 98, 100, 0, 1.2, 'Kanelstang', 'Palet', 'Op ad hinanden.'], ['olie', 98, 128, 0, .8, 'Karamelsirup', 'Pensel', 'Blankt lag.'], ['prikker', 98, 90, 0, .7, 'Flagesalt', 'Fingre', 'Til sidst.']]]
+  pl: [[['skiver', 98, 100, 0, 1.2, 'Kanelstang', 'Paletkniv', 'I midten.'], ['strimler', 98, 98, 0, 1, 'Kakaoglasur', 'Ske', 'I striber.']],
+    [['skiver', 98, 100, 0, 1.2, 'Kanelstang', 'Paletkniv', 'I midten.'], ['strimler', 98, 98, 0, 1, 'Kakaoglasur', 'Ske', 'I striber.'], ['krummer', 98, 104, 0, .8, 'Mandler', 'Fingre', 'Følger med.']],
+    [['skiver', 98, 100, 0, 1.2, 'Kanelstang', 'Paletkniv', 'Op ad hinanden.'], ['olie', 98, 128, 0, .8, 'Karamelsirup', 'Pensel', 'Blankt lag.'], ['prikker', 98, 90, 0, .7, 'Flagesalt', 'Fingre', 'Til sidst.']]]
 }); }
 
 /* ---------- Fastelavnsboller ---------- */
@@ -99,8 +99,8 @@ nyret({ id: 'fastelavnsboller', k: 'Bagning', c: ['bagværk', 'klassiker', 'week
   an: [P(['Glasér de kolde boller', 'anret', 0, 33, 'Lad bollerne køle i 25 minutter, og smør glasur på toppen med bagsiden af en ske.', 'Glasuren ligger som et tykt låg.', 'Cremen indeni er meget varm lige efter ovnen. Vent, så du ikke brænder dig.', 'Løber glasuren, så er bollen for varm. Vent 10 minutter.']),
     P(['Glasér de kolde boller', 'anret', 0, 33, 'Lad bollerne køle i 25 minutter, og smør glasur på toppen med bagsiden af en ske.', 'Glasuren er blank og ligger som et låg.', 'Fyldet indeni er meget varmt lige efter ovnen. Vent, så du ikke brænder dig.', 'Løber glasuren, så er bollen for varm. Vent 10 minutter.']),
     ['Fyld og anret', 'anret', 0, 9, 'Følg tegningen. Skær et låg af hver bolle, og dyp lågene i chokolade. Læg en skefuld bær i bunden, og sprøjt creme ovenpå i en tyk ring.|Læg låget på, og server med det samme.', 'Cremen kan ses hele vejen rundt under låget.', 'Bærrene nederst, så cremen beskytter brødet mod saften.', 'Er cremen blevet blød, så stil bollerne på køl i 15 minutter.']],
-  pl: [[['boller', 98, 100, 0, 1.3, 'Fastelavnsboller', 'Palet', 'I midten.'], ['klat', 98, 84, 0, .8, 'Kakaoglasur', 'Ske', 'På toppen.']],
-    [['boller', 98, 100, 0, 1.3, 'Fastelavnsboller', 'Palet', 'I midten.'], ['klat', 98, 84, 0, .8, 'Bærglasur', 'Ske', 'På toppen.']],
+  pl: [[['boller', 98, 100, 0, 1.3, 'Fastelavnsboller', 'Paletkniv', 'I midten.'], ['klat', 98, 84, 0, .8, 'Kakaoglasur', 'Ske', 'På toppen.']],
+    [['boller', 98, 100, 0, 1.3, 'Fastelavnsboller', 'Paletkniv', 'I midten.'], ['klat', 98, 84, 0, .8, 'Bærglasur', 'Ske', 'På toppen.']],
     [['burger', 98, 100, 0, 1.1, 'Bolle med låg', 'Fingre', 'I midten.'], ['prikker', 98, 132, 0, .7, 'Bær', 'Ske', 'Foran.'], ['krummer', 98, 78, 0, .5, 'Chokolade', 'Ske', 'På låget.']]]
 }); }
 })();

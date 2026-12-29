@@ -63,7 +63,7 @@ loeft('rabarbertrifli', {
     ['Anret', 'anret', 0, 7, 'Følg tegningen. Smør creme ud i et bredt strøg på en kold tallerken, og læg de bagte rabarber på række ovenpå.|Læg de syltede skiver imellem, dryp sirup rundt om, og stik smørflager i cremen. Slut med [mynte@4g].', 'En lyserød række på gul bund med lodrette flager.', 'Læg dem alle i samme retning. Orden er det, der får enkel mad til at se dyr ud.', 'Er rabarberne meget bløde, så læg dem med en palet.']],
   pl: [[['klat', 98, 102, 0, 1.2, 'Vaniljecreme', 'Ske', 'I lag.'], ['staenger', 98, 96, 0, .7, 'Bagt rabarber', 'Ske', 'Med saft.'], ['krummer', 104, 86, 0, .9, 'Makroner', 'Fingre', 'Til sidst.']],
     [['klat', 98, 102, 0, 1.2, 'Luftig vaniljecreme', 'Ske', 'I lag.'], ['staenger', 98, 94, 0, .7, 'Bagt rabarber', 'Fingre', 'På toppen.'], ['krummer', 104, 106, 0, 1.1, 'Smørknas', 'Ske', 'I lag.']],
-    [['pure', 96, 104, -8, 1.3, 'Vaniljecreme', 'Palet', 'Ét bredt strøg.'], ['staenger', 98, 98, -8, 1.1, 'Bagt rabarber', 'Palet', 'På række.'], ['ringe', 112, 84, 0, .6, 'Syltet rabarber', 'Pincet', 'Imellem.'], ['trekant', 76, 82, -15, .6, 'Smørflage', 'Fingre', 'Stukket i.'], ['trekant', 120, 108, 20, .5, 'Smørflage', 'Fingre', 'Stukket i.'], ['prikker', 128, 134, 0, .8, 'Rabarbersirup', 'Teske', 'Rundt om.']]]
+    [['pure', 96, 104, -8, 1.3, 'Vaniljecreme', 'Paletkniv', 'Ét bredt strøg.'], ['staenger', 98, 98, -8, 1.1, 'Bagt rabarber', 'Paletkniv', 'På række.'], ['ringe', 112, 84, 0, .6, 'Syltet rabarber', 'Pincet', 'Imellem.'], ['trekant', 76, 82, -15, .6, 'Smørflage', 'Fingre', 'Stukket i.'], ['trekant', 120, 108, 20, .5, 'Smørflage', 'Fingre', 'Stukket i.'], ['prikker', 128, 134, 0, .8, 'Rabarbersirup', 'Teske', 'Rundt om.']]]
 }); }
 
 /* ---------- Bærcrumble ---------- */
@@ -120,8 +120,8 @@ loeft('jordbaertaerte', {
   an: [['Fyld tærten', 'anret', 0, 9, 'Pisk cremen glat, fyld den i bunden, og sæt jordbærrene tæt med spidsen opad. Skær den i 6 stykker.', 'Der er ingen gul creme mellem bærrene.', 'Højst to timer før I spiser. Bærrene slipper saft fra det øjeblik, de bliver skåret.', 'Er cremen tynd, så stil tærten på køl i 30 minutter, før du skærer.'],
     ['Fyld tærten', 'anret', 0, 9, 'Fyld cremen i bunden, og sæt jordbærrene tæt med spidsen opad. Riv [citron@0.25stk:citronskal] over, og skær den i 6 stykker.', 'Skiven står med tre skarpe lag.', 'En luftig creme er blødere at skære. Brug en lang kniv, dyppet i varmt vand.', 'Flyder cremen, så stil tærten på køl i 30 minutter, før du skærer.'],
     ['Byg i højden', 'anret', 0, 9, 'Følg tegningen. Sæt en klat creme på tallerkenen, så intet glider, og læg en flage på. Læg creme og bær på, og gentag med endnu en flage.|Dryp sirup rundt om, og slut med [basilikum@3g], kun hele blade.', 'Et lille, luftigt tårn med bær i kanten.', 'Saml i sidste øjeblik. Efter ti minutter er flagen blød, og så er det en almindelig tærte.', 'Vælter tårnet, så læg flagen skråt op ad cremen.']],
-  pl: [[['trekant', 92, 100, -10, 1.3, 'Jordbærtærte', 'Palet', 'Et stort stykke.'], ['aerter', 92, 96, 0, .9, 'Jordbær', 'Fingre', 'Tæt med spidsen op.']],
-    [['trekant', 92, 100, -10, 1.3, 'Jordbærtærte med mandel', 'Palet', 'Et stort stykke.'], ['aerter', 92, 96, 0, .9, 'Jordbær', 'Fingre', 'Tæt med spidsen op.'], ['strimler', 96, 90, 0, .4, 'Citronskal', 'Rivejern', 'Til sidst.']],
+  pl: [[['trekant', 92, 100, -10, 1.3, 'Jordbærtærte', 'Paletkniv', 'Et stort stykke.'], ['aerter', 92, 96, 0, .9, 'Jordbær', 'Fingre', 'Tæt med spidsen op.']],
+    [['trekant', 92, 100, -10, 1.3, 'Jordbærtærte med mandel', 'Paletkniv', 'Et stort stykke.'], ['aerter', 92, 96, 0, .9, 'Jordbær', 'Fingre', 'Tæt med spidsen op.'], ['strimler', 96, 90, 0, .4, 'Citronskal', 'Rivejern', 'Til sidst.']],
     [['firkant', 94, 106, -12, .8, 'Tærteflage', 'Fingre', 'På en klat creme.'], ['klat', 96, 100, 0, .8, 'Vaniljecreme', 'Ske', 'På flagen.'], ['aerter', 98, 96, 0, .8, 'Jordbær', 'Ske', 'I kanten.'], ['firkant', 108, 88, 14, .6, 'Tærteflage', 'Fingre', 'Som tag.'], ['prikker', 134, 128, 0, .8, 'Jordbærsirup', 'Teske', 'Rundt om.'], ['blade', 86, 82, 0, .5, 'Basilikum', 'Pincet', 'Til sidst.']]]
 }); }
 
@@ -151,7 +151,7 @@ loeft('aeblecrumble', {
     ['Anret', 'anret', 0, 5, 'Følg tegningen. Smør creme ud på en lun tallerken, og sæt to halve æbler op ad hinanden.|Læg knas ved foden, og hæld karamel fra fadet over æblerne.', 'Æblerne er blanke og næsten rødbrune.', 'Samme fire ting som i fadet: æble, karamel, havre og syre. Nu kan du smage dem hver for sig.', 'Er karamellen for tyk, så rør 1 spsk varmt vand i fadet.']],
   pl: [[['tern', 98, 104, 0, 1.4, 'Æbler', 'Stor ske', 'Fra fadet.'], ['krummer', 98, 94, 0, 1.6, 'Havrecrumble', 'Stor ske', 'Øverst.'], ['klat', 142, 118, 0, .7, 'Cremefraiche', 'Ske', 'Ved siden af.']],
     [['tern', 98, 104, 0, 1.4, 'Karamelæbler', 'Stor ske', 'Fra fadet.'], ['krummer', 98, 94, 0, 1.6, 'Smørcrumble', 'Stor ske', 'Øverst.'], ['klat', 142, 118, 0, .7, 'Cremefraiche', 'Ske', 'Ved siden af.']],
-    [['pure', 84, 106, -8, 1.1, 'Vaniljecreme', 'Bagsiden af en ske', 'Ét træk.'], ['halvfrugt', 90, 94, -15, 1.05, 'Bagt æble', 'Palet', 'Op ad hinanden.'], ['halvfrugt', 118, 102, 15, 1.05, 'Bagt æble', 'Palet', 'Op ad hinanden.'], ['krummer', 126, 126, 0, 1.2, 'Havreknas', 'Ske', 'Ved foden.'], ['prikker', 84, 132, 0, .8, 'Æblekaramel', 'Teske', 'Fra fadet.']]]
+    [['pure', 84, 106, -8, 1.1, 'Vaniljecreme', 'Bagsiden af en ske', 'Ét træk.'], ['halvfrugt', 90, 94, -15, 1.05, 'Bagt æble', 'Paletkniv', 'Op ad hinanden.'], ['halvfrugt', 118, 102, 15, 1.05, 'Bagt æble', 'Paletkniv', 'Op ad hinanden.'], ['krummer', 126, 126, 0, 1.2, 'Havreknas', 'Ske', 'Ved foden.'], ['prikker', 84, 132, 0, .8, 'Æblekaramel', 'Teske', 'Fra fadet.']]]
 });
 
 /* ---------- Blommekage ---------- */
@@ -179,9 +179,9 @@ loeft('blommekage', {
   an: [P(['Skær og server', 'anret', 0, 17, 'Lad kagen stå i formen i 15 minutter, og skær den i 8 stykker.', 'Blommerne er bløde, og kanten er sprød.', 'Kagen er skrøbelig, mens den er varm. Et kvarter gør den langt nemmere at skære.', 'Smuldrer den, så vent, til den er helt kold.']),
     P(['Skær og server', 'anret', 0, 17, 'Lad kagen stå i formen i 15 minutter, skær den i 8 stykker, og server med den kolde cremefraiche.', 'Kanten er mørk og sprød, og midten er fugtig.', 'Lun kage og kold creme. Forskellen i temperatur gør den bedre.', 'Smuldrer den, så vent, til den er helt kold.']),
     ['Anret', 'anret', 0, 5, 'Følg tegningen. Læg en lun, smal skive kage lidt til venstre, og læg to bagte blommer op ad den.|Sæt en skefuld creme ved siden af, og hæld siruppen over blommerne.', 'Siruppen er rød og blank som lak.', 'Skær smallere, end du plejer. En dessert efter tre retter skal være lille og intens.', 'Er kagen kold, så giv den 5 minutter ved 150 °C.']],
-  pl: [[['trekant', 98, 100, -10, 1.3, 'Blommekage', 'Palet', 'I midten.'], ['baade', 98, 98, 0, .8, 'Blommer', 'Bagt i', 'Snitfladen op.']],
-    [['trekant', 92, 100, -10, 1.3, 'Blommekage', 'Palet', 'I midten.'], ['baade', 92, 98, 0, .8, 'Blommer', 'Bagt i', 'Snitfladen op.'], ['klat', 142, 118, 0, .7, 'Cremefraiche', 'Ske', 'Ved siden af.']],
-    [['trekant', 80, 98, -10, 1.1, 'Lun blommekage', 'Palet', 'Lidt til venstre.'], ['halvfrugt', 112, 112, 10, .7, 'Bagt blomme', 'Ske', 'Op ad kagen.'], ['halvfrugt', 126, 90, -20, .7, 'Bagt blomme', 'Ske', 'Op ad kagen.'], ['quenelle', 136, 126, -20, .75, 'Syrlig creme', 'Varm ske', 'Ved siden af.'], ['prikker', 98, 138, 0, .8, 'Blommesirup', 'Teske', 'Over blommerne.']]]
+  pl: [[['trekant', 98, 100, -10, 1.3, 'Blommekage', 'Paletkniv', 'I midten.'], ['baade', 98, 98, 0, .8, 'Blommer', 'Bagt i', 'Snitfladen op.']],
+    [['trekant', 92, 100, -10, 1.3, 'Blommekage', 'Paletkniv', 'I midten.'], ['baade', 92, 98, 0, .8, 'Blommer', 'Bagt i', 'Snitfladen op.'], ['klat', 142, 118, 0, .7, 'Cremefraiche', 'Ske', 'Ved siden af.']],
+    [['trekant', 80, 98, -10, 1.1, 'Lun blommekage', 'Paletkniv', 'Lidt til venstre.'], ['halvfrugt', 112, 112, 10, .7, 'Bagt blomme', 'Ske', 'Op ad kagen.'], ['halvfrugt', 126, 90, -20, .7, 'Bagt blomme', 'Ske', 'Op ad kagen.'], ['quenelle', 136, 126, -20, .75, 'Syrlig creme', 'Varm ske', 'Ved siden af.'], ['prikker', 98, 138, 0, .8, 'Blommesirup', 'Teske', 'Over blommerne.']]]
 }); }
 
 /* ---------- Æbleskiver ---------- */

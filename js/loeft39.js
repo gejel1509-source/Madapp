@@ -87,9 +87,9 @@ loeft('squashfritter', {
   an: [['Server fritterne straks', 'anret', 0, 2, 'Læg fritterne på et fad med cremen ved siden af, og server [citron@0.5stk] i både til.', 'De er stadig så varme, at de damper.', 'Dyp dem i stedet for at hælde over. Så holder skorpen til den sidste.', 'Er de blevet bløde, så giv dem 4 minutter i en varm ovn.'],
     ['Creme nederst, fritter øverst', 'anret', 0, 3, 'Smør cremen ud på tallerkenen, stil fritterne på, og fold squashbåndene ved siden af.', 'Skorpen rører ikke noget vådt.', 'Koldt nederst og varmt øverst. Båndene giver højde og friskhed.', 'Glider fritterne, så er cremen for løs.'],
     ['Anret med grøn olie', 'anret', 0, 4, 'Følg tegningen. Sæt en stor klat pisket feta, stil tre fritter op ad den, fold bånd imellem, og dryp med mynteolie.', 'Alt står op i stedet for at ligge ned.', 'Skær den ene fritte over, så man kan se kernen af feta.', 'Vælter de, så skær en flad side på dem.']],
-  pl: [[['boller', 92, 98, 0, 1.1, 'Squashfritter', 'Palet', 'Ved siden af hinanden.'], ['dyppe', 142, 112, 0, .8, 'Yoghurtcreme', 'Ske', 'Ved siden af.']],
-    [['pure', 96, 102, 0, 1.3, 'Yoghurtcreme', 'Bagsiden af en ske', 'Nederst.'], ['boller', 92, 96, 0, .9, 'Squashfritter', 'Palet', 'På cremen.'], ['baand', 132, 112, 0, .8, 'Squash i bånd', 'Tang', 'Foldet ved siden af.']],
-    [['klat', 84, 108, 0, 1.3, 'Pisket feta', 'Ske', 'Lidt til venstre.'], ['boller', 104, 94, 0, .9, 'Fyldte fritter', 'Palet', 'Op ad cremen.'], ['baand', 130, 114, 0, .7, 'Squash i bånd', 'Tang', 'Imellem.'], ['prikker', 92, 138, 0, .8, 'Mynteolie', 'Teske', 'Rundt om.']]]
+  pl: [[['boller', 92, 98, 0, 1.1, 'Squashfritter', 'Paletkniv', 'Ved siden af hinanden.'], ['dyppe', 142, 112, 0, .8, 'Yoghurtcreme', 'Ske', 'Ved siden af.']],
+    [['pure', 96, 102, 0, 1.3, 'Yoghurtcreme', 'Bagsiden af en ske', 'Nederst.'], ['boller', 92, 96, 0, .9, 'Squashfritter', 'Paletkniv', 'På cremen.'], ['baand', 132, 112, 0, .8, 'Squash i bånd', 'Tang', 'Foldet ved siden af.']],
+    [['klat', 84, 108, 0, 1.3, 'Pisket feta', 'Ske', 'Lidt til venstre.'], ['boller', 104, 94, 0, .9, 'Fyldte fritter', 'Paletkniv', 'Op ad cremen.'], ['baand', 130, 114, 0, .7, 'Squash i bånd', 'Tang', 'Imellem.'], ['prikker', 92, 138, 0, .8, 'Mynteolie', 'Teske', 'Rundt om.']]]
 });
 
 /* ---------- Bagte pærer ---------- */
@@ -116,9 +116,9 @@ loeft('paereblaa', {
   an: [['Osten på den varme pære', 'anret', 0, 2, 'Læg rucola på et fad, og læg pærerne på. Fordel ost og nødder over, og hæld saften fra fadet på.', 'Osten er blød, men ikke løbet væk.', 'Varmen fra pæren er nok til at smelte osten. Så beholder den sin smag.', 'Er pærerne kølnet, så giv dem 3 minutter i ovnen med ost på.'],
     ['Riv burrataen over', 'anret', 0, 2, 'Læg varme pærer på tallerkener med rucola. Riv burrataen i stykker over, stik skinken ned i, og kværn [peber@0.13tsk] på.', 'Fløden løber ud mellem pærerne.', 'Riv osten med hænderne. Skærer du den, løber midten ud på brættet.', 'Er osten meget våd, så dup den let.'],
     ['Creme, pære, smør', 'anret', 0, 3, 'Følg tegningen. Smør burratacreme ud, læg pæren på, og hæld det varme smør med nødder over. Top med rå pære og blade.', 'Smørret løber i dråber på den hvide creme.', 'Kold creme og varmt smør. Spis den, mens forskellen stadig er der.', 'Stivner smørret, så varm det igen lige før.']],
-  pl: [[['tot', 98, 104, 0, 1, 'Rucola', 'Fingre', 'Nederst.'], ['halvfrugt', 98, 96, 0, 1, 'Bagt pære', 'Palet', 'På bladene.'], ['flager', 98, 92, 0, .8, 'Gruyère', 'Fingre', 'På den varme pære.'], ['krummer', 116, 112, 0, .8, 'Valnødder', 'Fingre', 'Til sidst.']],
+  pl: [[['tot', 98, 104, 0, 1, 'Rucola', 'Fingre', 'Nederst.'], ['halvfrugt', 98, 96, 0, 1, 'Bagt pære', 'Paletkniv', 'På bladene.'], ['flager', 98, 92, 0, .8, 'Gruyère', 'Fingre', 'På den varme pære.'], ['krummer', 116, 112, 0, .8, 'Valnødder', 'Fingre', 'Til sidst.']],
     [['baade', 92, 102, 0, 1, 'Stegt pære', 'Tang', 'I midten.'], ['klat', 112, 92, 0, 1, 'Burrata', 'Fingre', 'Revet over.'], ['flager', 96, 80, 0, .8, 'Sprød skinke', 'Fingre', 'Stukket ned.'], ['blade', 122, 116, 0, .9, 'Rucola', 'Fingre', 'Ved siden af.']],
-    [['klat', 92, 106, 0, 1.4, 'Burratacreme', 'Bagsiden af en ske', 'Nederst.'], ['halvfrugt', 100, 96, 0, .9, 'Glaseret pære', 'Palet', 'På cremen.'], ['krummer', 88, 122, 0, .8, 'Hasselnød i brunet smør', 'Ske', 'Over og rundt om.'], ['strimler', 104, 80, 0, .6, 'Rå pære og blade', 'Fingre', 'Øverst.']]]
+    [['klat', 92, 106, 0, 1.4, 'Burratacreme', 'Bagsiden af en ske', 'Nederst.'], ['halvfrugt', 100, 96, 0, .9, 'Glaseret pære', 'Paletkniv', 'På cremen.'], ['krummer', 88, 122, 0, .8, 'Hasselnød i brunet smør', 'Ske', 'Over og rundt om.'], ['strimler', 104, 80, 0, .6, 'Rå pære og blade', 'Fingre', 'Øverst.']]]
 });
 
 /* ---------- Pebernødder ---------- */

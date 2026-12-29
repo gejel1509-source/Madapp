@@ -126,7 +126,7 @@ loeft('mayo', {
     ['Sæt prikker', 'anret', 0, 3, 'Følg tegningen. Fyld mayonnaisen på en sprøjteflaske, og sæt prikker i tre størrelser. Smag til med [citron@0.25stk:citronsaft] først.', 'Prikkerne står runde og løber ikke ud.', 'Tre størrelser ser levende ud. Ens prikker ser ud, som om en maskine har gjort det.', 'Løber de ud, så pisk mere olie i.']],
   pl: [[['kartofler', 90, 96, 0, 1.1, 'Nye kartofler', 'Ske', 'I midten.'], ['klat', 132, 118, 0, .9, 'Mayonnaise', 'Ske', 'Ved siden af.']],
     [['aeg', 90, 98, 0, 1.1, 'Halve æg', 'Fingre', 'I midten.'], ['klat', 130, 112, 0, .9, 'Mayonnaise med brunet smør', 'Ske', 'Ved siden af.']],
-    [['fisk', 92, 96, 0, 1, 'Stegt fisk', 'Palet', 'Lidt til venstre.'], ['prikker', 122, 126, 0, 1.1, 'Grøn mayonnaise', 'Sprøjteflaske', 'I tre størrelser.'], ['krummer', 96, 84, 0, .7, 'Kapers', 'Pincet', 'Til sidst.']]]
+    [['fisk', 92, 96, 0, 1, 'Stegt fisk', 'Paletkniv', 'Lidt til venstre.'], ['prikker', 122, 126, 0, 1.1, 'Grøn mayonnaise', 'Sprøjteflaske', 'I tre størrelser.'], ['krummer', 96, 84, 0, .7, 'Kapers', 'Pincet', 'Til sidst.']]]
 }); }
 
 loeft('pesto', {
@@ -151,7 +151,7 @@ loeft('pesto', {
     ['Træk en streg', 'anret', 0, 3, 'Følg tegningen. Rør osten i, smag til med [citron@0.25stk:citronsaft], og læg pestoen ud i ét strøg med en palet.', 'Strøget er lysegrønt med en ren kant.', 'Under maden og ikke ovenpå. Så ser man både pestoen og det, den hører til.', 'Løber den ud, så rør 1 spsk ost mere i.']],
   pl: [[['pasta', 98, 98, 0, 1.2, 'Pasta', 'Tang', 'Snoet.'], ['klat', 98, 94, 0, .8, 'Pesto', 'Ske', 'Vendt i.']],
     [['pasta', 98, 98, 0, 1.2, 'Pasta', 'Tang', 'Snoet.'], ['klat', 98, 94, 0, .8, 'Pesto', 'Ske', 'Vendt i.'], ['krummer', 98, 84, 0, .8, 'Pecorino', 'Rivejern', 'Til sidst.']],
-    [['pure', 90, 104, 0, 1.2, 'Lysegrøn pesto', 'Palet', 'Ét strøg.'], ['fisk', 104, 96, 0, .95, 'Bagt fisk', 'Palet', 'På strøget.'], ['krummer', 104, 86, 0, .7, 'Ristede mandler', 'Fingre', 'Til sidst.']]]
+    [['pure', 90, 104, 0, 1.2, 'Lysegrøn pesto', 'Paletkniv', 'Ét strøg.'], ['fisk', 104, 96, 0, .95, 'Bagt fisk', 'Paletkniv', 'På strøget.'], ['krummer', 104, 86, 0, .7, 'Ristede mandler', 'Fingre', 'Til sidst.']]]
 });
 
 loeft('chimichurri', {
@@ -201,7 +201,7 @@ loeft('hvidloegsolie', {
     ['Brug olien som sauce', 'anret', 0, 2, 'Dryp olien over bagt fisk eller pasta, læg et par fed ved, og drys med [flagesalt@0.25tsk]. Resten tilbage på køl med det samme.', 'Olien er gylden med en rød kant.', 'Olien kommer på til sidst og ikke på panden. Varmen fra maden er nok.', 'Er den stivnet på køl, så lun den kort i en skål varmt vand.'],
     ['Pensl med lakken', 'anret', 0, 3, 'Følg tegningen. Pensl et tykt lag på stegt kød eller bagte rødder i de sidste minutter, og drys med [flagesalt@0.25tsk].', 'Overfladen er blank og klistrer let.', 'Pensl til sidst. Honning og hvidløg brænder, hvis de får for lang tid.', 'Bliver den mørk, så tag maden af varmen med det samme.']],
   pl: [[['broed', 98, 100, -8, .95, 'Ristet brød', 'Kniv', 'I midten.'], ['klat', 98, 96, 0, .8, 'Confiteret hvidløg', 'Kniv', 'Mast ud.'], ['olie', 108, 112, 0, .8, 'Hvidløgsolie', 'Teske', 'Dryppet.']],
-    [['fisk', 98, 98, 0, 1.1, 'Bagt fisk', 'Palet', 'I midten.'], ['olie', 98, 122, 0, 1, 'Citronolie', 'Teske', 'Rundt om.'], ['prikker', 116, 88, 0, .6, 'Hvidløgsfed', 'Pincet', 'Hele.']],
+    [['fisk', 98, 98, 0, 1.1, 'Bagt fisk', 'Paletkniv', 'I midten.'], ['olie', 98, 122, 0, 1, 'Citronolie', 'Teske', 'Rundt om.'], ['prikker', 116, 88, 0, .6, 'Hvidløgsfed', 'Pincet', 'Hele.']],
     [['skiver', 92, 96, 0, 1.1, 'Kød med lak', 'Pensel', 'Penslet.'], ['gulerod', 130, 100, 10, .9, 'Bagte rødder', 'Tang', 'Ved siden af.'], ['krummer', 92, 90, 0, .7, 'Flagesalt', 'Fingre', 'Til sidst.']]]
 }); }
 
@@ -227,7 +227,7 @@ loeft('urteolie', {
     ['Sæt grønne dråber', 'anret', 0, 1, 'Dryp olien på suppe, fisk eller en hvid sauce med en teske, lige før du serverer.', 'Små, skarpe dråber, der dufter af løg.', 'Purløg smager af løg uden at være rå. Den er bedst på noget cremet.', 'Flyder den ud, så er den for varm. Brug den kold.'],
     ['Dryp olie i saucen', 'anret', 0, 2, 'Følg tegningen. Hæld en teske olie i en varm, hvid sauce, og rør kun én gang. Drys urtesalt på det, der ligger i midten.', 'Der ligger klare, grønne dråber i saucen.', 'Det hedder en brækket sauce. Den må ikke røres sammen, for det er kontrasten, man vil se.', 'Bliver den ensfarvet, så dryp lidt mere ovenpå.']],
   pl: [[['suppe', 98, 100, 0, .9, 'Suppe', 'Øse', 'I varm skål.'], ['olie', 98, 98, 0, 1.2, 'Urteolie', 'Teske', 'Små dråber.']],
-    [['soe', 98, 106, 0, .9, 'Hvid sauce', 'Ske', 'Nederst.'], ['fisk', 98, 94, 0, 1, 'Bagt fisk', 'Palet', 'I midten.'], ['olie', 98, 132, 0, 1, 'Purløgsolie', 'Teske', 'I saucen.']],
+    [['soe', 98, 106, 0, .9, 'Hvid sauce', 'Ske', 'Nederst.'], ['fisk', 98, 94, 0, 1, 'Bagt fisk', 'Paletkniv', 'I midten.'], ['olie', 98, 132, 0, 1, 'Purløgsolie', 'Teske', 'I saucen.']],
     [['soe', 98, 106, 0, .95, 'Hvid sauce', 'Ske', 'Nederst.'], ['kartofler', 98, 96, 0, .9, 'Nye kartofler', 'Ske', 'I midten.'], ['olie', 98, 134, 0, 1.2, 'Klar urteolie', 'Teske', 'Rørt én gang.'], ['krummer', 98, 90, 0, .6, 'Urtesalt', 'Fingre', 'Til sidst.']]]
 }); }
 
@@ -254,7 +254,7 @@ loeft('chiliolie', {
     ['Dryp olien til sidst', 'anret', 0, 2, 'Følg tegningen. Læg en skefuld med mest knas på toppen af retten og lidt ren olie rundt om. Resten på køl i et rent glas.', 'Mørkerødt knas i midten og røde perler udenom.', 'Knas ovenpå og olie rundt om. Så er det gæsten, der bestemmer, hvor stærkt det bliver.', 'Er den for stærk, så server lidt creme til.']],
   pl: [[['pasta', 98, 98, 0, 1.2, 'Nudler', 'Tang', 'Snoet.'], ['krummer', 98, 92, 0, 1, 'Sprød chiliolie', 'Ske', 'Ovenpå.'], ['prikker', 98, 134, 0, .9, 'Rød olie', 'Teske', 'Rundt om.']],
     [['pasta', 98, 98, 0, 1.2, 'Nudler', 'Tang', 'Snoet.'], ['krummer', 98, 92, 0, 1, 'Chiliolie med sesam', 'Ske', 'Ovenpå.'], ['prikker', 98, 134, 0, .9, 'Rød olie', 'Teske', 'Rundt om.']],
-    [['spejlaeg', 98, 98, 0, 1.3, 'Spejlæg', 'Palet', 'I midten.'], ['krummer', 104, 88, 0, 1.1, 'Knas', 'Ske', 'På hviden.'], ['prikker', 98, 136, 0, 1, 'Rød olie', 'Teske', 'Rundt om.']]]
+    [['spejlaeg', 98, 98, 0, 1.3, 'Spejlæg', 'Paletkniv', 'I midten.'], ['krummer', 104, 88, 0, 1.1, 'Knas', 'Ske', 'På hviden.'], ['prikker', 98, 136, 0, 1, 'Rød olie', 'Teske', 'Rundt om.']]]
 }); }
 
 loeft('brunsmoer', {
@@ -276,9 +276,9 @@ loeft('brunsmoer', {
   an: [['Smag til', 'smag', 0, 1, 'Smag til med [salt@0.13tsk], og hæld det over maden, mens det er varmt.', 'Det er blankt, og kornene ligger på maden.', 'Ryst eller rør, lige før du hælder. Smagen ligger på bunden.', 'Er det stivnet, så lun det ved lav varme.'],
     ['Hæld smørret over fisken', 'anret', 0, 1, 'Hæld smørret over maden, mens det skummer, så alle får kapers.', 'Det syder let, når det rammer tallerkenen.', 'Citron og persille mister friskheden efter fem minutter. Gør det i sidste øjeblik.', 'Er det for syrligt, så rør en klat smør i.'],
     ['Læg skummet på', 'anret', 0, 2, 'Følg tegningen. Hæld lidt sauce i bunden, læg fisken på, og løft skummet på toppen med en ske.', 'Skummet står i et minut og falder så langsomt.', 'Skummet er mest luft, så du kan bruge meget uden at det bliver tungt.', 'Falder det sammen, så blend saucen igen lige før.']],
-  pl: [[['fisk', 98, 96, 0, 1.1, 'Stegt fisk', 'Palet', 'I midten.'], ['soe', 98, 118, 0, .5, 'Brunet smør', 'Ske', 'Over og rundt om.']],
-    [['fisk', 98, 96, 0, 1.1, 'Stegt fisk', 'Palet', 'I midten.'], ['soe', 98, 118, 0, .5, 'Kaperssmør', 'Ske', 'Over og rundt om.'], ['krummer', 98, 92, 0, .8, 'Kapers', 'Ske', 'På fisken.']],
-    [['soe', 98, 104, 0, .95, 'Smørsauce', 'Lille kande', 'Nederst.'], ['fisk', 98, 98, 0, 1, 'Bagt fisk', 'Palet', 'I midten.'], ['klat', 98, 90, 0, .7, 'Skum', 'Ske', 'På toppen.']]]
+  pl: [[['fisk', 98, 96, 0, 1.1, 'Stegt fisk', 'Paletkniv', 'I midten.'], ['soe', 98, 118, 0, .5, 'Brunet smør', 'Ske', 'Over og rundt om.']],
+    [['fisk', 98, 96, 0, 1.1, 'Stegt fisk', 'Paletkniv', 'I midten.'], ['soe', 98, 118, 0, .5, 'Kaperssmør', 'Ske', 'Over og rundt om.'], ['krummer', 98, 92, 0, .8, 'Kapers', 'Ske', 'På fisken.']],
+    [['soe', 98, 104, 0, .95, 'Smørsauce', 'Lille kande', 'Nederst.'], ['fisk', 98, 98, 0, 1, 'Bagt fisk', 'Paletkniv', 'I midten.'], ['klat', 98, 90, 0, .7, 'Skum', 'Ske', 'På toppen.']]]
 });
 
 { const si = (x) => P(['Si, og køl hurtigt', 'si', 0, 37, `Si fonden uden at presse, stil gryden i koldt vand i 30 minutter, og sæt den på køl.${x}`, 'Næste dag er den fast som gelé under et låg af fedt.', 'Presser du, bliver den grumset. Et koldt vandbad køler langt hurtigere end køleskabet, og det er både sikrere og bedre.', 'Bliver den ikke til gelé, så er den stadig god. Kog den lidt ind.']);

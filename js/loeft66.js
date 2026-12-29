@@ -25,9 +25,9 @@ nyret({ id: 'cheesecake', k: 'Amerikansk', c: ['dessert', 'bagværk', 'gæster',
   an: [['Løsn og server', 'anret', 0, 4, 'Løsn kanten med en varm kniv, og tag ringen af. Læg bærkompot på toppen, og skær kagen i 10 stykker.', 'Kanten er glat, og bunden holder sammen.', 'Varm kniven i vand, og tør den. En kold kniv river i cremen.', 'Sidder bunden fast, så server den på bunden af formen.'],
     ['Løsn og server', 'anret', 0, 4, 'Løsn kanten med en varm kniv, og tag ringen af. Læg bærkompot på toppen, og skær kagen i 10 stykker.', 'Snittet er tæt, lyst og cremet.', 'Varm kniven i vand, og tør den. En kold kniv river i cremen.', 'Sidder bunden fast, så server den på bunden af formen.'],
     ['Skær og anret', 'anret', 0, 6, 'Følg tegningen. Skær stykker med en varm, tør kniv. Hæld lidt sauce ved siden af, og riv [citron@0.25stk:citronskal] over.', 'Snittet er helt rent, og saucen rører kun lige kagen.', 'Sauce ved siden af, så den blanke overflade kan ses.', 'Tværer cremen ud, så stil kagen i fryseren i 15 minutter.']],
-  pl: [[['trekant', 98, 96, 0, 1.2, 'Cheesecake', 'Palet', 'I midten.'], ['klat', 98, 108, 0, .8, 'Bærkompot', 'Ske', 'På toppen.']],
-    [['trekant', 98, 96, 0, 1.2, 'Bagt cheesecake', 'Palet', 'I midten.'], ['klat', 98, 108, 0, .8, 'Bærkompot', 'Ske', 'På toppen.']],
-    [['trekant', 90, 92, 0, 1.1, 'Bagt cheesecake', 'Palet', 'Lidt til venstre.'], ['bue', 108, 132, 0, .7, 'Bærsauce', 'Ske', 'Langs kagen.'], ['krummer', 90, 86, 0, .5, 'Citronskal', 'Rivejern', 'Til sidst.']]]
+  pl: [[['trekant', 98, 96, 0, 1.2, 'Cheesecake', 'Paletkniv', 'I midten.'], ['klat', 98, 108, 0, .8, 'Bærkompot', 'Ske', 'På toppen.']],
+    [['trekant', 98, 96, 0, 1.2, 'Bagt cheesecake', 'Paletkniv', 'I midten.'], ['klat', 98, 108, 0, .8, 'Bærkompot', 'Ske', 'På toppen.']],
+    [['trekant', 90, 92, 0, 1.1, 'Bagt cheesecake', 'Paletkniv', 'Lidt til venstre.'], ['bue', 108, 132, 0, .7, 'Bærsauce', 'Ske', 'Langs kagen.'], ['krummer', 90, 86, 0, .5, 'Citronskal', 'Rivejern', 'Til sidst.']]]
 }); }
 
 /* ---------- Citronfromage ---------- */
@@ -86,9 +86,9 @@ nyret({ id: 'citrontaerte', k: 'Fransk', c: ['dessert', 'bagværk', 'gæster'], 
   an: [['Skær og server', 'anret', 0, 3, 'Skær tærten i 8 stykker med en varm, tør kniv, og server flødeskum til.', 'Bunden knækker sprødt, og cremen holder formen.', 'Varm kniven i vand mellem hvert snit. Så bliver kanterne rene.', 'Er bunden hård at skære, så tryk kniven lige ned og ikke frem og tilbage.'],
     ['Skær og server', 'anret', 0, 3, 'Skær tærten i 8 stykker med en varm, tør kniv, og server den syrlige creme til.', 'Bunden knækker sprødt, og cremen holder formen.', 'Varm kniven i vand mellem hvert snit. Så bliver kanterne rene.', 'Er bunden hård at skære, så tryk kniven lige ned og ikke frem og tilbage.'],
     ['Skær og anret', 'anret', 0, 4, 'Følg tegningen. Skær tærten i 8 stykker med en våd, varm kniv, og læg dem med spidsen mod gæsten.', 'Der er tre lag: gyldent, gult og hvidt med mørke spidser.', 'Våd kniv slipper marengsen. Tør kniv trækker den med.', 'Glider marengsen, så lad tærten stå 5 minutter, før du skærer.']],
-  pl: [[['trekant', 94, 98, 0, 1.2, 'Citrontærte', 'Palet', 'I midten.'], ['quenelle', 136, 128, -20, .7, 'Flødeskum', 'Ske', 'Ved siden af.']],
-    [['trekant', 94, 98, 0, 1.2, 'Citrontærte', 'Palet', 'I midten.'], ['quenelle', 136, 128, -20, .7, 'Syrlig creme', 'Ske', 'Ved siden af.']],
-    [['trekant', 98, 98, 0, 1.2, 'Citrontærte', 'Palet', 'I midten.'], ['klat', 98, 112, 0, .9, 'Gylden marengs', 'Ske', 'På toppen.']]]
+  pl: [[['trekant', 94, 98, 0, 1.2, 'Citrontærte', 'Paletkniv', 'I midten.'], ['quenelle', 136, 128, -20, .7, 'Flødeskum', 'Ske', 'Ved siden af.']],
+    [['trekant', 94, 98, 0, 1.2, 'Citrontærte', 'Paletkniv', 'I midten.'], ['quenelle', 136, 128, -20, .7, 'Syrlig creme', 'Ske', 'Ved siden af.']],
+    [['trekant', 98, 98, 0, 1.2, 'Citrontærte', 'Paletkniv', 'I midten.'], ['klat', 98, 112, 0, .9, 'Gylden marengs', 'Ske', 'På toppen.']]]
 }); }
 
 /* ---------- Burgerboller ---------- */

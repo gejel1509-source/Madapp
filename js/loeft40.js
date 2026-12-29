@@ -31,7 +31,7 @@ loeft('ovnkartofler', {
     ['Stil stykkerne med lagene opad', 'anret', 0, 3, 'Følg tegningen. Stil stykkerne på højkant, så man ser lagene, og sæt en lille klat creme ved siden af.', 'Lagene er synlige, og kanten er blank.', 'Lagene er det, du brugte tid på. På højkant kan alle se dem.', 'Vælter de, så skær bunden lige.']],
   pl: [[['kartofler', 98, 100, 0, 1.1, 'Ovnkartofler', 'Ske', 'I en løs bunke.'], ['kvist', 112, 88, 0, .7, 'Sprødt hvidløg og rosmarin', 'Fingre', 'Til sidst.']],
     [['kartofler', 90, 98, 0, 1.1, 'Ovnkartofler', 'Ske', 'I en løs bunke.'], ['dyppe', 142, 114, 0, .8, 'Hvidløgscreme', 'Ske', 'Ved siden af.'], ['krummer', 90, 92, 0, .7, 'Citronsalt', 'Fingre', 'Til sidst.']],
-    [['firkant', 80, 100, 0, .7, 'Kartofler i lag', 'Palet', 'På højkant.'], ['firkant', 112, 96, 0, .7, 'Kartofler i lag', 'Palet', 'På højkant.'], ['klat', 134, 128, 0, .7, 'Kold creme', 'Teske', 'Ved siden af.'], ['krummer', 98, 88, 0, .6, 'Citronsalt', 'Fingre', 'Til sidst.']]]
+    [['firkant', 80, 100, 0, .7, 'Kartofler i lag', 'Paletkniv', 'På højkant.'], ['firkant', 112, 96, 0, .7, 'Kartofler i lag', 'Paletkniv', 'På højkant.'], ['klat', 134, 128, 0, .7, 'Kold creme', 'Teske', 'Ved siden af.'], ['krummer', 98, 88, 0, .6, 'Citronsalt', 'Fingre', 'Til sidst.']]]
 });
 
 /* ---------- Kartoffelmos ---------- */
@@ -109,7 +109,7 @@ loeft('blomkaal', {
     ['Sauce nederst', 'anret', 0, 2, 'Smør saucen ud, læg skiverne på, hæld mandler og olie over, og læg den anden halve citron ved siden af.', 'Skorpen vender opad og er tør.', 'Med saucen nederst bliver skorpen ved med at være sprød.', 'Er saucen blevet tyk, så rør 1 spsk vand i.'],
     ['Skær blomkålen ved bordet', 'anret', 0, 4, 'Følg tegningen. Læg creme i bunden, stil hovedet på, og hæld resten af lakken over. Skær det i både ved bordet, og læg de rå flager på.', 'Den er mørk udenpå og hvid indeni.', 'Et helt hoved på bordet gør mere indtryk end buketter i et fad.', 'Vælter det, så skær bunden lige.']],
   pl: [[['buketter', 98, 100, 0, 1.3, 'Ristet blomkål', 'Tang', 'I en bunke.'], ['sauce', 98, 112, 0, .8, 'Tahinsauce', 'Ske', 'Over halvdelen.'], ['krummer', 98, 92, 0, 1, 'Granatæble og persille', 'Fingre', 'Til sidst.']],
-    [['pure', 96, 102, 0, 1.4, 'Tahin med brændt citron', 'Bagsiden af en ske', 'Nederst.'], ['boef', 98, 98, 0, 1.1, 'Blomkål i skive', 'Palet', 'På saucen.'], ['krummer', 98, 92, 0, 1, 'Mandler og persille', 'Ske', 'Over.']],
+    [['pure', 96, 102, 0, 1.4, 'Tahin med brændt citron', 'Bagsiden af en ske', 'Nederst.'], ['boef', 98, 98, 0, 1.1, 'Blomkål i skive', 'Paletkniv', 'På saucen.'], ['krummer', 98, 92, 0, 1, 'Mandler og persille', 'Ske', 'Over.']],
     [['soe', 98, 104, 0, .7, 'Blomkålscreme', 'Ske', 'Nederst.'], ['buketter', 98, 98, 0, 1.2, 'Helt, lakeret hoved', 'To paletter', 'I midten.'], ['flager', 112, 82, 0, .8, 'Rå blomkål', 'Fingre', 'Til sidst.']]]
 });
 

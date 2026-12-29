@@ -88,9 +88,9 @@ nyret({ id: 'gulerodskage', k: 'Bagning', c: ['bagværk', 'dessert', 'gæster', 
   an: [['Smør cremen på', 'anret', 0, 4, 'Smør cremen på den helt kolde kage med bagsiden af en ske, og skær den i 12 stykker.', 'Cremen ligger i bløde bølger.', 'På en lun kage smelter cremen. Mærk på bunden af formen først.', 'Glider cremen, så stil kagen på køl i 20 minutter.'],
     ['Smør cremen på', 'anret', 0, 4, 'Smør cremen på den helt kolde kage med bagsiden af en ske. Drys med valnødder, og skær den i 12 stykker.', 'Cremen ligger i bløde bølger med nødder i.', 'På en lun kage smelter cremen. Mærk på bunden af formen først.', 'Glider cremen, så stil kagen på køl i 20 minutter.'],
     ['Skær og anret', 'anret', 0, 7, 'Følg tegningen. Skær kanterne af den kolde kage, og del den i aflange stykker. Læg creme på med en våd ske, og slut med karamelliserede nødder og [citron@0.25stk:revet citronskal].', 'Siderne er skarpe, og cremen ligger som en blød sky.', 'Cremen kommer på hvert stykke for sig. Så bliver snittet rent.', 'Smuldrer kagen, så skær den med en varm, tør kniv.']],
-  pl: [[['firkant', 98, 102, -5, 1.1, 'Gulerodskage', 'Palet', 'I midten.'], ['klat', 98, 94, 0, 1, 'Flødeostcreme', 'Ske', 'På toppen.']],
-    [['firkant', 98, 102, -5, 1.1, 'Gulerodskage', 'Palet', 'I midten.'], ['klat', 98, 94, 0, 1, 'Flødeostcreme', 'Ske', 'På toppen.'], ['krummer', 98, 92, 0, .7, 'Valnødder', 'Fingre', 'Til sidst.']],
-    [['firkant', 94, 102, -20, .9, 'Gulerodskage', 'Palet', 'Lidt på skrå.'], ['quenelle', 94, 94, -20, .9, 'Citroncreme', 'Våd ske', 'På toppen.'], ['krummer', 120, 122, 0, .7, 'Karamelliserede nødder', 'Fingre', 'Ved siden af.']]]
+  pl: [[['firkant', 98, 102, -5, 1.1, 'Gulerodskage', 'Paletkniv', 'I midten.'], ['klat', 98, 94, 0, 1, 'Flødeostcreme', 'Ske', 'På toppen.']],
+    [['firkant', 98, 102, -5, 1.1, 'Gulerodskage', 'Paletkniv', 'I midten.'], ['klat', 98, 94, 0, 1, 'Flødeostcreme', 'Ske', 'På toppen.'], ['krummer', 98, 92, 0, .7, 'Valnødder', 'Fingre', 'Til sidst.']],
+    [['firkant', 94, 102, -20, .9, 'Gulerodskage', 'Paletkniv', 'Lidt på skrå.'], ['quenelle', 94, 94, -20, .9, 'Citroncreme', 'Våd ske', 'På toppen.'], ['krummer', 120, 122, 0, .7, 'Karamelliserede nødder', 'Fingre', 'Ved siden af.']]]
 }); }
 
 /* ---------- Lavakage ---------- */
@@ -119,8 +119,8 @@ nyret({ id: 'lavakage', k: 'Dessert', c: ['dessert', 'gæster', 'bagværk'], l: 
   an: [['Vend ud og server', 'anret', 0, 3, 'Vent 1 minut. Løsn kanten med en kniv, læg en tallerken over, og vend formen. Server med flødeskum med det samme.', 'Kagen slipper let og står selv.', 'Et minut får kanten til at slippe. Venter du længere, bager midten videre.', 'Vil den ikke slippe, så spis den af formen. Det smager lige så godt.'],
     ['Vend ud og server', 'anret', 0, 3, 'Vent 1 minut. Løsn kanten med en kniv, læg en tallerken over, og vend formen. Læg bær og flødeskum ved, og server med det samme.', 'Kagen slipper let og står selv.', 'Et minut får kanten til at slippe. Venter du længere, bager midten videre.', 'Vil den ikke slippe, så spis den af formen. Det smager lige så godt.'],
     ['Vend ud og anret', 'anret', 0, 4, 'Vent 1 minut. Følg tegningen. Vend kagerne ud på tallerkener, læg knas ved siden af og en skefuld creme på knaset, så den ikke glider.', 'Kagen er hel, og karamellen er stadig skjult.', 'Skær den først op ved bordet. Det er dér, det sker.', 'Vil den ikke slippe, så server den i formen med creme på toppen.']],
-  pl: [[['pandekager', 90, 100, 0, .75, 'Lavakage', 'Palet', 'I midten.'], ['quenelle', 136, 120, -20, .8, 'Flødeskum', 'Ske', 'Ved siden af.']],
-    [['pandekager', 90, 100, 0, .75, 'Lavakage', 'Palet', 'I midten.'], ['quenelle', 136, 92, 20, .7, 'Flødeskum', 'Ske', 'Ved siden af.'], ['prikker', 116, 134, 0, .9, 'Varme bær', 'Ske', 'Foran.']],
-    [['pandekager', 86, 98, 0, .75, 'Lavakage', 'Palet', 'Lidt til venstre.'], ['krummer', 136, 122, 0, .9, 'Kakaoknas', 'Teske', 'Ved siden af.'], ['quenelle', 136, 118, -20, .7, 'Syrlig creme', 'Ske', 'På knaset.']]]
+  pl: [[['pandekager', 90, 100, 0, .75, 'Lavakage', 'Paletkniv', 'I midten.'], ['quenelle', 136, 120, -20, .8, 'Flødeskum', 'Ske', 'Ved siden af.']],
+    [['pandekager', 90, 100, 0, .75, 'Lavakage', 'Paletkniv', 'I midten.'], ['quenelle', 136, 92, 20, .7, 'Flødeskum', 'Ske', 'Ved siden af.'], ['prikker', 116, 134, 0, .9, 'Varme bær', 'Ske', 'Foran.']],
+    [['pandekager', 86, 98, 0, .75, 'Lavakage', 'Paletkniv', 'Lidt til venstre.'], ['krummer', 136, 122, 0, .9, 'Kakaoknas', 'Teske', 'Ved siden af.'], ['quenelle', 136, 118, -20, .7, 'Syrlig creme', 'Ske', 'På knaset.']]]
 }); }
 })();

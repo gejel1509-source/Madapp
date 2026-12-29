@@ -29,7 +29,7 @@ loeft('graeskkylling', {
     ['Anret', 'anret', 0, 3, 'Følg tegningen. Træk fetacremen ud med en ske, og stil tre fondanter i en bue.|Skær låret i tykke skiver, og læg det på cremen med skindet opad. Hæld glasuren fra panden omkring, og drys med [oregano@0.25tsk] og revet skal af [citron@0.25stk].', 'Snittene er rene, og skindet er tørt.', 'Glasuren fra kartoflerne er rettens sauce. Der skal ikke mere til.', 'Er glasuren stivnet, så varm den med 1 spsk vand.']],
   pl: [[['kartofler', 72, 104, 0, 1, 'Citronkartofler', 'Ske', 'Til venstre.'], ['laar', 124, 98, 0, 1, 'Kyllingelår', 'Tang', 'Op ad kartoflerne.'], ['krummer', 76, 90, 0, 1, 'Feta', 'Fingre', 'Over det hele.'], ['blade', 100, 126, 0, .9, 'Persille', 'Fingre', 'Til sidst.']],
     [['baade', 74, 108, 0, 1.2, 'Citronkartofler', 'Ske', 'I en høj bunke.'], ['laar', 124, 94, 0, 1.05, 'Kyllingelår', 'Tang', 'Skindet opad.'], ['tern', 88, 78, 0, .7, 'Feta', 'Fingre', 'Imellem.'], ['blade', 104, 134, 0, .9, 'Persille', 'Fingre', 'Til sidst.']],
-    [['pure', 74, 96, 0, .9, 'Fetacreme', 'Ske', 'Et strøg til venstre.'], ['cylindre', 124, 122, 0, .75, 'Kartoffelfondant', 'Tang', 'I en bue.'], ['skiver', 106, 86, -8, 1, 'Presset lår', 'Palet', 'Skindet opad.'], ['prikker', 96, 146, 0, .9, 'Citronglasur', 'Ske', 'Foran.'], ['blade', 142, 82, 0, .7, 'Oregano', 'Pincet', 'Til sidst.']]]
+    [['pure', 74, 96, 0, .9, 'Fetacreme', 'Ske', 'Et strøg til venstre.'], ['cylindre', 124, 122, 0, .75, 'Kartoffelfondant', 'Tang', 'I en bue.'], ['skiver', 106, 86, -8, 1, 'Presset lår', 'Paletkniv', 'Skindet opad.'], ['prikker', 96, 146, 0, .9, 'Citronglasur', 'Ske', 'Foran.'], ['blade', 142, 82, 0, .7, 'Oregano', 'Pincet', 'Til sidst.']]]
 });
 
 /* ---------- Moussaka ---------- */

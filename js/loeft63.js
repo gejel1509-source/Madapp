@@ -26,9 +26,9 @@ nyret({ id: 'droemmekage', k: 'Bagning', c: ['bagværk', 'dessert', 'klassiker',
   an: [P(['Køl og skær', 'anret', 0, 32, 'Lad kagen køle i formen i 30 minutter. Skær den i 16 firkanter med en takket kniv.', 'Toppen er fast, og snittet er rent.', 'Varm karamel løber og klistrer. Lunken er den sej og kan skæres.', 'Smuldrer toppen, så dyp kniven i varmt vand.']),
     P(['Køl og skær', 'anret', 0, 32, 'Lad kagen køle i formen i 30 minutter. Skær den i 16 firkanter med en takket kniv.', 'Saltet ligger stadig som små flager på toppen.', 'Varm karamel løber og klistrer. Lunken er den sej og kan skæres.', 'Smuldrer toppen, så dyp kniven i varmt vand.']),
     P(['Skær og anret', 'anret', 0, 35, 'Lad kagen køle i formen i 30 minutter. Følg tegningen. Skær kanterne af, og del kagen i aflange stykker. Læg dem på tallerkener med en skefuld creme ved.|Slut med [flagesalt@0.25tsk].', 'Siderne er helt lige, og du kan se de to lag.', 'Kanterne er kokkens. Resten bliver skarpt og pænt.', 'Falder toppen af, så skær med den nedad.'])],
-  pl: [[['firkant', 98, 102, -5, 1, 'Drømmekage', 'Palet', 'I midten.'], ['krummer', 98, 100, -5, .9, 'Kokostop', 'Palet', 'Følger med.']],
-    [['firkant', 98, 102, -5, 1, 'Drømmekage', 'Palet', 'I midten.'], ['krummer', 98, 100, -5, .9, 'Kokostop', 'Palet', 'Følger med.'], ['olie', 98, 100, 0, .6, 'Flagesalt', 'Fingre', 'Til sidst.']],
-    [['firkant', 88, 98, -20, .8, 'Drømmekage', 'Palet', 'Lidt på skrå.'], ['krummer', 88, 96, -20, .8, 'Kokostop', 'Palet', 'Følger med.'], ['quenelle', 130, 124, -20, .7, 'Syrlig creme', 'Ske', 'Ved siden af.']]]
+  pl: [[['firkant', 98, 102, -5, 1, 'Drømmekage', 'Paletkniv', 'I midten.'], ['krummer', 98, 100, -5, .9, 'Kokostop', 'Paletkniv', 'Følger med.']],
+    [['firkant', 98, 102, -5, 1, 'Drømmekage', 'Paletkniv', 'I midten.'], ['krummer', 98, 100, -5, .9, 'Kokostop', 'Paletkniv', 'Følger med.'], ['olie', 98, 100, 0, .6, 'Flagesalt', 'Fingre', 'Til sidst.']],
+    [['firkant', 88, 98, -20, .8, 'Drømmekage', 'Paletkniv', 'Lidt på skrå.'], ['krummer', 88, 96, -20, .8, 'Kokostop', 'Paletkniv', 'Følger med.'], ['quenelle', 130, 124, -20, .7, 'Syrlig creme', 'Ske', 'Ved siden af.']]]
 }); }
 
 /* ---------- Brunsviger ---------- */
@@ -55,9 +55,9 @@ nyret({ id: 'brunsviger', k: 'Bagning', c: ['bagværk', 'klassiker', 'weekend', 
   an: [P(['Lad brunsvigeren hvile', 'anret', 0, 17, 'Lad kagen stå i 15 minutter, og skær den i 12 stykker. Spis den lun.', 'Fyldet er sejt og løber ikke længere.', 'Lige fra ovnen er karamellen brandvarm. Vent, selv om det er svært.', 'Er den blevet kold, så lun den 3 minutter i ovnen.']),
     P(['Lad brunsvigeren hvile', 'anret', 0, 17, 'Lad kagen stå i 15 minutter, og skær den i 12 stykker. Spis den lun.', 'Fyldet er sejt, og køkkenet dufter af kardemomme.', 'Lige fra ovnen er karamellen brandvarm. Vent, selv om det er svært.', 'Er den blevet kold, så lun den 3 minutter i ovnen.']),
     P(['Skær og anret', 'anret', 0, 19, 'Lad den stå i 15 minutter. Følg tegningen. Skær kanterne af, del den i pæne firkanter, og drys med [flagesalt@0.25tsk].|Server den lun med [cremefraiche@120g] ved.', 'Karamellen skinner, og krummen er lys og luftig.', 'Cremefraiche er ikke fynsk, men syren gør, at man kan spise et stykke til.', 'Er den blevet kold, så lun den 3 minutter i ovnen.'])],
-  pl: [[['firkant', 98, 102, -5, 1.1, 'Brunsviger', 'Palet', 'I midten.'], ['olie', 98, 100, 0, 1, 'Karamel', 'Ske', 'I hullerne.']],
-    [['firkant', 98, 102, -5, 1.1, 'Brunsviger', 'Palet', 'I midten.'], ['olie', 98, 100, 0, 1, 'Karamel med kardemomme', 'Ske', 'I hullerne.']],
-    [['firkant', 92, 98, -15, 1, 'Brunsviger', 'Palet', 'Lidt på skrå.'], ['olie', 92, 96, 0, .9, 'Saltkaramel', 'Ske', 'I hullerne.'], ['quenelle', 132, 128, -20, .6, 'Cremefraiche', 'Ske', 'Ved siden af.']]]
+  pl: [[['firkant', 98, 102, -5, 1.1, 'Brunsviger', 'Paletkniv', 'I midten.'], ['olie', 98, 100, 0, 1, 'Karamel', 'Ske', 'I hullerne.']],
+    [['firkant', 98, 102, -5, 1.1, 'Brunsviger', 'Paletkniv', 'I midten.'], ['olie', 98, 100, 0, 1, 'Karamel med kardemomme', 'Ske', 'I hullerne.']],
+    [['firkant', 92, 98, -15, 1, 'Brunsviger', 'Paletkniv', 'Lidt på skrå.'], ['olie', 92, 96, 0, .9, 'Saltkaramel', 'Ske', 'I hullerne.'], ['quenelle', 132, 128, -20, .6, 'Cremefraiche', 'Ske', 'Ved siden af.']]]
 }); }
 
 /* ---------- Scones ---------- */

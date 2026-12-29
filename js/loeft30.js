@@ -141,9 +141,9 @@ loeft('pandekager', {
   an: [['Server', 'anret', 0, 1, 'Stabl pandekagerne, og fordel [bær@120g:friske bær] over. Hæld [ahornsirup@3spsk] på, og slut med et drys salt.', 'Siruppen løber ned ad siden.', 'Et nip salt på sirup er en billig luksus. Prøv én gang.', 'Er de kølnet, så giv dem 3 minutter i ovnen ved 120 °C.'],
     ['Server', 'anret', 0, 1, 'Stabl pandekagerne, hæld kompotten over, og læg [græsk yoghurt@60g] øverst med [ahornsirup@2spsk].', 'Varm rød sauce løber over hvid yoghurt.', 'Yoghurten er der for syren. Flødeskum ville bare gøre det sødere.', 'Er de kølnet, så giv dem 3 minutter i ovnen ved 120 °C.'],
     ['Anret', 'anret', 0, 2, 'Følg tegningen. Læg to pandekager let forskudt på en varm tallerken, og læg en stor klat ahornsmør på toppen.|Hæld bærrene ved siden af, og sigt [flormelis@1tsk] over. Server straks.', 'De ryster, når du sætter tallerkenen ned.', 'De falder på fem minutter. Folk skal sidde ned, før du tager låget af.', 'Er de faldet, så server dem alligevel. Smagen er den samme.']],
-  pl: [[['pandekager', 98, 102, 0, .95, 'Pandekager', 'Palet', 'I en stak.'], ['aerter', 100, 92, 0, .9, 'Bær', 'Ske', 'På toppen.'], ['prikker', 100, 146, 0, .7, 'Ahornsirup', 'Lille kande', 'Løber ned.']],
-    [['pandekager', 98, 102, 0, .95, 'Pandekager', 'Palet', 'I en stak.'], ['soe', 100, 96, 0, .4, 'Varm bærkompot', 'Ske', 'Over kanten.'], ['klat', 98, 88, 0, .7, 'Yoghurt', 'Ske', 'Øverst.']],
-    [['kugle', 82, 100, 0, 1.35, 'Soufflépandekage', 'Palet', 'Forskudt.'], ['kugle', 114, 94, 0, 1.35, 'Soufflépandekage', 'Palet', 'Op ad den første.'], ['klat', 100, 80, 0, .7, 'Ahornsmør', 'Ske', 'På toppen.'], ['aerter', 104, 138, 0, .8, 'Syltede bær', 'Ske', 'Foran.']]]
+  pl: [[['pandekager', 98, 102, 0, .95, 'Pandekager', 'Paletkniv', 'I en stak.'], ['aerter', 100, 92, 0, .9, 'Bær', 'Ske', 'På toppen.'], ['prikker', 100, 146, 0, .7, 'Ahornsirup', 'Lille kande', 'Løber ned.']],
+    [['pandekager', 98, 102, 0, .95, 'Pandekager', 'Paletkniv', 'I en stak.'], ['soe', 100, 96, 0, .4, 'Varm bærkompot', 'Ske', 'Over kanten.'], ['klat', 98, 88, 0, .7, 'Yoghurt', 'Ske', 'Øverst.']],
+    [['kugle', 82, 100, 0, 1.35, 'Soufflépandekage', 'Paletkniv', 'Forskudt.'], ['kugle', 114, 94, 0, 1.35, 'Soufflépandekage', 'Paletkniv', 'Op ad den første.'], ['klat', 100, 80, 0, .7, 'Ahornsmør', 'Ske', 'På toppen.'], ['aerter', 104, 138, 0, .8, 'Syltede bær', 'Ske', 'Foran.']]]
 }); }
 
 /* ---------- Çılbır ---------- */

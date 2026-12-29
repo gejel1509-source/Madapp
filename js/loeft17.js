@@ -30,7 +30,7 @@ loeft('tomkha', {
     ['Anret', 'anret', 0, 3, 'Følg tegningen. Læg kylling, tomat, majs og [bønnespirer@50g] i midten af en varm, dyb tallerken.|Hæld suppen rundt om, dryp med grøn og rød olie, og slut med [koriander@4g]. Server ris og [lime@0.5stk] for sig.', 'Skummet når op til kødet uden at dække det.', 'Suppen hældes på ved bordet. Duften af citrongræs er det første, gæsten møder.', 'Er skummet væk, så blend resten i gryden, og hæld lidt over.']],
   pl: [[['soe', 100, 100, 0, 1.15, 'Kokossuppe', 'Øse', 'I en varm skål.'], ['stykker', 96, 100, 60, .75, 'Kylling', 'Øse', 'Følger med.'], ['baade', 122, 114, 0, .75, 'Tomat', 'Øse', 'Følger med.'], ['blade', 100, 80, 0, 1, 'Koriander', 'Fingre', 'Til sidst.']],
     [['soe', 100, 100, 0, 1.15, 'Kokossuppe', 'Øse', 'I en varm skål.'], ['stykker', 94, 98, 60, .75, 'Kylling', 'Tang', 'I midten.'], ['aerter', 122, 108, 0, .7, 'Ristet majs', 'Ske', 'Ved siden af.'], ['olie', 90, 130, 0, 1, 'Chiliolie', 'Teske', 'Spredt ud.'], ['blade', 106, 78, 0, 1, 'Koriander', 'Fingre', 'Til sidst.']],
-    [['soe', 100, 102, 0, 1.15, 'Skummet suppe', 'Kande', 'Hældes på ved bordet.'], ['skiver', 98, 98, -8, .75, 'Pocheret kylling', 'Palet', 'I en vifte.'], ['aerter', 126, 88, 0, .6, 'Ristet majs', 'Ske', 'Op ad kødet.'], ['kugle', 78, 74, 0, .6, 'Brændt tomat', 'Pincet', 'Bagved.'], ['olie', 100, 138, 0, 1.1, 'Grøn og rød olie', 'Teske', 'Som dråber.'], ['blade', 112, 72, 0, .7, 'Koriander', 'Pincet', 'Til sidst.']]],
+    [['soe', 100, 102, 0, 1.15, 'Skummet suppe', 'Kande', 'Hældes på ved bordet.'], ['skiver', 98, 98, -8, .75, 'Pocheret kylling', 'Paletkniv', 'I en vifte.'], ['aerter', 126, 88, 0, .6, 'Ristet majs', 'Ske', 'Op ad kødet.'], ['kugle', 78, 74, 0, .6, 'Brændt tomat', 'Pincet', 'Bagved.'], ['olie', 100, 138, 0, 1.1, 'Grøn og rød olie', 'Teske', 'Som dråber.'], ['blade', 112, 72, 0, .7, 'Koriander', 'Pincet', 'Til sidst.']]],
   skaal: true
 });
 
@@ -133,8 +133,8 @@ loeft('friedchicken', {
   an: [['Anret', 'anret', 0, 2, 'Smør sauce på begge bollehalvdele. Læg kål i bunden, kyllingen på den og låget ovenpå.', 'Kyllingen stikker ud over kanten.', 'Kålen nederst holder på saucen, så skorpen er sprød til sidste bid.', 'Er den for høj, så tryk let, til bollen giver sig.'],
     ['Anret', 'anret', 0, 2, 'Smør chilimayo på begge bollehalvdele. Læg kyllingen i bunden, den syltede kål på toppen og låget på.|Sæt et spyd igennem.', 'Skorpen er tør, og kålen er dryppet af.', 'Klem kålen, før den kommer på. Vand er det sprødes fjende.', 'Er den for høj, så tryk let, til bollen giver sig.'],
     ['Anret', 'anret', 0, 2, 'Følg tegningen. Smør mayo på begge halvdele, læg kyllingen med lakken opad og en høj tot rødkål på.|Læg låget skråt, så farverne ses.', 'Man kan se bolle, lak og lilla kål på én gang.', 'Tre farver og tre teksturer: blødt, sprødt og knasende.', 'Glider den, så er der for meget sauce i bunden.']],
-  pl: [[['burger', 100, 100, 0, 1.15, 'Kyllingesandwich', 'Palet', 'I midten.'], ['tot', 140, 126, 0, .55, 'Spidskål', 'Fingre', 'Resten ved siden af.']],
-    [['burger', 98, 98, 0, 1.15, 'Kyllingesandwich', 'Palet', 'I midten.'], ['tot', 142, 122, 0, .6, 'Syltet kål', 'Tang', 'Resten ved siden af.'], ['klat', 62, 134, 0, .8, 'Chilimayo', 'Ske', 'Til at dyppe i.']],
-    [['burger', 100, 98, 0, 1.2, 'Sandwich i kartoffelbolle', 'Palet', 'I midten, låget skråt.'], ['tot', 144, 124, 0, .6, 'Syltet rødkål', 'Pincet', 'Til højre.'], ['klat', 60, 134, 0, .8, 'Mayo med brunet smør', 'Ske', 'Til venstre.']]]
+  pl: [[['burger', 100, 100, 0, 1.15, 'Kyllingesandwich', 'Paletkniv', 'I midten.'], ['tot', 140, 126, 0, .55, 'Spidskål', 'Fingre', 'Resten ved siden af.']],
+    [['burger', 98, 98, 0, 1.15, 'Kyllingesandwich', 'Paletkniv', 'I midten.'], ['tot', 142, 122, 0, .6, 'Syltet kål', 'Tang', 'Resten ved siden af.'], ['klat', 62, 134, 0, .8, 'Chilimayo', 'Ske', 'Til at dyppe i.']],
+    [['burger', 100, 98, 0, 1.2, 'Sandwich i kartoffelbolle', 'Paletkniv', 'I midten, låget skråt.'], ['tot', 144, 124, 0, .6, 'Syltet rødkål', 'Pincet', 'Til højre.'], ['klat', 60, 134, 0, .8, 'Mayo med brunet smør', 'Ske', 'Til venstre.']]]
 }); }
 })();

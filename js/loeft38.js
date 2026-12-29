@@ -27,8 +27,8 @@ loeft('aebleflaesk', {
     ['Læg brødet op i lag', 'anret', 0, 3, 'Læg kompot på brødet, så de stegte både og til sidst flæsket. Kværn [peber@0.25tsk] over.', 'Man kan se alle tre lag fra siden.', 'Blødt nederst, fast i midten og sprødt øverst. Så får hver bid det hele.', 'Er brødet for højt, så server flæsket ved siden af.'],
     ['Anret som en forret', 'anret', 0, 4, 'Følg tegningen. Smør puréen ud, sæt flæsket på, læg de syltede tern på toppen, og stik rugchips ned i siden.', 'Fedtsiden vender opad og er tør.', 'Hver tallerken har noget blødt, noget sprødt, noget salt og noget surt. Det er hele retten.', 'Løber puréen, så lad den køle et par minutter først.']],
   pl: [[['skiver', 92, 104, 0, 1, 'Løg og æble', 'Ske', 'Nederst.'], ['krummer', 98, 90, 0, 1.2, 'Sprødt flæsk', 'Hulske', 'Øverst.'], ['broed', 140, 116, 10, .5, 'Rugbrød', 'Hånd', 'Ved siden af.']],
-    [['broed', 98, 104, -6, .95, 'Ristet rugbrød', 'Palet', 'Nederst.'], ['skiver', 98, 98, 0, .8, 'Stegte æblebåde', 'Tang', 'På kompotten.'], ['strimler', 98, 86, 0, .9, 'Sprødt flæsk', 'Tang', 'Øverst.']],
-    [['pure', 96, 102, 0, 1.2, 'Æblepuré', 'Bagsiden af en ske', 'I en bue.'], ['firkant', 94, 98, 0, 1, 'Langtidsbagt flæsk', 'Palet', 'På puréen.'], ['krummer', 94, 88, 0, .7, 'Syltet æble', 'Teske', 'På toppen.'], ['trekant', 132, 86, 12, .7, 'Rugchips', 'Fingre', 'Stukket ned i siden.']]]
+    [['broed', 98, 104, -6, .95, 'Ristet rugbrød', 'Paletkniv', 'Nederst.'], ['skiver', 98, 98, 0, .8, 'Stegte æblebåde', 'Tang', 'På kompotten.'], ['strimler', 98, 86, 0, .9, 'Sprødt flæsk', 'Tang', 'Øverst.']],
+    [['pure', 96, 102, 0, 1.2, 'Æblepuré', 'Bagsiden af en ske', 'I en bue.'], ['firkant', 94, 98, 0, 1, 'Langtidsbagt flæsk', 'Paletkniv', 'På puréen.'], ['krummer', 94, 88, 0, .7, 'Syltet æble', 'Teske', 'På toppen.'], ['trekant', 132, 86, 12, .7, 'Rugchips', 'Fingre', 'Stukket ned i siden.']]]
 });
 
 /* ---------- Koldskål ---------- */
@@ -89,9 +89,9 @@ loeft('croque', {
   an: [['Skær brødet over', 'anret', 0, 2, 'Skær hver croque på skrå, og læg den ved siden af salaten.', 'Osten trækker lange tråde.', 'Lad den stå et minut, før du skærer. Så løber saucen ikke ud.', 'Er bunden blød, så giv den et minut på panden.'],
     ['Læg ægget på', 'anret', 0, 2, 'Læg en croque på hver tallerken med ægget på toppen og salaten ved siden af. Kværn [peber@0.13tsk] over.', 'Blommen er hel, når den kommer på bordet.', 'Når gaffelen rammer blommen, løber den ned over osten. Det er hele idéen.', 'Går blommen i stykker, så server den hurtigt.'],
     ['Stil stykkerne på række', 'anret', 0, 3, 'Følg tegningen. Læg stykkerne ved siden af hinanden, og læg en lille ske salat på hver.', 'Siderne er skarpe, og toppen er blank.', 'Små stykker bliver kolde hurtigt. Brug varme tallerkener.', 'Er de kølnet, så giv dem et minut i ovnen.']],
-  pl: [[['trekant', 88, 98, -10, 1.1, 'Croque', 'Palet', 'Skåret på skrå.'], ['salatblad', 136, 112, 0, .7, 'Grøn salat', 'Tang', 'Ved siden af.']],
-    [['firkant', 90, 100, -6, 1.2, 'Croque', 'Palet', 'I midten.'], ['spejlaeg', 90, 96, 0, .8, 'Spejlæg', 'Palet', 'Øverst.'], ['salatblad', 142, 114, 0, .6, 'Grøn salat', 'Tang', 'Ved siden af.']],
-    [['firkant', 74, 100, 0, .6, 'Croque', 'Palet', 'På række.'], ['firkant', 100, 100, 0, .6, 'Croque', 'Palet', 'På række.'], ['firkant', 126, 100, 0, .6, 'Croque', 'Palet', 'På række.'], ['krummer', 100, 92, 0, 1.1, 'Æble og cornichoner', 'Teske', 'På toppen.']]]
+  pl: [[['trekant', 88, 98, -10, 1.1, 'Croque', 'Paletkniv', 'Skåret på skrå.'], ['salatblad', 136, 112, 0, .7, 'Grøn salat', 'Tang', 'Ved siden af.']],
+    [['firkant', 90, 100, -6, 1.2, 'Croque', 'Paletkniv', 'I midten.'], ['spejlaeg', 90, 96, 0, .8, 'Spejlæg', 'Paletkniv', 'Øverst.'], ['salatblad', 142, 114, 0, .6, 'Grøn salat', 'Tang', 'Ved siden af.']],
+    [['firkant', 74, 100, 0, .6, 'Croque', 'Paletkniv', 'På række.'], ['firkant', 100, 100, 0, .6, 'Croque', 'Paletkniv', 'På række.'], ['firkant', 126, 100, 0, .6, 'Croque', 'Paletkniv', 'På række.'], ['krummer', 100, 92, 0, 1.1, 'Æble og cornichoner', 'Teske', 'På toppen.']]]
 });
 
 /* ---------- Müslibarer ---------- */
@@ -118,6 +118,6 @@ loeft('mueslibar', {
     TAG('plade chok', ['Overtræk, og drys med salt', 'anret', 0, 12, 'Følg tegningen. Skær pladen i 12 lange barer, stil dem på en rist, og hæld chokoladen over. Bank risten let i bordet, og drys med [flagesalt@0.5tsk+sesamfrø@1tsk].', 'Overfladen er spejlblank og knækker, når du bider.', 'Når du banker risten, løber overskuddet af, og laget bliver tyndt.', 'Er laget for tykt, så er chokoladen for kold. Varm den få grader.'])],
   pl: [[['firkant', 86, 98, 0, .8, 'Müslibar', 'Hånd', 'Ved siden af hinanden.'], ['firkant', 116, 102, 0, .8, 'Müslibar', 'Hånd', 'Ved siden af hinanden.'], ['prikker', 100, 100, 0, .6, 'Chokolade', 'Ske', 'I striber.']],
     [['firkant', 86, 98, 0, .8, 'Bar med abrikos', 'Hånd', 'Med bunden ned.'], ['firkant', 116, 102, 0, .8, 'Bar med abrikos', 'Hånd', 'Med bunden ned.'], ['krummer', 100, 98, 0, .5, 'Flagesalt', 'Fingre', 'Til sidst.']],
-    [['firkant', 98, 78, 0, .7, 'Karamelbar', 'Palet', 'På tværs.'], ['firkant', 98, 122, 0, .7, 'Karamelbar', 'Palet', 'På tværs.'], ['krummer', 98, 100, 0, .6, 'Sesam og flagesalt', 'Fingre', 'Til sidst.']]]
+    [['firkant', 98, 78, 0, .7, 'Karamelbar', 'Paletkniv', 'På tværs.'], ['firkant', 98, 122, 0, .7, 'Karamelbar', 'Paletkniv', 'På tværs.'], ['krummer', 98, 100, 0, .6, 'Sesam og flagesalt', 'Fingre', 'Til sidst.']]]
 });
 })();

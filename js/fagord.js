@@ -11,7 +11,7 @@ window.FAGORD = [
 ['Confitering', 'confitér|confitere|confitering|confiteret|confiterede', 'Langsom tilberedning i fedt ved lav varme, typisk 80-100 °C. Maden bliver blød og rund i smagen uden at få farve.'],
 ['Emulsion', 'emulsion|emulsionen|emulgere|emulgerer|emulgér', 'Fedt og vand, der er pisket så fint sammen, at de bliver til én cremet sauce. Sennep, æggeblomme og smør hjælper dem med at holde sammen. For meget varme eller for meget fedt på én gang skiller dem ad.'],
 ['Gastrique', 'gastrique|gastriquen', 'Sukker kogt til karamel og slukket med eddike. Det er bunden i mange klassiske saucer til and og vildt. Sødt og surt i samme skefuld gør fed mad lettere.'],
-['Glace', 'glace', 'Fond, der er kogt så langt ind, at den er tyk som sirup og bliver til gelé på køl. En teskefuld løfter en hel sauce.'],
+['Glace', 'glace|glacen', 'Fond, der er kogt så langt ind, at den er tyk som sirup og bliver til gelé på køl. En teskefuld løfter en hel sauce.'],
 ['Glasering', 'glasér|glasere|glasering|glaseret|glaserede|glaseringen', 'At koge lidt væske og fedt ind, til det sætter sig som en blank hinde om maden. Rør til sidst, så hvert stykke bliver dækket.'],
 ['Gremolata', 'gremolata', 'Finthakket persille, citronskal og hvidløg. Drysses på til sidst og løfter alt, der har simret længe.'],
 ['Jævning', 'jævn|jævne|jævning|jævnet|jævner', 'At gøre en sauce tykkere. Det kan ske med mel, majsstivelse, smør, eller ved at koge vandet væk. Stivelse skal op at koge, før den virker.'],
@@ -33,5 +33,11 @@ window.FAGORD = [
 ['Svitsning', 'svits|svitse|svitset|svitsede|svitsning', 'At stege småt skåret grønt i fedt, til det er blødt og blankt, uden at det bliver brunt.'],
 ['Temperering', 'temperér|temperere|tempereret|temperering', 'At vænne noget koldt til varme lidt ad gangen, så det ikke skiller. Fx varm væske rørt i æg med en skefuld ad gangen. Om kød betyder det at tage det ud af køleskabet i god tid.'],
 ['Umami', 'umami', 'Den femte smag. Dyb og fyldig, som i soja, parmesan, tomat, kogt fond og brunet kød.'],
-['Vandbad', 'vandbad|vandbadet', 'En skål over en gryde med vand, der lige netop damper. Bunden må ikke røre vandet. Så varmes indholdet langsomt og jævnt uden at brænde på.']
+['Vandbad', 'vandbad|vandbadet', 'En skål over en gryde med vand, der lige netop damper. Bunden må ikke røre vandet. Så varmes indholdet langsomt og jævnt uden at brænde på.'],
+['Høvle', 'høvl|høvle|høvlet|høvlede', 'At skære i helt tynde, ens skiver på et mandolinjern eller med en skrællekniv. Brug altid fingerbeskytteren på mandolinjernet.'],
+['Paletkniv', 'palet|paletten|paletkniv|paletkniven', 'En lang, flad kniv uden æg. Den bruges til at løfte skrøbelig mad og til at glatte creme ud. En tynd stegespade kan bruges i stedet.'],
+['Lakering', 'lakér|lakere|lakeret|lakering', 'At pensle eller øse en tyk, blank sauce på maden ad flere gange, så den sætter sig som et blankt lag.'],
+['Chokkøling', 'chokkøl|chokkøle|chokkølet|chokkøling', 'At lægge maden i isvand lige efter kogning. Varmen stopper med det samme, og maden bliver ikke kogt for meget.'],
+['Passering', 'passér|passere|passeret|passering', 'At presse maden gennem en fin si med en ske, så den bliver helt glat.'],
+['Brunoise', 'brunoise', 'Helt ens tern på cirka 2 mm. Skær først tynde skiver, så stave og til sidst tern.']
 ];

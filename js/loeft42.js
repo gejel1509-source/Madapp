@@ -28,7 +28,7 @@ loeft('floedekartofler', {
     ['Firkanter med sauce omkring', 'anret', 0, 3, 'Følg tegningen. Læg en firkant på en varm tallerken med den sprøde side op, og hæld saucen rundt om.', 'Man kan tælle lagene fra siden.', 'Saucen må ikke komme på toppen. Så forsvinder det sprøde.', 'Er saucen stivnet, så rør 1 spsk vand i.']],
   pl: [[['skiver', 98, 100, 0, 1.2, 'Flødekartofler', 'Stor ske', 'I en portion.'], ['kvist', 112, 88, 0, .7, 'Timian', 'Fingre', 'Til sidst.']],
     [['skiver', 98, 100, 0, 1.2, 'Flødekartofler', 'Stor ske', 'I en portion.'], ['krummer', 98, 92, 0, 1.1, 'Sprøde krummer', 'Fingre', 'Til sidst.']],
-    [['soe', 98, 104, 0, .75, 'Flødesauce', 'Ske', 'Rundt om.'], ['firkant', 98, 98, 0, 1, 'Stegt gratin', 'Palet', 'I midten.'], ['krummer', 98, 128, 0, .7, 'Purløg', 'Fingre', 'I saucen.']]]
+    [['soe', 98, 104, 0, .75, 'Flødesauce', 'Ske', 'Rundt om.'], ['firkant', 98, 98, 0, 1, 'Stegt gratin', 'Paletkniv', 'I midten.'], ['krummer', 98, 128, 0, .7, 'Purløg', 'Fingre', 'I saucen.']]]
 });
 
 /* ---------- Brunede kartofler ---------- */
@@ -85,7 +85,7 @@ loeft('roedkaal', {
     ['Tre slags rødt', 'anret', 0, 4, 'Følg tegningen. Træk en bue af puré, stil en blank båd på, og læg syltede strimler på toppen.', 'Tre nuancer af rødt ved siden af hinanden.', 'Samme råvare, men mør, glat og sprød. Så er tallerkenen spændende uden flere ting.', 'Vælter båden, så skær en flad side på den.']],
   pl: [[['tot', 98, 100, 0, 1.3, 'Rødkål', 'Tang', 'I en bunke.'], ['krummer', 98, 96, 0, .7, 'Æble', 'Ske', 'Kogt med.']],
     [['tot', 98, 100, 0, 1.3, 'Rødkål med appelsin', 'Tang', 'I en bunke.'], ['krummer', 98, 90, 0, 1.1, 'Valnødder', 'Fingre', 'Til sidst.']],
-    [['pure', 92, 102, 0, 1.4, 'Rødkålspuré', 'Bagsiden af en ske', 'I en bue.'], ['halvloeg', 104, 98, 0, 1.2, 'Glaseret rødkål', 'Palet', 'På puréen.'], ['tot', 108, 78, 0, .5, 'Syltede strimler', 'Fingre', 'Øverst.']]]
+    [['pure', 92, 102, 0, 1.4, 'Rødkålspuré', 'Bagsiden af en ske', 'I en bue.'], ['halvloeg', 104, 98, 0, 1.2, 'Glaseret rødkål', 'Paletkniv', 'På puréen.'], ['tot', 108, 78, 0, .5, 'Syltede strimler', 'Fingre', 'Øverst.']]]
 });
 
 /* ---------- Rosenkål ---------- */

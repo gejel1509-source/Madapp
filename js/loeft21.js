@@ -63,7 +63,7 @@ loeft('maccheese', {
     ['Anret', 'anret', 0, 3, 'Følg tegningen. Læg en skefuld tomatkompot på hver tallerken, og stil to skiver op ad hinanden.|Drys med bacon, læg de grønne blade på, og stik en ostechip ned bagved.', 'Osten løber, når du skærer i den.', 'Kompotten ligger under. Så forbliver skorpen sprød, og syren kommer med i hver bid.', 'Er skiverne kølige, så giv dem 5 minutter i ovnen ved 180 °C.']],
   pl: [[['pasta', 96, 98, 0, 1.25, 'Mac and cheese', 'Ske', 'I midten.'], ['krummer', 96, 84, 0, 1.1, 'Sprød top', 'Ske', 'Følger med.'], ['aerter', 146, 122, 0, .8, 'Ærter', 'Ske', 'Ved siden af.']],
     [['pasta', 100, 100, 0, 1.25, 'Mac and cheese', 'Ske', 'I en varm skål.'], ['krummer', 88, 90, 0, 1, 'Sprød top', 'Ske', 'Følger med.'], ['strimler', 112, 92, 0, .9, 'Karamelliseret løg', 'Gaffel', 'På toppen.'], ['tern', 100, 122, 0, .6, 'Bacon', 'Fingre', 'Drysset over.']],
-    [['klat', 88, 116, 0, 1.4, 'Tomatkompot', 'Ske', 'I midten.'], ['firkant', 84, 96, -8, .75, 'Stegt mac and cheese', 'Palet', 'Den første fladt.'], ['firkant', 112, 104, 14, .75, 'Anden skive', 'Palet', 'Op ad den første.'], ['blade', 98, 78, 0, 1.1, 'Rucola og purløg', 'Fingre', 'På toppen.'], ['flager', 134, 76, 20, 1, 'Ostechip', 'Fingre', 'Bagved.']]],
+    [['klat', 88, 116, 0, 1.4, 'Tomatkompot', 'Ske', 'I midten.'], ['firkant', 84, 96, -8, .75, 'Stegt mac and cheese', 'Paletkniv', 'Den første fladt.'], ['firkant', 112, 104, 14, .75, 'Anden skive', 'Paletkniv', 'Op ad den første.'], ['blade', 98, 78, 0, 1.1, 'Rucola og purløg', 'Fingre', 'På toppen.'], ['flager', 134, 76, 20, 1, 'Ostechip', 'Fingre', 'Bagved.']]],
   skaal: [false, true, false]
 }); }
 })();
