@@ -1,6 +1,6 @@
 /* Nytårsmenuen: oversigt, fire dage, fire retter, egen indkøbsliste og kokketilstand, hvor træneren skal have et ja */
 (() => {
-const N = NYTAAR, St = () => S.nytaar, ALLE = N.dage.flatMap((d, i) => d.trin.map((s, j) => ({ s, i, j })));
+const N = NYTAAR, St = () => S.nytaar, alleTrin = () => N.dage.flatMap((d, i) => d.trin.map((s, j) => ({ s, i, j }))); N.saetTyk(!!St().tyk); let ALLE = alleTrin();
 const idag = () => PLAN.dato(new Date()), RT = (id) => N.retter.find(r => r.id === id);
 const T = (t, s) => OVNT(t, !!(s && s.ovn)).replace(/(\d) °C/g, '$1\u00a0°C');
 const dagNavn = (d) => { const x = PLAN.fraDato(d.dato); return `${UGED[x.getDay()]} ${x.getDate()}. ${MDN[x.getMonth() + 1]}`; };
@@ -78,12 +78,16 @@ const top = () => { const m = $('.midt', dlg); if (m) m.scrollTop = 0; }, bliv =
 /* termometeret svarer på kravet til bøffen */
 const maalSvar = (s) => { const x = St().maalt[s.id]; if (!x) return ''; const [a, b] = s.maal, t = String(x).replace('.', ','); return `${t} °C. ${T(s.svar[x < a ? 0 : x > b ? 1 : 2])}`; };
 const kravH = (s) => { const k = St().klar[s.id], n = St().nej[s.id]; return `<div class="felt dyb mt2" id="krav"><p class="sub">Trænerens krav</p><h3>${e(T(s.krav))}</h3>${s.maal ? `<label class="fld" style="margin:14px 0 0;color:inherit">Hvad viser termometeret? (°C)<input type="number" inputmode="decimal" min="0" max="120" step="0.5" value="${St().maalt[s.id] || ''}" data-c="nyMaalt"></label>${St().maalt[s.id] ? `<p class="mt">${maalSvar(s)}</p>` : ''}` : k ? '<p class="mt">Godkendt. Videre.</p>' : n ? `<p class="mt">Så er du ikke færdig. Ret det først. ${e(T(s.galt))}</p><div class="rk mt">${knap('nySvar', 'ja', 'Nu er det rettet', 'kn lille lys')}</div>` : `<div class="rk mt">${knap('nySvar', 'ja', 'Ja', 'kn lille lys')}${knap('nySvar', 'nej', 'Nej', 'kn lille lys')}</div>${spurgt ? '<p class="mt">Du svarede ikke. Se efter, og svar ærligt.</p>' : ''}`}</div>`; };
+/* hvor tykke er bøfferne? Svaret flytter ovntid og grader på nytårsaften */
+const tykH = (s) => s.tyk ? `<h3>Hvor tykke er bøfferne?</h3><div class="rk">${[['', '3 cm eller tyndere'], ['1', 'Over 3 cm']].map(([a, t]) => `<button style="width:auto" class="kn lille ${!!St().tyk === !!a ? 'a' : ''}" data-g="nyTyk" data-a="${a}" aria-pressed="${!!St().tyk === !!a}">${t}</button>`).join('')}</div><p class="sub mt">${St().tyk ? 'I ovnen kl. 18.58. Ud ved 48 °C.' : 'I ovnen kl. 19.15. Ud ved 45 °C.'}</p>` : '';
+G.nyTyk = (a) => { const s = N.dage[D].trin[I]; if (!!St().tyk === !!a) return; St().tyk = !!a; ['ovnop', 'brun'].forEach(id => { delete St().maalt[id]; delete St().klar[id]; }); N.saetTyk(!!a); ALLE = alleTrin(); I = Math.max(0, N.dage[D].trin.indexOf(s)); gem(true); bliv(() => {}); };
 const tidH = (s) => `<div class="stort"><div><span>${s.kl ? 'Klokken' : s.ovn ? 'Ovn' : 'Varme'}</span><b>${s.kl ? PLAN.kl(s.kl) : s.ovn ? T(s.ovn + ' °C', { ovn: 1 }) : s.varme ? s.varme + ' af 9' : 'Ingen'}</b>${s.kl && (s.ovn || s.varme) ? `<span>${s.ovn ? 'Ovn ' + T(s.ovn + ' °C', { ovn: 1 }) : 'Varme ' + s.varme + ' af 9'}</span>` : ''}</div><div><span>Tid</span><b>${MOTOR.tidstekst(s.min)}</b></div></div>`;
 /* det, der passer sig selv, mens du laver det her trin */
 const koerer = (s) => s.kl ? N.dage[D].trin.filter(x => x.pas && x !== s && x.kl <= s.kl && x.kl + x.min > s.kl).map(x => `${e(x.t)}, til kl. ${PLAN.kl(x.kl + x.min)}`).join('<br>') : '';
 const trinH = (s) => { const r = s.ret && RT(s.ret), set = new Set(); return `<p class="sub" style="margin-bottom:4px">${r ? `${r.nr}: ${e(r.t)}` : 'Hele menuen'}</p><h2>${delbar(s.t)}</h2>${tidH(s)}
   <div class="felt mt2"><p class="sub">Træneren</p><p>${e(T(s.ord))}</p></div>${s.brug ? `<h3>Brug</h3><p>${brugH(s)}</p>` : ''}${s.fra ? `<h3>Tag frem</h3><p>${s.fra.map(e).join('<br>')}</p>` : ''}
   ${s.g.map((t, k) => `<p class="gør"><span class="nr1">${k + 1}</span> ${fagord(e(T(t, s)), set)}</p>`).join('')}
+  ${tykH(s)}
   ${s.ur ? `<div class="rk mt2">${s.ur.map(m => knap('ur', `${m}|${s.t}`, 'Start ur: ' + MOTOR.tidstekst(m), 'kn lille')).join('')}</div>` : ''}${s.link ? `<p class="mt2">${knap('nyLink', s.link[0], s.link[1], 'kn lille')}</p>` : ''}
   ${s.anret ? `<h3>Sådan anretter du</h3><ol class="tal1">${RT(s.anret).an.map((t, k) => `<li><span>${k + 1}</span><span>${e(T(t))}</span></li>`).join('')}</ol>${TALLERKEN.raekke(RT(s.anret).pl)}` : ''}
   <div class="mt2">${ord2([['Se efter', e(T(s.se, s))], ['Hvorfor', e(T(s.hv, s))], ['Redning', e(T(s.galt, s))], ['Kører nu', koerer(s)]])}<div class="ln"></div></div>${s.vid ? `<a class="lk" href="${e(video(s.vid))}" target="_blank" rel="noopener noreferrer">Se det på video</a>` : ''}${kravH(s)}`; };
