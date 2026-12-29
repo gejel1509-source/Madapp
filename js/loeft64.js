@@ -18,7 +18,7 @@ nyret({ id: 'lagkage', k: 'Bagning', c: ['bagværk', 'dessert', 'klassiker', 'g�
   dele: [
   ['Bunde', [
     { h: 'Klassiske bunde', t: [pisk('mel@120g', ', sigtet,'), bag] },
-    { h: 'Bunde med mandel', t: [pisk('mel@80g+mandler@60g', ', mandlerne malet fint,'), bag] }, 1]],
+    { h: 'Bunde med mandel', t: [pisk('mel@80g+mandler@60g:fintmalede mandler', ''), bag] }, 1]],
   ['Creme', [
     { h: 'Vaniljecreme med fløde', t: [vaniljecreme(400, 3, 60, 30), koel('')] },
     { h: 'Vaniljecreme med citron', t: [vaniljecreme(400, 3, 60, 30), koel(' med [citron@0.5stk:revet citronskal]')] },

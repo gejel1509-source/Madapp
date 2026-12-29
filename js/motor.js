@@ -147,11 +147,34 @@ const ental = (a, n) => /^(1|[½¼¾]) stk$/.test(a) ? ENTAL[n] || n : /^([2-9]|
 const listeNavn = (v) => { const n = ental(v.txt, v.navn); return /^(stængel|stængler|stykke|stykker) /.test(n) ? v.navn : n; };
 /* "lunt vand" og "friske bær" skal have deres mængde med. "et halvt løg" og "ricottaen" siger det selv */
 const medMaal = (mm, navn) => /(g|ml|spsk|tsk)$/.test(mm) && !/^(et|en|to|tre|fire|\d+)\b/.test(navn) && !/(en|(?<!^rev)et|ene|erne|stilke)$/.test(navn.split(/[ ,]/)[0]);
+/* "salt og 5 g mynte og 2 tsk eddike" bliver til "salt, 5 g mynte og 2 tsk eddike": kun det sidste led får "og" */
+/* "2 spsk og 2 tsk tahin" er én mængde og røres ikke, og mængden kan stå i <b> */
+const MGD = '(?:<b>)?(?:\\d|[½¼¾⅓⅔]|saften af|et nip|lidt )', REMSE = new RegExp('(?<![\\d½¼¾⅓⅔] (?:spsk|tsk|dl|l|kg)),? og (?=' + MGD + '((?:(?:spsk|dl|l|kg) og|[^.,]){0,400}?)(?<! (?:spsk|dl|l|kg)) og (?:' + MGD + '|(?:<b>)?revet skal|(?:<b>)?saft og))', 'gu');
+/* "løg og gulerødder i store stykker og 2 laurbærblade" bliver stående, for stykkerne gælder begge dele */
+const remse = (t) => t.replace(REMSE, (og, midt) => / (?:i|med|på|ved|appelsinen) /.test(midt.replace(/<[^>]*>/g, '') + ' ') ? og : ', ');
+/* "citronsaft" siger ikke hvor meget. "saften af ½ citron" gør. foer og efter er teksten rundt om varen */
+const FRUGT = { citron: 'citroner', lime: 'limefrugter', appelsin: 'appelsiner' };
+const saftMaal = (id, a, navn, foer, efter) => {
+  if (a === '1 lille båd' && FRUGT[id] && /^(?:revet )?\S+skal$/.test(navn)) return /(?:^|[ |.])riv $/i.test(foer) ? 'lidt ' + id + 'skal' : 'lidt revet ' + id + 'skal';
+  if (a === '1 lille båd' && (navn === id + 'saft' || navn === id + 'saften')) return 'saften af 1 lille båd ' + id;
+  const m = /^(\S+) stk$/.exec(a || ''); if (!m || /(?:\d|[½¼¾]|spsk|tsk|lidt|nip|knivspids|dråber?) ?$/.test(foer) || /^ (?:af|fra) /.test(efter)) return null;
+  if (id === 'æg') return /^æggeblommer?$|^æggehvider?$/.test(navn) ? m[1] + ' ' + navn.replace(/r$/, '') + (m[1] === '1' ? '' : 'r') : null;
+  if (!FRUGT[id] || !/[\d½¼¾]/.test(m[1])) return null;
+  const f = m[1] + ' ' + (/^(?:1|[½¼¾]|1[½¼¾])$/.test(m[1]) ? id : FRUGT[id]);
+  if (/(?: (?:af|fra)|^Skræl|[|.] ?Skræl) $/.test(foer) && (navn === id + 'en' || navn === FRUGT[id])) return f;
+  if (/(?:^|[ |.])riv $/i.test(foer) && /^(?:revet )?\S+skal$/.test(navn)) return 'skal af ' + f;
+  if (navn === id + 'saft' || navn === id + 'saften') return 'saften af ' + f;
+  if (navn === 'varm ' + id + 'saft') return 'den varme saft af ' + f;
+  if (navn === id + 'saft og revet skal') return 'saft og revet skal af ' + f;
+  if (navn === 'revet ' + id + 'skal' || navn === id + 'skal' || navn === id + 'skal, revet') return 'revet skal af ' + f;
+  if (/^saft og skal af /.test(navn)) return 'saft og revet skal af ' + f;
+  return null;
+};
 const saetning = (r, s, vis, mrk) => {
   const brugt = [], navne = [], maal = [];
-  const klammer = (t) => t.replace(/\[([^\]]+)\]/g, (_, inde) => {
+  const klammer = (t) => t.replace(/\[([^\]]+)\]/g, (hel, inde, hvor) => {
     /* hver vare kan have sit eget ord: [smør@20g+citron@0.25stk:citronsaft] */
-    const n = inde.split('+').map(del => { const k = del.indexOf(':'), [id, mm] = (k < 0 ? del : del.slice(0, k)).split('@'), v = vis[id]; if (!v) return null; brugt.push(id); const a = mm && v.dl(mm); if (a) maal.push([id, a]); const navn = k > 0 && !v.byttet ? del.slice(k + 1) : v.navn; return mrk(a && (k < 0 || v.byttet || medMaal(mm, navn)) ? a.replace(/ stk$/, '') + ' ' + ental(a, navn) : navn, v); }).filter(Boolean);
+    const n = inde.split('+').map(del => { const k = del.indexOf(':'), [id, mm] = (k < 0 ? del : del.slice(0, k)).split('@'), v = vis[id]; if (!v) return null; brugt.push(id); const a = mm && v.dl(mm); if (a) maal.push([id, a]); const navn = k > 0 && !v.byttet ? del.slice(k + 1) : v.navn, saft = k > 0 && !v.byttet && saftMaal(id, a, navn, t.slice(0, hvor), del === inde.split('+').pop() ? t.slice(hvor + hel.length) : ''); return mrk(saft ? saft : a && (k < 0 || v.byttet || medMaal(mm, navn)) ? a.replace(/ stk$/, '') + ' ' + ental(a, navn) : navn, v); }).filter(Boolean);
     if (!n.length) return '∅';
     navne.push(og(n)); return '§' + (navne.length - 1) + '§';
   });
@@ -164,6 +187,7 @@ const saetning = (r, s, vis, mrk) => {
   if (l.slettet && !/§/.test(t) && !t.includes(',')) return null;
   const med = new Set([...t.matchAll(/§(\d+)§/g)].map(m => +m[1]));
   t = t.replace(/§(\d+)§/g, (_, i) => navne[i]).replace(/\s+([.,])/g, '$1').replace(/ {2,}/g, ' ').trim();
+  t = remse(t);
   return { t: t[0].toUpperCase() + t.slice(1), maal, brugt: brugt.filter(id => { const v = vis[id]; return navne.some((n, i) => med.has(i) && n.includes(mrk(v.navn, v))) || true; }), slettet: l.slettet, rettet: s.includes('[') && lapPet };
 };
 /* "Kog [ris] imens" skrevet i et tip er en handling og flyttes op i trinnet */
